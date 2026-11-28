@@ -1,106 +1,89 @@
-# 星海文明 — 中英術語表（Glossary: Galaxy Civilization TRPG）
+# 星艦突擊登艦隊 — 中英術語表（Glossary: Starship Boarding Assault TRPG）
 
-> Stellaris-inspired galactic civilization-management TRPG. 本表鎖定官方英譯，所有翻譯 agent 優先套用。
+> d20 太空登艦突擊 TRPG（太空陸戰 / 艦艇地城化 / 重力戰術）。本表鎖定官方英譯，所有翻譯 agent 優先套用。
 > 格式慣例：中文全稱（縮寫）→ English Full Name (ABBR)。
 
-## 一、六大文明屬性（Civilization Attributes）
-- 軍事力（MIL）→ Military Power (MIL)
-- 科研力（SCI）→ Science Power (SCI)
-- 經濟力（ECO）→ Economy Power (ECO)
-- 外交力（DIP）→ Diplomacy Power (DIP)
-- 凝聚力（UNI）→ Unity (UNI)
-- 情報力（INT）→ Intelligence Power (INT)
+## 一、五大屬性（Five Attributes）
+- 戰術（TAC）→ Tactics (TAC)
+- 工程（ENG）→ Engineering (ENG)
+- 機動（MOB）→ Mobility (MOB)
+- 感知（PER）→ Perception (PER)
+- 韌性（RES）→ Resilience (RES)
+- 屬性修飾值 → Attribute Modifier
+- 熟練加值 → Proficiency Bonus
+- 環境修飾值 → Circumstance Modifier
 
 ## 二、核心機制（Core Mechanics）
-- d10 骰池成功計數制 → d10 Dice Pool Success-Count System
-- 行動點數（AP）→ Action Points (AP)
-- 星曆週期（ST）→ Stellar Turn (ST)
-- 目標值（TN）→ Target Number (TN)
-- 難度階梯 → Difficulty Ladder；難度等級（DC）→ Difficulty Class (DC)
-- 成功度 → Degree of Success
-- 對抗檢定 → Contest Check
-- 延續性行動 → Ongoing Action
-- 文明規模等級（Scale, 1-5）→ Civilization Scale Level (Scale, 1-5)
-- 派生屬性 → Derived Attributes
-- 人口系統 → Population System；人口 Population
-- 穩定度系統 → Stability System；穩定度 Stability
-- 帝國規模與懲罰 → Empire Size & Penalties
-- 派系系統 → Faction System；派系 Faction
-- 虛空擾動 → Void Disturbance（靈能文明專屬 psionic civs only）
-- 特質點數（TP）→ Trait Points (TP)
-- 五時代 → Five Eras；文明等級 → Civilization Level
-- 專長系統 → Specialization System；專長 Specialization
-- 科技樹 → Tech Tree
-- 標準行動清單 → Standard Action List
-- 修正來源彙總 → Summary of Modifier Sources
+- d20 擲骰系統 → d20 Roll System
+- 檢定 → Check；檢定結果 = 1d20 + 屬性修飾值 + 熟練加值 + 環境修飾值
+- 難度等級（DC）→ Difficulty Class (DC)
+- 成功 / 失敗 → Success / Failure
+- 優勢（擲 2d20 取高）→ Advantage (roll 2d20, take higher)
+- 劣勢（擲 2d20 取低）→ Disadvantage (roll 2d20, take lower)
+- 重投 → Reroll；暴擊 → Critical (Crit)
+- 行動點（AP）→ Action Points (AP)
+- 回合 → Round；階段 → Phase
+- 先攻（INIT）→ Initiative (INIT)
+- 五階段任務流程 → Five-Phase Mission Flow：切入（Breach）→ 突入（Enter）→ 推進（Advance）→ 目標（Objective）→ 撤離（Extract）
+- 自毀倒數 → Self-Destruct Countdown
 
-## 三、文明創建（Civilization Creation）
-- 物種 → Species（十大可選物種 ten selectable species）
-- 特質系統 → Trait System（正面特質 positive traits / 負面特質 negative traits）
-- 倫理軸系統 → Ethics Axis System：
-  - 軍國主義 ↔ 和平主義 → Militarism ↔ Pacifism
-  - 排外主義 ↔ 親外主義 → Xenophobia ↔ Xenophilia
-  - 威權主義 ↔ 平等主義 → Authoritarianism ↔ Egalitarianism
-  - 唯物主義 ↔ 唯心主義 → Materialism ↔ Spiritualism
-- 政體（7 種）→ Government (7 types)
-- 起源（8 個）→ Origin (8)
-- 文明創建流程（10 步）→ Civilization Creation Flow (10 steps)
+## 三、戰鬥與艦艇（Combat & Vessels）
+- 生命值（HP）→ Hit Points (HP)
+- 裝甲（ARM）→ Armor (ARM)
+- 護盾值（SHD）→ Shield (SHD)
+- 結構值（HULL）→ Hull (HULL)
+- 能量值（EN）→ Energy (EN)
+- 精準 → Accuracy；射擊 → Firearms
+- 等離子切割器 → Plasma Cutter
+- 彈射艙 → Ejection Pod
+- 重力系統 / 重力戰術 → Gravity System / Gravity Tactics
+- 零重力 / 高重力 / 可變重力 → Zero-G / High-G / Variable-G
+- 艦艇部位：外殼 → Hull Plating；氣閘 → Airlock；艦橋 → Bridge；走廊 → Corridor；反應爐 → Reactor；引擎 → Engine；指揮核心 → Command Core
+- 艦艇即地城 → Vessel-as-Dungeon
 
-## 四、圖鑑主題（Codex Topics）
-- 倫理圖鑑 → Ethics Codex（社會結構 Social Structure；外交態度 Diplomatic Stance；生活形態 Life Form；科技觀 Technology View）
-- 政體圖鑑 → Government Codex
-- 武器圖鑑 → Weapon Codex
-- 物種圖鑑 → Species Codex
-- 特質圖鑑 → Trait Codex
-- 科技圖鑑 → Tech Codex（物理（PHYS）Physics；社會（SOC）Society；工程（ENG）Engineering）
-- 艦船圖鑑 → Ship Codex
-- 起源圖鑑 → Origin Codex
+## 四、狀態效果（Status Effects）
+- 灼燒 → Burning；中毒 → Poisoned；流血 → Bleeding；凍結 → Frozen；震盪 → Stunned；致盲 → Blinded；眩暈 → Dazed；恐慌 → Panicked；束縛 → Restrained；電擊 → Electrified；輻射 → Irradiated；腐蝕 → Corroded；麻痺 → Paralyzed
 
-## 五、戰鬥與武器（Combat & Weapons）
-- 武器 slot：S / L / X → Slot: S (Small) / L (Large) / X (XL)
-- 傷害 → Damage；射程 → Range（近 Close / 中 Medium / 遠 Long）；命中 → Accuracy
-- 護盾穿透 → Shield Penetration；裝甲穿透 → Armor Penetration；特殊 → Special
-- 武器剋制 → Weapon Counter
-- 船艦 → Vessel / Ship
+## 五、艦隊配額（Fleet Quota, FQ）
+- 艦隊配額（FQ）→ Fleet Quota (FQ)
+- 配額點數 → Quota Points
+- 聲望 → Reputation；經驗值（XP）→ Experience Points (XP)
 
-## 六、NPC 夥伴文明（Solo Mode Companion Civilizations）
-- 翠綠護衛星 → Verdant Guardian
-- 鋼顱汗國 → Steel-Skull Khanate
-- 靜默觀察者 → Silent Observer
-- 忠誠度系統 → Loyalty System；背叛機制 → Betrayal Mechanic
-- 夥伴性格原型 → Companion Personality Archetype；夥伴成長系統 → Companion Growth System
+## 六、陣營與艦種（Factions & Vessel Types）
+- 人類星際協約（TSC）→ Terran Stellar Concord (TSC)
+- 自由星系同盟（FSA）→ Free Star Alliance (FSA)
+- 協約聯合艦隊（CUF）→ Concord United Fleet (CUF)
+- 母艦仲裁者號 → Mothership Arbitrator
+- 星艦登艦突擊隊（SABT）→ Starship Assault Boarding Team (SABT)
+- 艦種：人類驅逐艦 → Human Destroyer；昆蟲族生物艦 → Insectoid Bio-Ship；矽基晶體艦 → Silicon Crystal Ship；能量生命艦 → Energy Being Ship
 
-## 七、世界觀與勢力（Setting & Factions）
-- 星聯紀元 → Stellar Union Era；母星 → Homeworld
-- 超空間航道 → Hyperspace Lanes；超空間跳躍 → Hyperspace Jump
-- 銀河共同體 → Galactic Community
-- 墮落帝國 → Fallen Empire；飛地勢力 → Enclave
-- NPC 文明生成器 → NPC Civilization Generator
-- 先驅者文明（4 個）→ Precursors (4)：鑄造者 The Forgers；虛空先驅 Void Precursors；靈能帝國 Psionic Empire；機械主宰 Machine Masters
-- 虛空之主 → Void Lord（高維存在 high-dimensional entity，終局威脅 endgame threat）
-- 銀河五區域 → Five Galactic Regions；恆星類型 → Star Type；宜居度 → Habitability
-- 異常現象 → Anomaly；考古遺址 → Archaeological Site；首次接觸 → First Contact
-- 三大危機 → Three Crises；四階段推進 → Four-Stage Progression
-- 歷史年表 → Historical Timeline；宇宙起源 → Cosmic Origin
+## 七、五艦艇與戰役（Five Vessels & Campaign）
+- 邊境之眼號（S1）→ Border Eye (S1)
+- 永恆守望號（S2）→ Eternal Watch (S2)
+- 孵化者級生物艦（S3）→ Broodmother-class Bio-Ship (S3)
+- 暴君之拳號（S4）→ Tyrant's Fist (S4)
+- 雙子末日（S5）→ Twin Doom (S5)
+- 戰役五劇本：s01 處女航 → Maiden Voyage；s02 深淵走廊 → Abyssal Corridor；s03 巢穴 → The Brood Nest；s04 叛逃者 → The Defector；s05 最後的代價 → The Final Price
 
-## 八、戰役與劇本（Campaign & Scenarios）
-- 銀河孤舟 → Lone Vessel of the Galaxy（戰役名 campaign name）
-- 五幕 → Five Acts；第一幕：星際黎明 → Act I: Stellar Dawn
-- s01 銀河孤舟（單人）→ Campaign: Lone Vessel of the Galaxy (Solo)
-- s02 銀河孤舟_多人版 → Campaign: Lone Vessel of the Galaxy (Coalition Edition / Multiplayer)
-- 星曆週期（ST） → Stellar Turn (ST)；等級（LV）→ Level (Lv.)
+## 八、角色與 NPC（Characters & NPCs）
+- 維克多·凱恩上校 → Colonel Victor Kane
+- 莫羅艦長 → Captain Moro
+- AI 隊友：Kirk / Ada / Lin / Ghost / Bastion（保留原文）
+- 角色職能：突擊手 → Assault；工程師 → Engineer；醫療兵 → Medic；偵察兵 → Scout；重火力手 → Heavy Gunner
 
-## 九、地圖與資產（Maps & Assets）
-- 銀河星圖 → Galactic Star Map（檔名保留 銀河星圖.svg）
-- 星圖合集 → Star Chart Collection（xlsx）；星圖記錄卡 → Star Chart Record Card（xlsx）
+## 九、敵人（Enemies / Codex）
+- 艦員 → Crewman；警衛 → Guard；陸戰 → Marine；砲台 → Turret；機器人 → Robot；蟲守 → Brood Guardian；指揮官 → Commander；矽基 → Silicate；能量實體 → Energy Entity
 
-## 十、慣用語（Style Tags）
+## 十、地圖與資產（Maps & Assets）
+- 地圖檔名保留中文：邊境之眼號_S1.svg / 永恆守望號_S2.svg / 孵化者級生物艦_S3.svg / 暴君之拳號_S4.svg / 雙子末日_S5.svg（同名 .yaml 一併保留中文檔名）
+- 艦隊配額FQ.xlsx → Fleet Quota FQ.xlsx（檔名保留中文）
+
+## 十一、慣用語（Style Tags）
 - 戰鬥比重：重要 → Combat Weight: Important
 - 策略深度：高度策略 → Strategic Depth: High
 - 劇情驅動：劇情輔助 → Story-Driven: Story-Supporting
-- 資源管理：重度管理 → Resource Management: Heavy
-- 角色自訂度：高度自訂 → Character Customization: High
-- 創角複雜度：複雜 → Character Creation Complexity: Complex
-- 規則密度：重規則 → Rules Density: Heavy
-- GM 需求：需 GM → GM Required: Yes（單人模式可改用 AI GM）
-- 單人模式 → Solo Mode；AI GM → AI Game Master
+- 資源管理：中度管理 → Resource Management: Moderate
+- 角色自訂度：中度自訂 → Character Customization: Moderate
+- 創角複雜度：中等 → Character Creation Complexity: Moderate
+- 規則密度：中規則 → Rules Density: Medium
+- GM 需求：可選 GM → GM Required: Optional（支援單人 AI GM）

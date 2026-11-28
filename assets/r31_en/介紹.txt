@@ -1,40 +1,35 @@
-# Lord of the Mysteries TRPG — Player Introduction
+Time Loop TRPG — Assemble the one truth within the endless repetition
 
-## Reference Work Disclaimer
-This rulebook is a TRPG adaptation of the novel *Lord of the Mysteries* by Cuttlefish That Loves Diving, and fully incorporates the original work's settings for all 22 Pathways and Sequences from Sequence 9 down to Sequence 0. This is an unofficial fan creation, intended solely for the enjoyment of fellow enthusiasts.
+You wake up in a world that keeps resetting. The entire town vanishes at midnight, elevators keep falling, the school festival never ends — and you remember everything that happened yesterday. But your character, the ordinary person trapped in the loop, wakes up blank every single time.
 
-## What Kind of World Is This?
-In a Victorian-style metropolis woven from steam and thick fog, you swallow a potion and become a "Beyonder" — one who can glimpse the world's true face. But power is never free: with every step you climb upward, a measure of your humanity slips away, and you draw one step closer to the fate of "losing control and becoming a monster."
+What kind of world is this?
+The core tension of Time Loop TRPG is not combat — it is "asymmetric information": the players know everything, yet the character remembers nothing. Crueler still, the world resists your memory — every reset degrades things slightly: a locked door, a changed NPC, something that should not exist appearing. The loop is not an infinite sandbox for trial and error; it is a countdown of roughly ten cycles.
 
-## Worldview
-The story unfolds in a steampunk world akin to 19th-century London: on the surface there are top hats, pocket watches, and private detectives, yet beneath it writhes the unspeakable and the horrific. Through "digesting potions," people climb the 22 Pathways from Sequence 9 all the way to Sequence 0 — the price being gradual corruption by Beyonder power. Churches, secret organizations, and Outer Deities wrestle in the shadows, while "Sealed Artifacts" — objects of wondrous power that carry terrifying side effects — are at once temptation and trap.
+Who do you play, and what is the core gameplay?
+You play an ordinary person trapped in the loop. Through investigation, dialogue, and adventure, you assemble "Truth Fragments" at the end of each cycle. The real goal is not to break the loop, but to understand why it exists. You form bonds with key NPCs, draw a "Hidden Information Card" known only to yourself, and choose a "Time Attitude" toward the loop — Optimist, Skeptic, Guardian, Fatalist, or Curious.
 
-## Who Do You Play? Core Gameplay
-You are a bottom-rung Beyonder, starting out at Sequence 9 (street level). The core loop is not about grinding monsters, but the "Acting Method": you must truly live as the role of your Sequence (a Seer must genuinely divine, a Marauder must genuinely steal) in order to digest the potion and advance safely. Amid bizarre commissions you investigate the truth, walking a tightrope between resources and loss of control; in solo mode, you may also lead 1–2 NPC companions as you navigate the conspiracy.
+System Highlights
+- Memory Anchoring: At the end of a cycle, spend Memory Anchor Points (MAP) to "lock" intel into the next loop. But anchors are never enough — remember "who the killer is" or "the escape route"? The trade-off itself is the gameplay.
+- World Degradation: As cycles advance, the world actively changes to fight your memory; past roughly ten cycles, difficulty spikes sharply.
+- Loop Fatigue: Witnessing death and repeated failure accumulates mental trauma; exceeding the Loop Fatigue Threshold (LFT) drags down performance. Even a cup of coffee or a sunset can earn you one more cycle.
 
-## System Highlights
-- **Acting Method Experience System**: Experience points are not earned by slaying monsters — they accumulate as you "live as your Sequence role." The more convincingly you act, the stronger you become — and the more dangerous.
-- **Loss of Control (LoC)**: Every use of a Beyonder Power builds up corruption. Cross the "Loss of Control Threshold (LoCT)" and you must make a check; failure means you are forever reduced to a monster. This is the most distinctive source of tension in the entire ruleset.
-- **The Temptation of Sealed Artifacts**: Powerful, miraculous items are within easy reach, yet each comes at a cost — permanent injury, memory loss, even the collapse of your Pathway. Take it, or leave it?
-- **Blasphemy Slate Fragments**: A slate left behind by the Ancient Sun God prophesies the apocalypse — by collecting the scattered fragments across the campaign, you will become a "Slate-Bearer" whom even angels cannot ignore.
+Who is this for?
+Players who enjoy mystery deduction, time-loop themes, and dramatic choices born from asymmetric information. Combat is merely a means; understanding is the goal. Those with a little TRPG experience who love to think and role-play will feel right at home; newcomers can also pick it up quickly under a GM's guidance.
 
-## Who Is This For?
-Players who enjoy Cthulhu-style mystery investigation, immersive storytelling, and roleplay will feel most at home; it also suits players who relish the strategic feel of "weighing resources against risk." Basic TRPG experience is recommended (character creation has real depth), but the d100 resolution is intuitive and easy to pick up.
+Play Style
+- Combat weight: Supportive (combat exists but is not the focus)
+- Strategic depth: High (every decision significantly affects outcomes)
+- Story-driven: Story-supported (clear plot, but high player freedom)
+- Resource management: Heavy (scarce resources, careful planning required)
+- Character customization: High (many options, unique characters possible)
+- Character creation complexity: Medium (~20–30 minutes)
+- Rule density: Mid-weight (core rules clear, not cumbersome)
+- GM requirement: Optional GM (supports both group and solo play)
 
-## Playstyle Tags
-- Combat weight: Significant
-- Strategic depth: Highly strategic
-- Story-driven: Story-led
-- Resource management: Moderate
-- Character customization: Highly customizable
-- Character creation complexity: Complex
-- Rules density: Medium
-- GM required: Yes
+Estimated Play Time
+- Single scenario: ~3–6 hours (including character creation)
+- Full campaign (linking the scenario series): ~30–50 hours
 
-## Estimated Play Time
-- Single scenario: about 3–6 hours (Sequences 9–5); advanced scenarios about 4–10 hours (Sequence 4 and above)
-- Full campaign: about 140–220 hours (8 interconnected scenarios, advancing from street level all the way to the apocalyptic finale — you need not become a god, only hold the slate and walk to the end)
-
-## Basic Information
-- Player count: Group mode 4–5 players + 1 GM; Solo mode 1 player + 1 GM (with NPC companions)
-- Core die: d100 percentile die (roll-under — a roll ≤ the Target Number is a success)
+Basic Information
+- Player count: Main mode 1 GM + 2–5 players; a solo mode is also included for 1 player
+- Core dice: 2d6 + Attribute Modifier (attributes are Memory (MEM), Insight (INS), Will (WIL), Action (ACT), Empathy (EMP))

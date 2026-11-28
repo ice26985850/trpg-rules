@@ -1,38 +1,21 @@
-# Exiles of the Empire TRPG
+# Nation Building TRPG — Player Introduction
 
-**In the corners the Emperor forgot, how much of your faith remains?**
+## Reference Works Statement
+This is an original nation-building TRPG. The setting, mechanics, and all content herein are original designs.
 
-**Reference Work Disclaimer:** The worldview, factions, and core atmosphere of these rules were inspired by *Warhammer 40,000* — drawing on its "grim dark future," "Emperor Worship," "Space Marine / Astartes," and "Chaos corruption" elements. This is an original, standalone TRPG design, not an officially licensed adaptation; all mechanics have been rebuilt from the ground up.
+## You Are Not an Adventurer — You Are a King.
+This is a tabletop role-playing game built around "nation management": your Hit Points (HP) are your population, your "equipment" is infrastructure, and your "skill tree" is your technology and magic systems.
 
-**What kind of world is this?**
-The Imperium has abandoned you. Beneath the rust-red starlight of the Vergessen Sector, the Inquisition drafts criminals, heretics, and failures into Penitent Expeditions, assigning them near-suicidal missions. And the Astartes — the Space Marines forgotten after Exterminatus — alone face the ultimate torment on scorched wastelands: whether they should obey the order to exterminate. There are no heroic epics here, only the forgotten clinging to the last shred of dignity in despair.
+## Worldview
+The story unfolds on the New Continent of Elden. Five hundred years ago, the old world perished in a magical catastrophe called "The Sundering"; survivors arrived at this land strewn with ancient ruins and unknown magic. Magic flows as naturally as wind and water, and the ever-present "Ley Lines" run through the earth; Humans, Dwarves, Elves, Beastmen, and Dragonborn coexist. You will lead them from a camp of 50 people, onward to tribe, city-state, kingdom, empire — until the legendary age of conversing with gods.
 
-**Who do you play, and what do you do?**
-You are one of two kinds of "exile": a **Mortal Penitent** — carrying a crime and limited supplies, infiltrating, fighting, and struggling to survive in the darkness of the Hive City's lower depths; or an **Abandoned Astartes** — a transhuman soldier in battered Power Armor, searching the ruined planet for hope of evacuation. The core gameplay is survival, exploration, and moral choice: every action spends bullets, medkits, and — most importantly — your Faith.
+## What Do You Play?
+You run a nation's day-to-day: plant wheat or potatoes this year? Ally with the neighbor or wage war? The game advances by "year," with four turns — spring, summer, autumn, winter — each year. Each turn you declare actions, make dice checks, and respond to crises, watching civilization grow walls and academies from wasteland. You can also dispatch "Hero" units (with nine attributes) to explore, negotiate, or fight, and unlock five schools of magic — Arcane, Divine, Nature, Rune, Alchemy — even dropping meteor showers or stopping time.
 
-**System Highlights**
-1. **Faith & Corruption dual track:** Faith is a consumable, recoverable resource; Corruption silently accumulates upon contact with Chaos. As the two pull against each other, when their sum breaks the threshold you face the **Crisis of Faith** — a gamble over your soul.
-2. **One ruleset, two scales:** Mortals and Astartes share the Five Attributes but have utterly different numerical baselines. A mortal facing a Space Marine is all but certain to lose — yet before the Emperor souls are equal; the contest of Faith and Mind ignores physical gaps.
-3. **Tension of temptation and oaths:** In multiplayer mode, the GM privately hands you a **Temptation Note** — you may be asked to betray a companion, or may have received nothing at all, and you never know what others got. In solo mode it becomes the **Whisper of Chaos**, quietly knocking at your most vulnerable moments; an NPC companion's loyalty and wavering replace inter-player betrayal.
+## What Makes It Different?
+- The nation is your character: replace traditional character attributes with "National Six Dimensions (POP/RES/ECO/MIL/TEC/MOR)"; no levels or XP — growth comes from accumulated construction and era progression.
+- Crisis Deck: each turn may draw a crisis event, from famine and rebellion to neighboring extortion — management always has variables.
+- Race & Culture Fusion: choose single or dual races; each has independent satisfaction, and mixed races unlock unique fusion tech.
 
-**Who is this for?**
-If you enjoy scrimping and scheming when resources run dry, savor the weight of moral dilemmas, and crave stories of despair yet unyielding hope — this is made for you. It asks for some TRPG experience, as the mechanics are fairly rich; but the core die is just one: d100 Roll-Under, easier to pick up than you'd think.
-
-**Game Style Tags**
-- Combat weight: Significant
-- Strategic depth: Highly strategic
-- Story-driven: Story-led
-- Resource management: Heavy management
-- Character customization: Highly customizable
-- Character-creation complexity: Complex
-- Rules density: Rules-heavy
-- GM requirement: Optional GM
-
-**Estimated Play Time**
-- Single scenario: 3–5 hours
-- Full campaign (20 connected scenarios: 10 multiplayer + 10 solo adaptive): 80–120 hours
-
-**Basic Info**
-- Total scenarios: 20 (5 mortal + 5 Astartes multiplayer campaign; plus 10 solo adaptive versions)
-- Players: traditionally 2–5 (including 1 GM); also supports 1 player with an AI GM for solo play
-- Core die: d100 (Roll-Under)
+## Who Is It For?
+Those who enjoy strategic management, resource allocation, diplomatic maneuvering, and the satisfaction of building from nothing will find joy here. A little TRPG foundation helps, but you need not be a rules savant — the core mechanics are clear and easy to learn.

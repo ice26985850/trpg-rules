@@ -1,441 +1,310 @@
-# 異界入侵 TRPG — 中英術語鎖定表 (Bilingual Glossary)
+# 絕地戰場 / Last Stand TRPG — 中英術語對照表 (Bilingual Glossary)
 
-> **Project:** 異界入侵 TRPG (Chinese→English TRPG rulebook translation)
-> **Glossary version:** v1.0 (term-locking draft)
-> **Scope:** Reference glossary only. Chinese on the left column is intentional — do NOT treat it as an untranslated string.
-> **Convention:** Stat / ability names use the **English Full Name (ABBR)** format.
-
----
-
-## 0. Rule Set Display Name
-
-| 中文 (源) | English Display Name | Notes |
-|-----------|----------------------|-------|
-| 異界入侵 TRPG | **Otherworld Invasion TRPG** | Primary proposed display name. 異界 = "otherworld / other dimension"; 入侵 = "invasion". Faithful to the literal meaning while reading cleanly in English. Alternatives considered: *Otherworldly Invasion TRPG* (slightly less punchy), *Rift Invasion TRPG* (drifts from 異界, which means "other world", not strictly "rift"). Use **Otherworld Invasion TRPG** everywhere as the canonical title. |
+> **用途**：本表鎖定「絕地戰場」（Last Stand TRPG）規則集中所有關鍵術語的官方中→英譯法，供全書翻譯統一使用。
+> **說明**：左欄中文為 *參考用原文*（刻意保留，非漏譯）。英譯在本規則集內為 **唯一標準譯法**，後續所有書冊、劇本、圖鑑、角色卡翻譯必須與本表一致。
+> **參考作品**：PUBG（絕地求生 / PlayerUnknown's Battlegrounds）大逃殺改編 TRPG。
 
 ---
 
-## 1. Core Dice System (核心骰種)
+## 0. 規則集英文名（Canonical Display Name）
 
-| 中文 | English (ABBR) | Notes |
-|------|----------------|-------|
-| 百分位骰 / d100 | Percentile Dice (d100) | Core dice system. |
-| 擲低即成功 | Roll-Low-to-Succeed | Attack hit check: d100 ≤ target %. |
-| 擲高即成功 | Roll-High-to-Succeed | Skill / attribute check: d100 + mod ≥ DC. |
-| 難度等級 | Difficulty Class (DC) | Thresholds: 20 Easy → 40 Simple → 60 Normal → 70 Moderate → 80 Hard → 100 Very Hard → 120 Epic → 140 Legendary → 160+ Mythic. |
-| 大成功 | Critical Success | d100 = 1–5 (forced hit + crit + bonus). |
-| 大失敗 | Critical Failure | d100 = 96–100 (forced miss + negative consequence). |
-| 優勢 | Advantage (ADV) | Roll 2d100, take favorable (low on attack / high on check). |
-| 劣勢 | Disadvantage (DIS) | Roll 2d100, take unfavorable. ADV/DIS do not stack. |
+| 中文 | 英文（鎖定顯示名） | 備註 |
+|------|------|------|
+| 絕地戰場 | **Last Stand TRPG** | 絕地 = last stand / desperate final stand；戰場 = battlefield。最忠實且自然的譯法，同時與商標「Battlegrounds」區隔。 |
+
+> **命名抉擇說明**：已考量 `Battlegrounds TRPG`（呼應 PUBG 血統、但丟失「絕地」語義）與 `Final Battlefield TRPG`（字面直譯但略生硬）。最終採 **Last Stand TRPG**：完整保留「絕地（last stand）」之絕境意涵，且作為產品名乾淨易讀。全規則集一律使用此名。
 
 ---
 
-## 2. Six Core Attributes (六維屬性)
+## 1. 核心系統與骰子（Core System & Dice）
 
-| 中文 | English Full Name (ABBR) | Primary Influence |
-|------|--------------------------|-------------------|
-| 力量 | Strength (STR) | Physical ATK, carry weight. |
-| 敏捷 | Dexterity (DEX) | Initiative, Dodge %, Crit %. |
-| 體質 | Constitution (CON) | HP max, physical damage reduction, dying check. |
-| 智力 | Intelligence (INT) | Magic ATK, hacking/decryption. |
-| 感知 | Wisdom (WIS) | Hit %, detection/recon. |
-| 精神 | Spirit (SPI) | MP max, mental resistance. |
-
-*Base value 10; 30 attribute points at creation; stepwise point cost (1–10:1pt … 101+:6pt).*
-
----
-
-## 3. Derived Stats (衍生屬性)
-
-| 中文 | English Full Name (ABBR) | Formula |
-|------|--------------------------|---------|
-| 生命值 | Hit Points (HP) | CON×10 + Level×5 |
-| 魔力值 | Mana Points (MP) | SPI×5 + Level×3 |
-| 物理攻擊力 | Physical Attack (PATK) | STR×2 + weapon bonus |
-| 魔法攻擊力 | Magic Attack (MATK) | INT×2 + weapon bonus |
-| 物理防禦力 | Physical Defense (PDEF) | CON×1.5 + armor bonus |
-| 魔法防禦力 | Magic Defense (MDEF) | SPI×1.5 + armor bonus |
-| 命中率 | Hit Rate (HIT%) | 50% + WIS×3% (cap 95%) |
-| 閃避率 | Dodge Rate (DGE%) | 10% + DEX×2% (cap 60%) |
-| 暴擊率 | Critical Rate (CRT%) | 5% + DEX×1% |
-| 有效命中率 | Effective Hit Rate (EHit%) | HIT% − DGE% (min 5%, max 95%) |
-
-*Plain ATK / DEF may appear generically (e.g. "攻擊力"→Attack, "防禦力"→Defense). PATK/MATK/PDEF/MDEF are the locked specific forms.*
+| 中文 | 英文（English Full Name (ABBR)） | 說明 |
+|------|------|------|
+| 核心判定公式 | Core Check Formula | `d20 + AM + PB ≥ DC` |
+| d20 系統 | d20 System | 主要判定骰種 |
+| 屬性加值 | Attribute Modifier (AM) | `AM = ⌊(屬性值 − 10) ÷ 2⌋` |
+| 熟練加值 | Proficiency Bonus (PB) | 隨等級成長，Lv1–4 = +2 |
+| 難度等級 | Difficulty Class (DC) | GM 設定之目標值 |
+| 自然骰 1 | Natural 1 | 大失敗（自動失敗） |
+| 自然骰 20 | Natural 20 | 必定命中；觸發「精準命中」 |
+| 大成功 | Critical Success | 最終結果 ≥ DC+5 |
+| 精準命中 | Precision Hit | 自然 20 時傷害骰取最大值 |
+| 優勢 | Advantage | 擲兩顆 d20 取高 |
+| 劣勢 | Disadvantage | 擲兩顆 d20 取低 |
+| 對抗檢定 | Contest Check | 雙方各擲，高者勝 |
+| 團隊合作檢定 | Cooperative Check | 主導者 + 協助者（成功給予優勢） |
+| 經驗值 | Experience Points (XP) | 升級資源 |
+| 信用點數 | Credits (CR) | 購買貨幣 |
 
 ---
 
-## 4. Signature Mechanics (招牌機制)
+## 2. 五大屬性（Core Attributes）
 
-| 中文 | English | Notes |
-|------|---------|-------|
-| 覺醒者 | Awakener | Player characters who receive the system interface. |
-| 系統 | The System | Gamified interface granted by the gods. |
-| 覺醒 | Awakening | Moment the System activates. |
-| 法則漸侵 | Lawful Creep / Creeping Law Erosion | Core invasion mechanic — the otherworld's physics steadily seeps in; escalation over time. |
-| 法則衝突 | Law Conflict | Two physics systems collide; otherworld law takes priority (guns fail at rifts). |
-| 裂縫 | Rift | Dimensional tear / portal. |
-| 主裂縫 | Main Rift | Primary tear at the World Heart. |
-| 次級傳送門 | Secondary Portal | Lesser rifts spreading globally. |
-| 侵蝕區 | Erosion Zone | Area corrupted by rift law. |
-| 雙經驗值 / 雙EXP | Dual EXP | Two independent EXP pools: character EXP and class EXP. |
-| 經驗值 | Experience Points (EXP) | Also abbreviated **EXP**. |
-| 角色等級 | Character Level | Drives attribute points (5/level). |
-| 職業等級 | Class Level | Drives skill unlocks (cap: main 50, sub 15). |
-| 技能二元制 | Binary Skill System | A skill is either known or not (no Lv.1–10). |
-| 技能基礎威力 | Skill Base Power | Fixed numeric power of a skill. |
-| 冷卻 | Cooldown (CD) | Per-skill recovery. |
-| 回合制 | Turn-Based Combat | ~6 sec/turn; initiative = DEX + d20. |
-| 先攻 | Initiative | DEX + d20, high goes first. |
-| 標準動作 | Standard Action | Attack / skill / throw / item. |
-| 移動動作 | Move Action | Move to adjacent zone. |
-| 迅捷動作 | Swift Action | Switch weapon / simple interact / battle first-aid. |
-| 反應動作 | Reaction Action | Opportunity attack etc. |
-| 區域制 | Zone-Based Map | Distance tiers: same / near (1) / mid (2–3) / far (4–5) / extreme (6+). |
-| 衝刺 | Dash | Move 2 zones (Standard+Move). |
-| 短休整 | Short Rest | 10 min; potions, passives reset. |
-| 長休整 | Long Rest | 8 hrs; full HP/MP recovery, daily resets. |
-| 瀕死狀態 | Dying State | HP ≤ 0; CON checks to stabilize; fail 3× → death. |
-| 單人模式 | Solo Mode | Built-in adjustment for 1 player. |
-| 公會配給 | Guild Issue | Starting E-grade kit. |
+| 中文 | 英文（English Full Name (ABBR)） | 含義 |
+|------|------|------|
+| 槍法 | Aim (AIM) | 遠程武器精準度、彈道控制 |
+| 體能 | Physique (PHY) | 身體強度、負重、耐力 |
+| 戰術 | Tactics (TAC) | 戰場意識、聽音辨位、圈型預判 |
+| 駕駛 | Driving (DRV) | 載具操控與維修 |
+| 冷靜 | Calm (CLM) | 壓力下判斷、最終圈心理素質 |
+
+> 屬性加值記法：`AIMmod`、`PHYmod`、`TACmod`、`DRVmod`、`CLMmod`。
 
 ---
 
-## 5. Rarity System (稀有度)
+## 3. 衍生屬性（Derived Stats）
 
-| 等級 | 中文 | English | Color |
-|------|------|---------|-------|
-| E | 白·普通 | White · Common | White |
-| D | 綠·優良 | Green · Uncommon | Green |
-| C | 藍·稀有 | Blue · Rare | Blue |
-| B | 紫·獨特 | Purple · Unique | Purple |
-| A | 橙·傳說 | Orange · Legendary | Orange |
-| S | 紅·神話 | Red · Mythic | Red |
-
-*Equipment = base type + rarity tier. Equipment slots (部位): 武器 Weapon / 身體 Body / 腳部 Feet / 飾品 Accessory. 裝備箱 = Equipment Crate (random drop).*
-
-### Character Tier Titles by Level (等級稱號)
-| 等級區間 | 中文 | English |
-|---------|------|---------|
-| Lv.1–10 | E 級覺醒者 | E-Rank Awakener |
-| Lv.11–25 | D 級覺醒者 | D-Rank Awakener |
-| Lv.26–45 | C 級覺醒者 | C-Rank Awakener |
-| Lv.46–70 | B 級覺醒者 | B-Rank Awakener |
-| Lv.71–100 | A 級覺醒者 | A-Rank Awakener |
-| Lv.101+ | S 級覺醒者 | S-Rank Awakener |
+| 中文 | 英文（English Full Name (ABBR)） | 計算公式 |
+|------|------|------|
+| 生命值 | Hit Points (HP) | Lv1: 10+PHYmod；每級 +1d8(min 5)+PHYmod |
+| 負重上限 | Carry Capacity | PHY × 3 + 5 kg |
+| 先攻值 | Initiative (INIT) | d20 + TACmod + ⌊½ AIMmod⌋ |
+| 聽音範圍 | Hearing Range | TAC × 10 m |
+| 壓力閾值 | Stress Threshold | CLM × 2 + 5 |
+| 倒地計時 | Downed Timer | 3 回合 |
+| 移動速度 | Movement Speed | 正常 30 m/回合；奔跑 60 m/回合 |
+| 護甲穿透 | Armor Penetration (AP) | `⌊等級 ÷ 2⌋`，降低敵方有效 DR |
+| 部位倍率 | Hit-Location Multiplier | 軀幹 ×1.0 / 四肢 ×0.5 / 頭部 ×2.0 / 要害 ×2.5 |
+| 防具減傷 | Damage Reduction (DR) | 依頭盔/護甲等級 |
 
 ---
 
-## 6. Combat Classes (戰鬥職業, MC1–MC8)
+## 4. 技能（Skills，依屬性分組）
 
-| 代號 | 中文 | English Full Name (ABBR) | 定位 |
-|------|------|---------------------------|------|
-| MC1 | 前鋒 | Vanguard (MC1) | Melee tank / frontline. |
-| MC2 | 突擊者 | Assaulter (MC2) | Mobile melee / skirmisher. |
-| MC3 | 狙擊手 | Sniper (MC3) | Ranged physical / marksman. |
-| MC4 | 術士 | Warlock (MC4) | Magic DPS / AoE. |
-| MC5 | 守護者 | Guardian (MC5) | Defense tank / ally protect. |
-| MC6 | 暗行者 | Shadowrunner (MC6) | Stealth assassin / infiltration. |
-| MC7 | 戰鬥醫官 | Combat Medic (MC7) | Heal / sustain. |
-| MC8 | 狂戰士 | Berserker (MC8) | High-risk high-reward melee. |
-
-### Notable Combat Skills (招牌技能 — sample)
-| 中文 | English |
-|------|---------|
-| 猛擊 | Heavy Strike |
-| 鐵壁 | Iron Wall |
-| 旋風斬 | Whirlwind Slash |
-| 致命突刺 | Lethal Thrust |
-| 精準射擊 | Precision Shot |
-| 魔力彈 / 魔力護盾 | Mana Bolt / Mana Shield |
-| 守護誓言 / 神聖壁壘 | Guardian Oath / Holy Bastion |
-| 潛行 / 暗殺 | Stealth / Assassinate |
-| 急救 / 治療彈 | First Aid / Healing Shot |
-| 狂暴斬 / 血祭 | Berserk Slash / Blood Sacrifice |
+**Aim (AIM)**：手槍射擊 Pistol / 衝鋒槍射擊 SMG / 步槍射擊 Rifle / 狙擊射擊 Sniper / 霰彈槍射擊 Shotgun / 輕機槍射擊 LMG / 弩箭射擊 Crossbow / 雙持射擊 Dual-Wield
+**Physique (PHY)**：近戰搏鬥 Melee / 奔跑 Sprint / 攀爬 Climb / 游泳 Swim / 負重 Carry
+**Tactics (TAC)**：察覺 Perception / 隱匿 Stealth / 追蹤 Track / 圈型預判 Zone Prediction / 戰術指揮 Tactical Command / 先發制人 First Strike / 聽音辨位 Acoustic Location
+**Driving (DRV)**：陸地駕駛 Land Driving / 水域駕駛 Water Driving / 飛行駕駛 Flight Driving / 載具維修 Vehicle Repair / 越野駕駛 Off-Road Driving
+**Calm (CLM)**：壓力抵抗 Stress Resistance / 被伏擊反應 Ambush Reaction / 最終圈冷靜 Final-Circle Composure / 醫療急救 First Aid / 說服·威嚇 Persuade / Intimidate
 
 ---
 
-## 7. Life Classes (生活職業, SC1–SC8)
+## 5. 角色背景（Backgrounds / Roles）
 
-| 代號 | 中文 | English Full Name (ABBR) |
-|------|------|---------------------------|
-| SC1 | 鍛造師 | Blacksmith (SC1) |
-| SC2 | 煉金師 | Alchemist (SC2) |
-| SC3 | 探索者 | Explorer (SC3) |
-| SC4 | 追跡者 | Tracker (SC4) |
-| SC5 | 交涉者 | Negotiator (SC5) |
-| SC6 | 廚師 | Cook (SC6) |
-| SC7 | 分析師 | Analyst (SC7) |
-| SC8 | 商人 | Merchant (SC8) |
-
-*Sub-class cap Lv.15; nodes Lv.1/5/10/15 (Apprentice → Professional → Expert → Master).*
+| 中文 | 英文 | 背景專長（Background Feat） |
+|------|------|------|
+| 退伍軍人 | Veteran | 軍事訓練 Military Training |
+| 運動員 | Athlete | 爆發體能 Burst Physique |
+| 賽車手 | Racer | 人車合一 One with the Machine |
+| 獵人 | Hunter | 荒野追跡 Wilderness Tracking |
+| 軍醫 | Medic | 戰地急救 Battlefield First Aid |
+| 技師 | Technician | 爆破與維修 Demolition & Repair |
 
 ---
 
-## 8. Awakening Skills (覺醒技能, d20 draw)
+## 6. 敵方難度級別（Enemy Tiers）
 
-| d20 | 中文 | English Full Name (ABBR) |
-|-----|------|---------------------------|
-| 1 | 戰鬥狂熱 | Battle Frenzy |
-| 2 | 死裡逃生 | Cheat Death |
-| 3 | 魔力回流 | Mana Reflux |
-| 4 | 影步 | Shadow Step |
-| 5 | 靈魂感知 | Soul Sense |
-| 6 | 不屈 | Unshakeable |
-| 7 | 時間感應 | Time Sense |
-| 8 | 武器共鳴 | Weapon Resonance |
-| 9 | 生命掠奪 | Life Leech |
-| 10 | 反擊架勢 | Counter Stance |
-| 11 | 孤狼 | Lone Wolf |
-| 12 | 魔物獵人 | Monster Hunter |
-| 13 | 暴走 | Rampage |
-| 14 | 元素適應 | Elemental Adaptation |
-| 15 | 裝備大師 | Equipment Master |
-| 16 | 治癒光環 | Healing Aura |
-| 17 | 分身 | Doppelganger |
-| 18 | 技能模仿 | Skill Mimic |
-| 19 | 重力操控 | Gravity Control |
-| 20 | 命運之骰 | Die of Fate |
+| 中文 | 英文 | 星級 | 說明 |
+|------|------|:---:|------|
+| 菜鳥 | Rookie | ★ | 新手，不可預測 |
+| 穩健 | Steady | ★★ | 受過訓練的熟手 |
+| 突擊 | Assault | ★★★ | 主動追殺的獵手 |
+| 伏擊 | Ambush | ★★★ | 守株待兔的狙擊者 |
+| 職業 | Professional | ★★★★ | 分工明確的軍隊級小隊 |
+| 冠軍 | Champion | ★★★★★ | 傳奇，以預判碾壓 |
 
-*Each has 3 evolutions (原始→進化I→進化II). Drawn 1d20 at creation (Artist may reroll).*
+> 敵方參賽者總稱：**怪物圖鑑**中的「敵方參賽者」= Enemy Contestant。
 
 ---
 
-## 9. Major Factions & Invaders (主要勢力與入侵者)
+## 7. 宿敵類型（Nemesis Types，單人模式）
 
-### The Six Beastman Clans (六大氏族)
-| 中文 | English | Associated Deity |
-|------|---------|------------------|
-| 人狼氏族 | Werewolf Clan | 科塔爾 Kotal (Wolf God) |
-| 熊人氏族 | Bearman Clan | 古拉姆 Gulam (Mountain King) |
-| 貓人氏族 | Catman Clan | 希爾薇婭 Sylvia (Shadow Mother) |
-| 黑蛇氏族 | Black Serpent Clan | 墨爾基斯 Malkis (Venom Lord) |
-| 鷹人氏族 | Eagleman Clan | 澤菲羅斯 Zephyros (Sky King) |
-| 狐人氏族 | Foxman Clan | 伊露娜 Iluna (Mirage Princess) |
-
-### Human-side & Neutral Factions
-| 中文 | English |
-|------|---------|
-| 黎明之塔 | Tower of Dawn (Tokyo guild HQ) |
-| 公會 (GAGA) | The Guild (GAGA) |
-| 奧賽庫斯王國 | Osaikus Kingdom (otherworld human realm) |
-| 矮人族 | Dwarves |
-| 精靈 | Elves |
-| 黑暗精靈 | Dark Elves |
-| 半人馬 | Centaurs |
-| 樹人 | Treants |
-| 鮫人 | Merfolk (Shark-kin) |
-| 魚人 | Fishmen |
-| 白蛇族 | White Serpent Tribe |
-| 龍族 | Dragons |
-| 世界樹 | World Tree |
+| 中文 | 英文 |
+|------|------|
+| 鏡像宿敵 | Mirror Nemesis |
+| 仇敵 | Sworn Enemy |
+| 師徒宿敵 | Mentor–Student Nemesis |
+| 傳奇狩獵者 | Legendary Hunter |
 
 ---
 
-## 10. Deities & Cosmic Beings (神祇與宇宙存在)
+## 8. 模式與參賽者稱謂（Modes & Contestant Terms）
 
-| 中文 | English Full Name (ABBR) | Role / Divine Class |
-|------|--------------------------|---------------------|
-| 奧賽庫斯 | Osaikus | God of Light — human-side main god, System commissioner. (Class: Radiant Knight) |
-| Collector | Collector | God of Play — creator of the System. (Class: Game Master) |
-| 尤格德拉 | Yggdra | World Tree Spirit — primal being. (No class) |
-| 伊格納羅斯 | Ignaros | Primordial Dragon Ancestor — sleeping. (No class) |
-| 科塔爾 | Kotal | Wolf God — Werewolf Clan. (Class: Moon Hunter) |
-| 古拉姆 | Gulam | Mountain King — Bearman Clan. (Class: Mountain Apostle) |
-| 希爾薇婭 | Sylvia | Shadow Mother — Catman Clan. (Class: Shadow Dancer) |
-| 墨爾基斯 | Malkis | Venom Lord — Black Serpent Clan. (Class: Venom Sage) |
-| 澤菲羅斯 | Zephyros | Sky King — Eagleman Clan. (Class: Storm Herald) |
-| 伊露娜 | Iluna | Mirage Princess — Foxman Clan. (Class: Mirage Weaver) |
-| 安格爾威德 | Angerwide | Dragon God — Dragons. (Class: Dragonborn) |
-| 弗雷格拉 | Fregra | God of Death. (Class: Death Speaker) |
-| 莉莉絲 | Lilith | Goddess of Life. (Class: Life Weaver) |
-| 赫拉伯根 | Herabergen | God of Wisdom. (Class: Arcane Scholar) |
-| 艾希 | Aish | Goddess of Ice. (Class: Frost Walker) |
-| 阿比斯 | Abyss | The Void Abyss — non-deity phenomenon, true cost of rift pacts. |
-
-### Known Demigods (半神) — sample
-| 中文 | English |
-|------|---------|
-| 盧修斯 | Lucius |
-| 艾琳 | Eileen |
-| 米拉 | Mira |
-| 維諾 | Vino |
-| 蓋爾 | Gale |
-| 九重 | Kyūjū (Ninefold) |
-| 熔鱗 | Molten-Scale |
-| 巴爾德 | Balder (dwarf smith) |
-| 瑟蘭 | Seran (elf) |
-| 維絲拉 | Vesla (dark elf) |
-| 歐克 | Oak (treant) |
-| 瑪麗娜 | Marina (merfolk) |
-| 深淵鰭 | Abyssal-Fin (fishman) |
-| 白 | Bai (white serpent) |
+| 中文 | 英文 |
+|------|------|
+| 單人模式 | Solo Mode |
+| 小隊模式 | Squad Mode |
+| 參賽者 | Contestant |
+| 孤狼 | Lone Wolf |
+| 倖存者 | Survivor |
+| 吃雞（獲得最終勝利） | Win / "Chicken Dinner" (final victory) |
 
 ---
 
-## 11. Key Place Names (重要地名)
+## 9. 地圖名稱（Maps / Battlefield Maps）
 
-| 中文 | English | Notes |
-|------|---------|-------|
-| 地球 | Earth | Modern world. |
-| 艾瑟瑞亞 | Aetheria | The otherworld. |
-| 世界之心 | World Heart | Source of the Main Rift; S20 finale. |
-| 東京 | Tokyo | Dawn Tower HQ; highest rift density. |
-| 上海（龍門站） | Shanghai (Dragon Gate Station) | |
-| 紐約（鐵壁要塞） | New York (Iron Bastion) | |
-| 倫敦（圓桌堡） | London (Round Table Fort) | |
-| 聖保羅（翡翠聖所） | São Paulo (Emerald Sanctuary) | |
-| 獸人之森 | Beastman Forest | Six-clan territory. |
-| 人類領地 | Human Territory | Osaikus Kingdom. |
-| 王都·奧賽庫斯城 | Capital · Osaikus City | Light-god temple. |
-| 自然領域 / 世界樹 | Nature Realm / World Tree | Law core. |
-| 內海與外海 | Inner & Outer Seas | Merfolk / Fishmen. |
-| 上古戰場沙漠 | Ancient Battlefield Desert | Pre-civilization ruins. |
-| 龍島 | Dragon Isle | Dragon God's guarded land. |
-| 新宿廢墟 | Shinjuku Ruins | S1. |
-| 避難所地下停車場 | Shelter Underground Parking | S1. |
-| 黎明之塔 | Tower of Dawn | S2 guild HQ. |
-| 灣岸工業區 | Bayside Industrial Zone | S2. |
-| 涉谷十字路口 | Shibuya Crossing | S4. |
-| 異世界人類邊境哨站 | Otherworld Human Border Outpost | S6. |
-| 貓人狩獵場 | Catman Hunting Grounds | S6. |
-| 熊人氏族邊境要塞 | Bearman Border Fortress | S7. |
-| 中立貿易站 | Neutral Trading Post | S7. |
-| 黑蛇神殿 | Black Serpent Temple | S10. |
-| 鷹人天空堡壘 | Eagleman Sky Fortress | S10. |
-| 龍神殿 | Dragon God Temple | S14. |
-| 伊露娜的幻境迷宮（千面之城） | Iluna's Mirage Labyrinth (City of a Thousand Faces) | S18. |
-| Collector 的遊戲空間 | Collector's Game Space | S19. |
+| 檔名 | 中文 | 英文（鎖定） | 備註 |
+|------|------|------|------|
+| M1_Erangel新手島.svg | Erangel 新手島 | **Erangel (Newbie Island)** | 廢棄蘇聯軍事島嶼（PUBG 原名保留） |
+| M2_Sanhok叢林城.svg | Sanhok 叢林城 | **Sanhok (Jungle City)** | 熱帶叢林廢棄度假城（PUBG 原名保留） |
+| M3_Miramar沙漠.svg | Miramar 沙漠 | **Miramar (Desert)** | 沙漠廢棄軍事基地（PUBG 原名保留） |
+| M4_Vikendi雪地.svg | Vikendi 雪地 | **Vikendi (Snowfield)** | 雪原（PUBG 原名保留） |
+| M5_眾神黃昏.svg | 眾神黃昏 | **Ragnarök** | 諸神黃昏 / Twilight of the Gods |
+| M6_夜霧島.svg | 夜霧島 | **Night Mist Island** | 單人 S6 地圖 |
+| M7_鹽漠.svg | 鹽漠 | **Salt Flats** | 單人 S7 地圖 |
+| M8_鐵鏽帶工業園區.svg | 鐵鏽帶工業園區 | **Rust Belt Industrial Park** | 單人 S8 地圖 |
+| M9_湮沒之都.svg | 湮沒之都 | **Drowned City** | 單人 S9 地圖 |
+| M10_天梯競技場.svg | 天梯競技場 | **Ascension Arena** | 單人 S10 地圖 |
+
+> PUBG 系地圖（Erangel / Sanhok / Miramar / Vikendi）為原作專有名詞，保留不譯，僅翻譯中文描述後綴。
 
 ---
 
-## 12. Scenario English Titles (劇本英譯, S1–S20)
+## 10. 劇本標題（Scenarios）
 
-*Five seasons: 覺醒之章 Awakening Chapter / 抗爭之章 Resistance Chapter / 遠征之章 Expedition Chapter / 決戰之章 Final Battle Chapter / 神臨之章 Godfall Chapter.*
-
-| ID | 中文標題 | English Title | Season |
-|----|----------|---------------|--------|
-| S1 | 覺醒之日 | Day of Awakening | 1 |
-| S2 | 公會召喚 | Guild Summons | 1 |
-| S3 | 侵蝕區深處 | Depths of the Erosion Zone | 1 |
-| S4 | 六柱陰影 | Shadow of the Six Pillars | 1 |
-| S5 | 遠征準備 | Expedition Prep | 2 |
-| S6 | 穿越裂縫 | Through the Rift | 2 |
-| S7 | 盟友與敵人 | Allies and Enemies | 2 |
-| S8 | B 級威脅 | B-Rank Threat | 2 |
-| S9 | 深淵遠征 | Abyssal Expedition | 3 |
-| S10 | 氏族內幕 | Clan Intrigue | 3 |
-| S11 | 神之影 | Shadow of the God | 3 |
-| S12 | 王國的請求 | The Kingdom's Plea | 3 |
-| S13 | 全面戰爭 | Total War | 4 |
-| S14 | 龍島遠征 | Dragon Isle Expedition | 4 |
-| S15 | 神戰前夜 | Eve of the Godwar | 4 |
-| S16 | 六柱降臨 | Descent of the Six Pillars | 4 |
-| S17 | 神之門 | Gate of the Gods | 5 |
-| S18 | 背叛的狐神 | The Betraying Fox-God | 5 |
-| S19 | Collector 的最終遊戲 | Collector's Final Game | 5 |
-| S20 | 兩個世界的命運 | Fate of Two Worlds | 5 |
-
-### S20 Ending Branches (結局分歧)
-| 中文 | English |
-|------|---------|
-| 分離 | Separation |
-| 征服 | Conquest |
-| 共存 | Coexistence |
-| 犘牲 | Sacrifice |
-| 墮落 | Corruption |
+| 檔名 | 中文 | 英文（鎖定） | 建議等級 | 地圖 |
+|------|------|------|:---:|------|
+| s01_新手試煉.md | 新手試煉 | **Novice Trial** | 1–2 | Erangel (Newbie Island) |
+| s02_叢林城巷戰.md | 叢林城巷戰 | **Jungle City Street War** | 3–4 | Sanhok (Jungle City) |
+| s03_沙漠軍事基地.md | 沙漠軍事基地 | **Desert Military Base** | 5–6 | Miramar (Desert) |
+| s04_雪地生存競賽.md | 雪地生存競賽 | **Snowfield Survival Contest** | 7–8 | Vikendi (Snowfield) |
+| s05_終極戰場.md | 終極戰場 | **The Ultimate Battlefield** | 9–10 | 混合 Mixed |
+| s06_倖存者.md | 倖存者 | **The Survivor** | 1–2 | Night Mist Island |
+| s07_獵人與獵物.md | 獵人與獵物 | **Hunter and Prey** | 3–4 | Salt Flats |
+| s08_孤狼試煉.md | 孤狼試煉 | **Lone Wolf Trial** | 5–6 | Rust Belt Industrial Park |
+| s09_最後一場.md | 最後一場 | **The Last Match** | 7–8 | Drowned City |
+| s10_傳奇終局.md | 傳奇終局 | **Legendary Endgame** | 9–10 | Ascension Arena |
 
 ---
 
-## 13. Catalogs & Source Books (圖鑑與來源書)
+## 11. 圖鑑（Catalogs / Compendiums）
 
-| 中文檔名 | English Catalog Name |
-|----------|----------------------|
-| 介紹.txt | Introduction |
-| 異界入侵TRPG_玩家規則書 | Otherworld Invasion TRPG — Player Rulebook |
-| 異界入侵TRPG_GM規則書 | Otherworld Invasion TRPG — GM Rulebook |
-| 職業系統規格 | Class System Specification |
-| 怪物圖鑑 | Monster Compendium |
-| 裝備與物品圖鑑 | Equipment & Item Compendium |
-| 神祇完整圖鑑 | Complete Deity Compendium |
-| 半神圖鑑 | Demigod Compendium |
-| 戰鬥職業技能圖鑑 | Combat Class Skill Compendium |
-| 生活職業技能圖鑑 | Life Class Skill Compendium |
-| 覺醒技能圖鑑 | Awakening Skill Compendium |
-| 挑釁與挑戰反應表 | Taunt & Challenge Reaction Table |
-| 鍛造煉金烹飪規則 | Forging, Alchemy & Cooking Rules |
-| GM裂縫生成與怪物模板 | GM Rift Generation & Monster Templates |
-| 任務線總覽 | Quest Line Overview |
-
-*Sheet files (sheets/): 空白玩家角色卡 Blank Player Sheet / 範例玩家角色卡 Sample Player Sheet / 空白NPC角色卡 Blank NPC Sheet / 空白敵人角色卡 Blank Enemy Sheet / NPC角色卡合集 NPC Sheet Collection / 敵人角色卡合集 Enemy Sheet Collection / 半神角色卡合集 Demigod Sheet Collection / 神祇角色卡合集 Deity Sheet Collection.*
-*Maps (maps/): 世界地圖_雙界 World Map — Two Realms / 地球據點地圖_GAGA Earth Stronghold Map (GAGA) / 異世界地圖_艾瑟瑞亞 Aetheria Map.*
+| 中文 | 英文（鎖定） | 說明 |
+|------|------|------|
+| 怪物圖鑑 | **Monster Compendium** (Enemy Contestant Codex) | 敵方參賽者圖鑑（含 AI 行為） |
+| 物品圖鑑 | **Item Compendium** (Equipment Codex) | 武器 / 防具 / 配件 / 消耗品 / 載具 |
 
 ---
 
-## 14. Status Effects (狀態效果)
+## 12. 簽名機制與能力（Signature Mechanics & Abilities）
 
-| 中文 | English |
-|------|---------|
-| 暈眩 | Stun |
-| 流血 | Bleed |
-| 燃燒 | Burn |
-| 冰凍 | Freeze |
-| 麻痺 | Paralysis |
-| 中毒 | Poison |
-| 強化 | Buff (Empower) |
-| 護盾 | Shield (temp HP) |
-| 瀕死 | Dying |
-
----
-
-## 15. Key Items & Consumables (關鍵道具與消耗品)
-
-| 中文 | English |
-|------|---------|
-| 金幣 | Gold (G) |
-| 初/中/高/特級治療藥水 | Lesser / Common / Greater / Supreme Healing Potion |
-| 初/中/高級魔力藥水 | Lesser / Common / Greater Mana Potion |
-| 解毒劑 | Antidote |
-| 異界結晶 | Otherworld Crystal |
-| 裝備箱 | Equipment Crate |
-| 穩定魔力晶體 | Stabilized Mana Crystal |
-| 異界合金 | Otherworld Alloy |
-| 穿越引導符文 | Crossing Guidance Rune |
-| 龍鱗 | Dragon Scale |
-| 賢者之石(偽) | Philosopher's Stone (Fake) |
+| 中文 | 英文（English Full Name (ABBR)） | 說明 |
+|------|------|------|
+| 核心循環 | Core Loop | 降落選點 → 搜刮物資 → 遭遇交戰 → 縮圈遷移 → 最終決戰 |
+| 壓力系統 | Stress System | 四階段（冷靜 / 緊張 / 恐慌 / 崩潰） |
+| 縮圈系統 | Zone System | 安全區逐圈收縮 |
+| 安全區（圈型） | Safe Zone (the Circle) | 圈外持續電場傷害 |
+| 圈外傷害（電場傷害） | Out-of-Zone Damage (Electric Field Damage) | 無視防具減傷 |
+| 單人宿敵 | Solo Nemesis | 單人模式專屬有名字的對手 |
+| 動態淘汰系統 | Dynamic Elimination System | NPC 之間的自行交戰 |
+| 第三方介入 | Third-Party Intervention | 槍戰引來其他小隊/孤狼 |
+| 空投 | Airdrop | 金色物資箱（獨特裝備） |
+| 紅區轟炸 | Red Zone Bombing | 隨機區域砲擊 |
+| 無線電塔 | Radio Tower | 區域掃描 / 空投標記 / 宿敵位置 |
+| 自救注射器 | Self-Revive Syringe | HP 歸零自動觸發，恢復 1 HP |
+| 連發射擊 | Burst Fire | 每多一發 DC +1 |
+| 火力壓制 | Suppressing Fire | LMG 指定區域壓制 |
+| 三發定律 | Three-Round Rule | 遭遇戰 3–8 回合內結束的設計原則 |
+| 孤狼直覺 | Lone Wolf Instinct | 危險感知 / 逃生路線 / 資源嗅覺 |
+| 聽覺補償 | Auditory Compensation | 單人模式聽力加成 |
 
 ---
 
-## 16. Rift & Monster Threat Tiers (裂縫與威脅等級)
+## 13. 壓力階段（Stress Stages）
 
-| 中文 | English |
-|------|---------|
-| E/D/C/B/A/S 級裂縫 | E/D/C/B/A/S-Rank Rift |
-| 挑戰等級 | Challenge Rating (CR) |
-| 低階魔物 | Low-Rank Monster (Lv.1–15) |
-| 中階魔物 | Mid-Rank Monster (Lv.15–40) |
-| 高階魔物 | High-Rank Monster (Lv.40–70) |
-| Boss 級 | Boss-Rank |
-| 氏族精銳 | Clan Elite (Lv.80+) |
-| 主神投影 | Chief-God Projection |
-| 主神本體 | Chief-God True Body |
-
-*Sample monsters: 虛空鼠 Void Rat / 石像鬼 Gargoyle / 酸液蛞蝓 Acid Slug / 影狼 Shadow Wolf / 鋼角犀 Steel-Horn Rhino / 幽靈法師 Ghost Mage / 深淵騎士 Abyss Knight / 瘟疫魔 Plague Demon / 裂縫聚合體 Rift Aggregator / 熔岩守護者·卡格納斯 Magma Guardian Kargnus / 人狼獵手 Werewolf Hunter / 熊人狂戰士 Bearman Berserker / 黑蛇暗殺者 Black Serpent Assassin.*
+| 中文 | 英文 | 壓力值範圍 | 效果 |
+|------|------|------|------|
+| 冷靜 | Calm | < 閾值 50% | 無負面效果 |
+| 緊張 | Tense | 閾值 50–74% | 槍法檢定劣勢 |
+| 恐慌 | Panic | 閾值 75–99% | 槍法 + 戰術檢定劣勢 |
+| 崩潰 | Breakdown | ≥ 閾值 100% | 每回合 d6 隨機行動 |
 
 ---
 
-## 17. Known NPC Names (關鍵 NPC，按出場)
+## 14. 圈型走向（Zone Shapes）
 
-| 中文 | English | 出場 |
-|------|---------|------|
-| 田中教官 | Instructor Tanaka | S1 |
-| 佐藤醫師 | Dr. Sato | S1 |
-| 會長·黑崎 | Chairman Kurosaki | S2 |
-| 情報官·山田 | Intelligence Officer Yamada | S2 |
-| 佐藤 (D級覺醒者) | Sato (D-Rank Awakener) | S3 |
-| 人狼斥候長·格魯克 | Werewolf Scout Captain Gruk | S4 |
-| 公會參謀長·武田 | Guild Chief of Staff Takeda | S4 |
-| 熔岩守護者·卡格納斯 | Magma Guardian Kargnus | S8 |
+| 中文 | 英文 |
+|------|------|
+| 中央收束 | Central Contraction |
+| 邊緣漂移 | Edge Drift |
+| 跳躍翻轉 | Jump Reversal |
+| 水域終結 | Watery End |
+| 建築鎖定 | Building Lock |
 
 ---
 
-*End of glossary v1.0. This is a living term-lock — additions should preserve the Chinese-left / English-right layout and the (ABBR) convention for stats and abilities.*
+## 15. 狀態效果（Status Effects）
+
+| 中文 | 英文 |
+|------|------|
+| 倒地 | Downed |
+| 減速 | Slowed |
+| 燃燒 | Burning |
+| 煙霧遮蔽 | Smoke Obscured |
+| 疼痛 | Pain |
+| 疲勞 | Fatigued |
+| 耳鳴 | Ringing Ears |
+| 致盲 | Blinded |
+| 火力壓制 | Suppressed |
+| 虛弱（自救後） | Weakened (post self-revive) |
+
+---
+
+## 16. 天氣（Weather）
+
+| 中文 | 英文 |
+|------|------|
+| 晴天 | Clear |
+| 陰天 | Overcast |
+| 濃霧 | Dense Fog |
+| 暴雨 | Heavy Rain |
+| 沙塵暴 | Sandstorm |
+| 暴風雪 | Blizzard |
+| 雷暴 | Thunderstorm |
+
+---
+
+## 17. 物資等級（Loot Tiers）
+
+| 中文 | 英文 | 標記色 |
+|------|------|------|
+| 貧瘠 | Scarce | 灰 Gray |
+| 普通 | Common | 綠 Green |
+| 豐富 | Abundant | 藍 Blue |
+| 軍用 | Military | 紫 Purple |
+| 空投 | Airdrop | 金 Gold |
+
+---
+
+## 18. 專長（Feats，編號鎖定）
+
+**槍械專長 (Gunnery Feats, G)**：G1 步槍專精 Rifle Specialization / G2 狙擊精英 Sniper Elite / G3 近戰射手 Close-Quarters Shooter / G4 手槍快手 Quick-Draw Pistol / G5 雙持射手 Dual-Wielder
+**生存專長 (Survival Feats, S)**：S1 快速搜刮 Quick Loot / S2 強效醫療 Potent Medicine / S3 隱匿移動 Silent Move / S4 攀爬專家 Climb Expert / S5 鋼鐵意志 Iron Will
+**戰術專長 (Tactical Feats, T)**：T1 小隊指揮 Squad Command / T2 先發制人 First Strike / T3 冷靜頭腦 Cool Head / T4 聽音辨位 Acoustic Location / T5 戰術翻滾 Tactical Roll
+**駕駛專長 (Driving Feats, D)**：D1 越野駕駛 Off-Road Driving / D2 載具維修 Vehicle Repair / D3 載具戰鬥 Vehicle Combat / D4 飛行執照 Flight License / D5 移動軍火庫 Mobile Arsenal
+**巔峰專長 (Pinnacle Feats, P, Lv10)**：P1 戰場死神 Reaper of the Battlefield / P2 不死之身 Immortal / P3 傳奇車手 Legendary Driver
+
+---
+
+## 19. 動作經濟（Action Economy）
+
+| 中文 | 英文 |
+|------|------|
+| 戰術射擊 | Tactical Shot |
+| 精準射擊 | Aimed Shot |
+| 壓制射擊 | Suppressing Shot |
+| 戰術動作 | Tactical Action |
+| 自由動作 | Free Action |
+| 附贈動作 | Bonus Action |
+| 反應動作 | Reaction |
+| 換彈匣 | Reload |
+| 救援隊友 | Revive Ally |
+| 投擲道具 | Throw Item |
+
+---
+
+## 20. 裝備類別速查（Equipment Categories）
+
+| 中文 | 英文 |
+|------|------|
+| 武器（手槍 / 衝鋒槍 / 突擊步槍 / 狙擊槍 / 霰彈槍 / 輕機槍 / 十字弩 / 近戰） | Weapon (Pistol / SMG / AR / SR / Shotgun / LMG / Crossbow / Melee) |
+| 防具（頭盔 / 軀幹） | Armor (Helmet / Torso) |
+| 配件（瞄具 / 槍口 / 彈匣 / 握把 / 槍托） | Attachment (Scope / Muzzle / Magazine / Grip / Stock) |
+| 消耗品 | Consumable |
+| 載具 | Vehicle |
+
+> 具名槍械（P92、AKM、AWM、M416、Kar98k 等）均為現實槍械專有名詞，**保留原英文名不譯**。
+
+---
+
+*本術語表為「絕地戰場 / Last Stand TRPG」翻譯之唯一權威來源。新增術語請回寫本表以保持一致。*

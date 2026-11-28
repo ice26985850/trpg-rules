@@ -1,310 +1,250 @@
-# 絕地戰場 / Last Stand TRPG — 中英術語對照表 (Bilingual Glossary)
+# 英雄聯盟 TRPG — 中英術語鎖定表（Bilingual Glossary）
 
-> **用途**：本表鎖定「絕地戰場」（Last Stand TRPG）規則集中所有關鍵術語的官方中→英譯法，供全書翻譯統一使用。
-> **說明**：左欄中文為 *參考用原文*（刻意保留，非漏譯）。英譯在本規則集內為 **唯一標準譯法**，後續所有書冊、劇本、圖鑑、角色卡翻譯必須與本表一致。
-> **參考作品**：PUBG（絕地求生 / PlayerUnknown's Battlegrounds）大逃殺改編 TRPG。
+> **規則集英文名（顯示名 / Display Name）**：**League of Legends TRPG**
+> 說明：「英雄聯盟」是《League of Legends》（英雄聯盟／LOL，Riot Games）的繁體中文譯名。為忠實且可被國際社群辨識，本專案統一採用 **"League of Legends TRPG"** 作為標題，全文件一致使用，不混用 "LoL TRPG" 等其他寫法。
+> 世界觀名稱 **Runeterra（符文之地）** 亦為官方英文名，直接使用。
+
+本文件為**參照型詞彙表（reference glossary）**：左欄保留中文是刻意的（便於譯者回查原稿），中文出現在此表中**不視為翻譯遺漏**。所有 LoL 既有專有名詞（區域、英雄）一律使用 Riot 官方英文名，逐字照錄，不另行音譯。
 
 ---
 
-## 0. 規則集英文名（Canonical Display Name）
+## 一、區域與陣營（Regions / Factions）
 
-| 中文 | 英文（鎖定顯示名） | 備註 |
+| 中文 | English (official LoL name) | 備註 |
 |------|------|------|
-| 絕地戰場 | **Last Stand TRPG** | 絕地 = last stand / desperate final stand；戰場 = battlefield。最忠實且自然的譯法，同時與商標「Battlegrounds」區隔。 |
-
-> **命名抉擇說明**：已考量 `Battlegrounds TRPG`（呼應 PUBG 血統、但丟失「絕地」語義）與 `Final Battlefield TRPG`（字面直譯但略生硬）。最終採 **Last Stand TRPG**：完整保留「絕地（last stand）」之絕境意涵，且作為產品名乾淨易讀。全規則集一律使用此名。
+| 符文之地 | Runeterra | 世界總稱 |
+| 德瑪西亞 | Demacia | — |
+| 諾克薩斯 | Noxus | — |
+| 艾歐尼亞 | Ionia | — |
+| 弗雷爾卓德 | Freljord | — |
+| 恕瑞瑪 | Shurima | — |
+| 比爾吉沃特 | Bilgewater | — |
+| 皮爾特沃夫 | Piltover | 簡稱「皮城」 |
+| 佐安 | Zaun | 簡稱「祖安」 |
+| 暗影島 | Shadow Isles | — |
+| 虛空 | the Void | 冠詞 the 固定 |
+| 雙城（皮城 & 佐安） | the Twin Cities (Piltover & Zaun) | 奧術 DLC 主題 |
+| 黑曜之環 | the Obsidian Circle | 本作原創反派組織（homebrew） |
 
 ---
 
-## 1. 核心系統與骰子（Core System & Dice）
+## 二、關鍵英雄 / NPC（Key Champions & NPCs）
 
-| 中文 | 英文（English Full Name (ABBR)） | 說明 |
+### 2.1 區域出身英雄名冊（八區，見玩家規則書 §4.4）
+
+| 區域 | 導師型 | 盟友型 | 宿敵型 | English |
+|------|------|------|------|------|
+| 德瑪西亞 | 蓋倫 | 拉克絲 | 賽勒斯 | Garen / Lux / Sylas |
+| 諾克薩斯 | 斯溫 | 德萊厄斯 | 卡特蓮娜 | Swain / Darius / Katarina |
+| 艾歐尼亞 | 卡瑪 | 艾瑞莉婭 | 劫 | Karma / Irelia / Zed |
+| 弗雷爾卓德 | 艾希 | 布朗姆 | 麗珊卓 | Ashe / Braum / Lissandra |
+| 恕瑞瑪 | 納瑟斯 | 阿祈爾 | 雷尼克頓 | Nasus / Azir / Renekton |
+| 比爾吉沃特 | 剛普朗克 | 好運姐 | 派克 | Gangplank / Miss Fortune / Pyke |
+| 皮爾特沃夫 | 杰西 | 凱特琳 | 維克特 | Jayce / Caitlyn / Viktor |
+| 暗影島 | 瑟雷西 | 克黎思妲 | 赫克林 | Thresh / Kalista / Hecarim |
+
+### 2.2 主線 Boss（Main Bosses）
+
+| 中文 | English | 說明 |
 |------|------|------|
-| 核心判定公式 | Core Check Formula | `d20 + AM + PB ≥ DC` |
-| d20 系統 | d20 System | 主要判定骰種 |
-| 屬性加值 | Attribute Modifier (AM) | `AM = ⌊(屬性值 − 10) ÷ 2⌋` |
-| 熟練加值 | Proficiency Bonus (PB) | 隨等級成長，Lv1–4 = +2 |
-| 難度等級 | Difficulty Class (DC) | GM 設定之目標值 |
-| 自然骰 1 | Natural 1 | 大失敗（自動失敗） |
-| 自然骰 20 | Natural 20 | 必定命中；觸發「精準命中」 |
-| 大成功 | Critical Success | 最終結果 ≥ DC+5 |
-| 精準命中 | Precision Hit | 自然 20 時傷害骰取最大值 |
-| 優勢 | Advantage | 擲兩顆 d20 取高 |
-| 劣勢 | Disadvantage | 擲兩顆 d20 取低 |
-| 對抗檢定 | Contest Check | 雙方各擲，高者勝 |
-| 團隊合作檢定 | Cooperative Check | 主導者 + 協助者（成功給予優勢） |
-| 經驗值 | Experience Points (XP) | 升級資源 |
-| 信用點數 | Credits (CR) | 購買貨幣 |
+| 鍛造大師維克托 | Forge Master Viktor | 黑曜之環首席鍛造師（本作定位） |
+| 遠古冰裔·凜冬之父 | Ancient Iceborn — Father of Winter | 本作原創 Boss（homebrew）⚑ |
+| 禁忌飛昇者 | the Forbidden Ascended | 本作原創 Boss（homebrew）⚑ |
+| 虛空先知馬爾札哈 | Malzahar, the Void Prophet | 終章真幕後黑手 |
+| 深淵海妖 | the Abyssal Siren | 支線 Boss（homebrew）⚑ |
+| 維克特（不完全體） | Incomplete Viktor | 支線 Boss |
+| 怨靈之主 | the Wraith Lord | 支線 Boss（homebrew）⚑ |
+| 冰原巨獸 | the Icefield Behemoth | 支線野怪 Boss |
+| 沙蟲 | the Sandworm | 支線野怪 Boss |
+| 吉茵珂絲／爆炸小姐 | Jinx / "the Loose Cannon" | 奧術 DLC Boss |
 
----
+### 2.3 奧術 DLC 原創角色（Arcane DLC characters — from Netflix *Arcane*, official names）
 
-## 2. 五大屬性（Core Attributes）
-
-| 中文 | 英文（English Full Name (ABBR)） | 含義 |
+| 中文 | English | 來源 |
 |------|------|------|
-| 槍法 | Aim (AIM) | 遠程武器精準度、彈道控制 |
-| 體能 | Physique (PHY) | 身體強度、負重、耐力 |
-| 戰術 | Tactics (TAC) | 戰場意識、聽音辨位、圈型預判 |
-| 駕駛 | Driving (DRV) | 載具操控與維修 |
-| 冷靜 | Calm (CLM) | 壓力下判斷、最終圈心理素質 |
+| 希爾科 | Silco | Arcane |
+| 梅爾·梅達達 | Mel Medarda | Arcane |
+| 安比薩·梅達達 | Ambessa Medarda | Arcane |
+| 塞薇卡 | Sevika | Arcane |
+| 馬可斯 | Marcus | Arcane |
+| 戴克 | Deckard | Arcane |
+| 斯凱 | Sky | Arcane |
+| 維 | Vi | Arcane |
+| 艾克 | Ekko | Arcane（亦為 LoL 英雄） |
+| 菲爾·詹納 | (FLAG — see §六) | 來源待確認⚑ |
 
-> 屬性加值記法：`AIMmod`、`PHYmod`、`TACmod`、`DRVmod`、`CLMmod`。
+### 2.4 其他在規則書中現身、作為示例的英雄（均用官方名）
 
----
-
-## 3. 衍生屬性（Derived Stats）
-
-| 中文 | 英文（English Full Name (ABBR)） | 計算公式 |
-|------|------|------|
-| 生命值 | Hit Points (HP) | Lv1: 10+PHYmod；每級 +1d8(min 5)+PHYmod |
-| 負重上限 | Carry Capacity | PHY × 3 + 5 kg |
-| 先攻值 | Initiative (INIT) | d20 + TACmod + ⌊½ AIMmod⌋ |
-| 聽音範圍 | Hearing Range | TAC × 10 m |
-| 壓力閾值 | Stress Threshold | CLM × 2 + 5 |
-| 倒地計時 | Downed Timer | 3 回合 |
-| 移動速度 | Movement Speed | 正常 30 m/回合；奔跑 60 m/回合 |
-| 護甲穿透 | Armor Penetration (AP) | `⌊等級 ÷ 2⌋`，降低敵方有效 DR |
-| 部位倍率 | Hit-Location Multiplier | 軀幹 ×1.0 / 四肢 ×0.5 / 頭部 ×2.0 / 要害 ×2.5 |
-| 防具減傷 | Damage Reduction (DR) | 依頭盔/護甲等級 |
+伊澤瑞爾 Ezreal(EZ)、薇恩 Vayne、蒙多 Dr. Mundo、扎克 Zac、黑默丁格 Heimerdinger、瑞茲 Ryze、千珏 Kindred、薩勒芬妮 Seraphine、蕾歐娜 Leona、墨菲特 Malphite、索拉卡 Soraka、費德提克 Fiddlesticks、阿狸 Ahri、佐伊 Zoe、塞納 Senna、奎因 Quinn、卡西奧佩婭 Cassiopeia、李青 Lee Sin、塔裡克 Taric、阿卡麗 Akali、菲奧娜 Fiora、澤拉斯 Xerath、慎 Shen。
 
 ---
 
-## 4. 技能（Skills，依屬性分組）
+## 三、核心屬性（Core Attributes）
 
-**Aim (AIM)**：手槍射擊 Pistol / 衝鋒槍射擊 SMG / 步槍射擊 Rifle / 狙擊射擊 Sniper / 霰彈槍射擊 Shotgun / 輕機槍射擊 LMG / 弩箭射擊 Crossbow / 雙持射擊 Dual-Wield
-**Physique (PHY)**：近戰搏鬥 Melee / 奔跑 Sprint / 攀爬 Climb / 游泳 Swim / 負重 Carry
-**Tactics (TAC)**：察覺 Perception / 隱匿 Stealth / 追蹤 Track / 圈型預判 Zone Prediction / 戰術指揮 Tactical Command / 先發制人 First Strike / 聽音辨位 Acoustic Location
-**Driving (DRV)**：陸地駕駛 Land Driving / 水域駕駛 Water Driving / 飛行駕駛 Flight Driving / 載具維修 Vehicle Repair / 越野駕駛 Off-Road Driving
-**Calm (CLM)**：壓力抵抗 Stress Resistance / 被伏擊反應 Ambush Reaction / 最終圈冷靜 Final-Circle Composure / 醫療急救 First Aid / 說服·威嚇 Persuade / Intimidate
+### 3.1 A 層：戰鬥屬性（Combat Layer，繼承 LoL 面板）
 
----
-
-## 5. 角色背景（Backgrounds / Roles）
-
-| 中文 | 英文 | 背景專長（Background Feat） |
-|------|------|------|
-| 退伍軍人 | Veteran | 軍事訓練 Military Training |
-| 運動員 | Athlete | 爆發體能 Burst Physique |
-| 賽車手 | Racer | 人車合一 One with the Machine |
-| 獵人 | Hunter | 荒野追跡 Wilderness Tracking |
-| 軍醫 | Medic | 戰地急救 Battlefield First Aid |
-| 技師 | Technician | 爆破與維修 Demolition & Repair |
-
----
-
-## 6. 敵方難度級別（Enemy Tiers）
-
-| 中文 | 英文 | 星級 | 說明 |
-|------|------|:---:|------|
-| 菜鳥 | Rookie | ★ | 新手，不可預測 |
-| 穩健 | Steady | ★★ | 受過訓練的熟手 |
-| 突擊 | Assault | ★★★ | 主動追殺的獵手 |
-| 伏擊 | Ambush | ★★★ | 守株待兔的狙擊者 |
-| 職業 | Professional | ★★★★ | 分工明確的軍隊級小隊 |
-| 冠軍 | Champion | ★★★★★ | 傳奇，以預判碾壓 |
-
-> 敵方參賽者總稱：**怪物圖鑑**中的「敵方參賽者」= Enemy Contestant。
-
----
-
-## 7. 宿敵類型（Nemesis Types，單人模式）
-
-| 中文 | 英文 |
+| 中文 | English Full Name (ABBR) |
 |------|------|
-| 鏡像宿敵 | Mirror Nemesis |
-| 仇敵 | Sworn Enemy |
-| 師徒宿敵 | Mentor–Student Nemesis |
-| 傳奇狩獵者 | Legendary Hunter |
+| 攻擊力 | Attack Damage (AD) |
+| 法術強度 | Ability Power (AP) |
+| 攻擊速度 | Attack Speed (AS) |
+| 暴擊率 | Critical Strike Chance (Crit) |
+| 穿甲 | Armor Penetration (ArPen) |
+| 法穿 | Magic Penetration (MgPen) |
+| 生命值 | Health Points (HP) |
+| 護甲 | Armor (Armor) |
+| 魔抗 | Magic Resistance (MR) |
+| 韌性 | Tenacity (Ten) |
+| 移動速度 | Move Speed (MS) |
+| 冷卻縮減 | Cooldown Reduction (CDR) |
 
----
+### 3.2 B 層：角色能力（Character Abilities，敘事面）
 
-## 8. 模式與參賽者稱謂（Modes & Contestant Terms）
-
-| 中文 | 英文 |
+| 中文 | English Full Name (ABBR) |
 |------|------|
-| 單人模式 | Solo Mode |
-| 小隊模式 | Squad Mode |
-| 參賽者 | Contestant |
-| 孤狼 | Lone Wolf |
-| 倖存者 | Survivor |
-| 吃雞（獲得最終勝利） | Win / "Chicken Dinner" (final victory) |
+| 力量 | Strength (STR) |
+| 敏捷 | Agility (AGI) |
+| 體質 | Constitution (CON) |
+| 智力 | Intelligence (INT) |
+| 感知 | Perception (PER) |
+| 魅力 | Charisma (CHA) |
 
 ---
 
-## 9. 地圖名稱（Maps / Battlefield Maps）
+## 四、骰子、系統與核心機制（Dice, Systems & Signature Mechanics）
 
-| 檔名 | 中文 | 英文（鎖定） | 備註 |
+| 中文 | English | 備註 |
+|------|------|------|
+| 核心骰子 d20 | Core die: d20 | 單粒 d20 判定 |
+| 優勢 / 劣勢 | Advantage / Disadvantage | 擲 2d20 取高 / 取低 |
+| 難度等級 | Difficulty Class (DC) | — |
+| 閃避 DC | Evasion DC | = 10 + MS 修正 + 閃避加值 |
+| 熟練加值 | Proficiency Bonus (PB) | — |
+| 雙層屬性架構 | Two-Layer Attribute Architecture | A 戰鬥 / B 敘事 |
+| 區域出身系統 | Regional Origin System | 八區出身 |
+| 英雄羈絆系統 | Champion Bond System | 羈絆值 0–10 |
+| 區域專屬強化系統 | Regional Enhancement System | 八區等價平衡 |
+| 天賦系統 | Talent System | 五系天賦樹 |
+| 精密系 | Precision | 天賦樹 |
+| 主宰系 | Domination | 天賦樹 |
+| 巫術系 | Sorcery | 天賦樹 |
+| 堅決系 | Resolve | 天賦樹 |
+| 啟迪系 | Inspiration | 天賦樹 |
+| 屬性碎片 | Attribute Shards | 創角選 3 |
+| 召喚師技能 | Summoner Spell | 選 2 |
+| 原型 | Archetype | 刺客/戰士/法師/射手/輔助 |
+| 非指向性技能 | Non-Targeted Skill | 擲骰命中 |
+| 指向性 / 鎖定技能 | Targeted / Lock-On Skill | 自動命中 |
+| 暴擊 | Critical Hit | nat20 必暴 / nat1 必不暴 |
+| 控制效果 | Crowd Control (CC) | — |
+| 成功度 | Degree of Success (DoS) | 普通/卓越/非凡/傳奇 |
+| 擊殺時間 | Time to Kill (TTK) | — |
+| 每回合傷害輸出 | Damage Per Round (DPR) | GM 基準 |
+| 經驗值 | Experience (EXP) | — |
+| 法力 / 能量 | Mana / Energy (MP) | — |
+| 短休 / 長休 | Short Rest / Long Rest | — |
+| 瀕死與復活 | Near-Death & Revival | — |
+| 命運骰 | Fate Die | 每章 1 次 |
+| 背景標籤 | Background Tag | 出身/忠誠/秘密 |
+| 單人 / Duet 模式 | Solo / Duet Mode | 1 玩家 + 1 主持人 |
+| 伴侶系統 | Companion System | 單人模式 |
+| 史詩野怪 | Epic Monster | — |
+| 元素亞龍 | Elemental Drakes | 煉獄/海洋/雲間/山脈 |
+| 煉獄亞龍 | Infernal Drake | — |
+| 海洋亞龍 | Ocean Drake | — |
+| 雲間亞龍 | Cloud Drake | — |
+| 山脈亞龍 | Mountain Drake | — |
+| 納什男爵 | Baron Nashor | 史詩 Boss |
+| 龍魂 | Dragon Soul | — |
+
+---
+
+## 五、地圖（Maps）
+
+> 共 21 個地圖編號（M1–M21），部份有多層。以下為英文鎖定名（區域名稱使用官方 LoL 名）。
+
+| 地圖ID | 中文 | English |
+|------|------|------|
+| M1 | 白牆礦坑 | White Wall Mine |
+| M2 | 灰石鎮 | Greystone Town |
+| M3 | 邊境走私車隊 | Border Smuggling Convoy |
+| M4 | 諾克薩斯前哨 | Noxus Outpost |
+| M5 | 黑曜工坊地城 | Obsidian Forge Dungeon |
+| M5 | └ 倉庫區 | — Warehouse District |
+| M5 | └ 實驗室 | — Laboratory |
+| M5 | └ Boss 室（維克托王座室） | — Boss Chamber (Viktor's Throne Room) |
+| M6 | 弗雷爾卓德冰原 | Freljord Tundra |
+| M7 | 三族冰宮 | Three-Tribe Ice Palace |
+| M8 | 嚎哭深淵地城 | Howling Abyss Dungeon |
+| M8 | └ 冰封入口 | — Frozen Entrance |
+| M8 | └ Boss 室 | — Boss Chamber |
+| M9 | 恕瑞瑪沙漠遺跡 | Shurima Desert Ruins |
+| M10 | 帝王陵墓 | Emperor's Tomb |
+| M10 | └ 入口大廳 | — Entrance Hall |
+| M10 | └ 迷宮回廊 | — Maze Corridor |
+| M10 | └ 飛昇密室 | — Ascension Chamber |
+| M11 | 三方對峙擂台 | Three-Way Standoff Arena |
+| M12 | 比爾吉沃特港 | Bilgewater Harbor |
+| M13 | 海上追逐 | Sea Chase |
+| M14 | 佐安實驗室 | Zaun Laboratory |
+| M14 | └ 入口與監視區 | — Entrance & Surveillance Zone |
+| M14 | └ Boss 室 | — Boss Chamber |
+| M15 | 靈樹聖地 | Spirit Tree Sanctuary |
+| M16 | 諾克薩斯競技場 | Noxus Arena |
+| M17 | 暗影島迷霧之海 | Shadow Isles — Sea of Mists |
+| M18 | 虛空裂隙神殿 | Void Rift Temple |
+| M19 | 雙城街頭 | Twin Cities Streets |
+| M20 | 靜水監獄 | Stillwater Prison |
+| M20 | └ 監獄入口 | — Prison Entrance |
+| M20 | └ 吉茵珂絲實驗室 | — Jinx's Laboratory |
+| M21 | 辛吉德生化實驗室 | Singed's Bio-Chemical Laboratory |
+
+> 註：入門模組場景「白牆裂痕」譯為 **White Wall Rift**（對應場景 0 / 白牆礦坑 M1 之教學關）。
+
+---
+
+## 六、劇本（Scenarios）
+
+| 編號 | 中文 | English | 類型 |
 |------|------|------|------|
-| M1_Erangel新手島.svg | Erangel 新手島 | **Erangel (Newbie Island)** | 廢棄蘇聯軍事島嶼（PUBG 原名保留） |
-| M2_Sanhok叢林城.svg | Sanhok 叢林城 | **Sanhok (Jungle City)** | 熱帶叢林廢棄度假城（PUBG 原名保留） |
-| M3_Miramar沙漠.svg | Miramar 沙漠 | **Miramar (Desert)** | 沙漠廢棄軍事基地（PUBG 原名保留） |
-| M4_Vikendi雪地.svg | Vikendi 雪地 | **Vikendi (Snowfield)** | 雪原（PUBG 原名保留） |
-| M5_眾神黃昏.svg | 眾神黃昏 | **Ragnarök** | 諸神黃昏 / Twilight of the Gods |
-| M6_夜霧島.svg | 夜霧島 | **Night Mist Island** | 單人 S6 地圖 |
-| M7_鹽漠.svg | 鹽漠 | **Salt Flats** | 單人 S7 地圖 |
-| M8_鐵鏽帶工業園區.svg | 鐵鏽帶工業園區 | **Rust Belt Industrial Park** | 單人 S8 地圖 |
-| M9_湮沒之都.svg | 湮沒之都 | **Drowned City** | 單人 S9 地圖 |
-| M10_天梯競技場.svg | 天梯競技場 | **Ascension Arena** | 單人 S10 地圖 |
-
-> PUBG 系地圖（Erangel / Sanhok / Miramar / Vikendi）為原作專有名詞，保留不譯，僅翻譯中文描述後綴。
-
----
-
-## 10. 劇本標題（Scenarios）
-
-| 檔名 | 中文 | 英文（鎖定） | 建議等級 | 地圖 |
-|------|------|------|:---:|------|
-| s01_新手試煉.md | 新手試煉 | **Novice Trial** | 1–2 | Erangel (Newbie Island) |
-| s02_叢林城巷戰.md | 叢林城巷戰 | **Jungle City Street War** | 3–4 | Sanhok (Jungle City) |
-| s03_沙漠軍事基地.md | 沙漠軍事基地 | **Desert Military Base** | 5–6 | Miramar (Desert) |
-| s04_雪地生存競賽.md | 雪地生存競賽 | **Snowfield Survival Contest** | 7–8 | Vikendi (Snowfield) |
-| s05_終極戰場.md | 終極戰場 | **The Ultimate Battlefield** | 9–10 | 混合 Mixed |
-| s06_倖存者.md | 倖存者 | **The Survivor** | 1–2 | Night Mist Island |
-| s07_獵人與獵物.md | 獵人與獵物 | **Hunter and Prey** | 3–4 | Salt Flats |
-| s08_孤狼試煉.md | 孤狼試煉 | **Lone Wolf Trial** | 5–6 | Rust Belt Industrial Park |
-| s09_最後一場.md | 最後一場 | **The Last Match** | 7–8 | Drowned City |
-| s10_傳奇終局.md | 傳奇終局 | **Legendary Endgame** | 9–10 | Ascension Arena |
+| 0 | 白牆裂痕 | White Wall Rift | 入門模組 |
+| s01 | 暗影擴散 | Shadow Spread | 主線第一部 |
+| s02 | 凜冬覺醒 | Winter's Awakening | 主線第二部 |
+| s03 | 飛昇試煉 | Ascension Trial | 主線第三部 |
+| s04 | 亡者歸來 | The Dead Return | 主線終章 |
+| s05 | 海妖之怒 | Wrath of the Siren | 支線 S1 |
+| s06 | 佐安深淵 | Zaun Depths | 支線 S2 |
+| s07 | 艾歐尼亞之魂 | Spirit of Ionia | 支線 S3 |
+| s08 | 競技場之王 | King of the Arena | 支線 S4 |
+| s09 | 戰役串聯指南 | Campaign Linking Guide | 串聯指南 |
+| s10 | 單人劇本補充 | Solo Scenario Supplement | 單人 Duet 補充 |
 
 ---
 
-## 11. 圖鑑（Catalogs / Compendiums）
+## 七、資料庫與 DLC 手冊（Catalogs & DLC Handbooks）
 
-| 中文 | 英文（鎖定） | 說明 |
-|------|------|------|
-| 怪物圖鑑 | **Monster Compendium** (Enemy Contestant Codex) | 敵方參賽者圖鑑（含 AI 行為） |
-| 物品圖鑑 | **Item Compendium** (Equipment Codex) | 武器 / 防具 / 配件 / 消耗品 / 載具 |
-
----
-
-## 12. 簽名機制與能力（Signature Mechanics & Abilities）
-
-| 中文 | 英文（English Full Name (ABBR)） | 說明 |
-|------|------|------|
-| 核心循環 | Core Loop | 降落選點 → 搜刮物資 → 遭遇交戰 → 縮圈遷移 → 最終決戰 |
-| 壓力系統 | Stress System | 四階段（冷靜 / 緊張 / 恐慌 / 崩潰） |
-| 縮圈系統 | Zone System | 安全區逐圈收縮 |
-| 安全區（圈型） | Safe Zone (the Circle) | 圈外持續電場傷害 |
-| 圈外傷害（電場傷害） | Out-of-Zone Damage (Electric Field Damage) | 無視防具減傷 |
-| 單人宿敵 | Solo Nemesis | 單人模式專屬有名字的對手 |
-| 動態淘汰系統 | Dynamic Elimination System | NPC 之間的自行交戰 |
-| 第三方介入 | Third-Party Intervention | 槍戰引來其他小隊/孤狼 |
-| 空投 | Airdrop | 金色物資箱（獨特裝備） |
-| 紅區轟炸 | Red Zone Bombing | 隨機區域砲擊 |
-| 無線電塔 | Radio Tower | 區域掃描 / 空投標記 / 宿敵位置 |
-| 自救注射器 | Self-Revive Syringe | HP 歸零自動觸發，恢復 1 HP |
-| 連發射擊 | Burst Fire | 每多一發 DC +1 |
-| 火力壓制 | Suppressing Fire | LMG 指定區域壓制 |
-| 三發定律 | Three-Round Rule | 遭遇戰 3–8 回合內結束的設計原則 |
-| 孤狼直覺 | Lone Wolf Instinct | 危險感知 / 逃生路線 / 資源嗅覺 |
-| 聽覺補償 | Auditory Compensation | 單人模式聽力加成 |
-
----
-
-## 13. 壓力階段（Stress Stages）
-
-| 中文 | 英文 | 壓力值範圍 | 效果 |
-|------|------|------|------|
-| 冷靜 | Calm | < 閾值 50% | 無負面效果 |
-| 緊張 | Tense | 閾值 50–74% | 槍法檢定劣勢 |
-| 恐慌 | Panic | 閾值 75–99% | 槍法 + 戰術檢定劣勢 |
-| 崩潰 | Breakdown | ≥ 閾值 100% | 每回合 d6 隨機行動 |
-
----
-
-## 14. 圈型走向（Zone Shapes）
-
-| 中文 | 英文 |
+| 中文檔名 | English (locked title) |
 |------|------|
-| 中央收束 | Central Contraction |
-| 邊緣漂移 | Edge Drift |
-| 跳躍翻轉 | Jump Reversal |
-| 水域終結 | Watery End |
-| 建築鎖定 | Building Lock |
+| 怪物圖鑑 | Monster Compendium |
+| 技能圖鑑 | Skill Compendium |
+| 裝備圖鑑 | Equipment Compendium |
+| 英雄聯盟TRPG_玩家規則書 | League of Legends TRPG — Player Rulebook |
+| 英雄聯盟TRPG_GM規則書 | League of Legends TRPG — GM Rulebook (GM Toolkit) |
+| 奧術DLC_玩家手冊 | Arcane DLC — Player Handbook |
+| 增幅裝置DLC | Augment Device DLC |
+
+> 奧術 DLC 關鍵原創術語：**Shimmer（微光）**、**Hextech（海克斯科技）**、**Arcane（奧術）**，均為官方名稱。
 
 ---
 
-## 15. 狀態效果（Status Effects）
+## 八、需要確認拼寫的專有名詞（FLAG — Confirm Before Lock）
 
-| 中文 | 英文 |
-|------|------|
-| 倒地 | Downed |
-| 減速 | Slowed |
-| 燃燒 | Burning |
-| 煙霧遮蔽 | Smoke Obscured |
-| 疼痛 | Pain |
-| 疲勞 | Fatigued |
-| 耳鳴 | Ringing Ears |
-| 致盲 | Blinded |
-| 火力壓制 | Suppressed |
-| 虛弱（自救後） | Weakened (post self-revive) |
+以下項目建議在正式翻譯前二次確認（非 LoL 冠軍既有名，或拼寫有疑義）：
 
----
+1. **菲爾·詹納（Arcane DLC 焰火幫副手）** — 在 *Arcane* 劇中並無明確對應此名的角色（疑似本作原創或譯名）。建議確認是否為 Firelight 陣營某原創角色，或是否應對應既有角色（如 Scar / 斯嘉？）。暫不鎖定英文名。
+2. **遠古冰裔·凜冬之父** — 本作原創 Boss；"Ancient Iceborn — Father of Winter" 為忠實翻譯，但 "Iceborn / Winter" 的命名風格請確認是否刻意致敬 LoL 的 "Iceborn" 設定（如 Braum 的 Iceborn 背景）。
+3. **禁忌飛昇者 / 怨靈之主 / 深淵海妖 / 維克特（不完全體）** — 皆為本作原創 Boss，英文名為忠實翻譯，非 Riot 官方冠軍名；若未來想掛接官方設定可再調整。
+4. **黑曜之環（the Obsidian Circle）** — 本作原創反派組織，英文名為意譯。
+5. **奧術原創角色**（希爾科、梅爾、安比薩、塞薇卡、馬可斯、戴克、斯凱、維、艾克）— 均取自 Netflix *Arcane*，英文名如上依劇集官方拼寫；它們**不是** LoL 可玩冠軍（除 Ekko、Vi 外），但屬符文之地宇宙官方命名，建議保留。
 
-## 16. 天氣（Weather）
-
-| 中文 | 英文 |
-|------|------|
-| 晴天 | Clear |
-| 陰天 | Overcast |
-| 濃霧 | Dense Fog |
-| 暴雨 | Heavy Rain |
-| 沙塵暴 | Sandstorm |
-| 暴風雪 | Blizzard |
-| 雷暴 | Thunderstorm |
-
----
-
-## 17. 物資等級（Loot Tiers）
-
-| 中文 | 英文 | 標記色 |
-|------|------|------|
-| 貧瘠 | Scarce | 灰 Gray |
-| 普通 | Common | 綠 Green |
-| 豐富 | Abundant | 藍 Blue |
-| 軍用 | Military | 紫 Purple |
-| 空投 | Airdrop | 金 Gold |
-
----
-
-## 18. 專長（Feats，編號鎖定）
-
-**槍械專長 (Gunnery Feats, G)**：G1 步槍專精 Rifle Specialization / G2 狙擊精英 Sniper Elite / G3 近戰射手 Close-Quarters Shooter / G4 手槍快手 Quick-Draw Pistol / G5 雙持射手 Dual-Wielder
-**生存專長 (Survival Feats, S)**：S1 快速搜刮 Quick Loot / S2 強效醫療 Potent Medicine / S3 隱匿移動 Silent Move / S4 攀爬專家 Climb Expert / S5 鋼鐵意志 Iron Will
-**戰術專長 (Tactical Feats, T)**：T1 小隊指揮 Squad Command / T2 先發制人 First Strike / T3 冷靜頭腦 Cool Head / T4 聽音辨位 Acoustic Location / T5 戰術翻滾 Tactical Roll
-**駕駛專長 (Driving Feats, D)**：D1 越野駕駛 Off-Road Driving / D2 載具維修 Vehicle Repair / D3 載具戰鬥 Vehicle Combat / D4 飛行執照 Flight License / D5 移動軍火庫 Mobile Arsenal
-**巔峰專長 (Pinnacle Feats, P, Lv10)**：P1 戰場死神 Reaper of the Battlefield / P2 不死之身 Immortal / P3 傳奇車手 Legendary Driver
-
----
-
-## 19. 動作經濟（Action Economy）
-
-| 中文 | 英文 |
-|------|------|
-| 戰術射擊 | Tactical Shot |
-| 精準射擊 | Aimed Shot |
-| 壓制射擊 | Suppressing Shot |
-| 戰術動作 | Tactical Action |
-| 自由動作 | Free Action |
-| 附贈動作 | Bonus Action |
-| 反應動作 | Reaction |
-| 換彈匣 | Reload |
-| 救援隊友 | Revive Ally |
-| 投擲道具 | Throw Item |
-
----
-
-## 20. 裝備類別速查（Equipment Categories）
-
-| 中文 | 英文 |
-|------|------|
-| 武器（手槍 / 衝鋒槍 / 突擊步槍 / 狙擊槍 / 霰彈槍 / 輕機槍 / 十字弩 / 近戰） | Weapon (Pistol / SMG / AR / SR / Shotgun / LMG / Crossbow / Melee) |
-| 防具（頭盔 / 軀幹） | Armor (Helmet / Torso) |
-| 配件（瞄具 / 槍口 / 彈匣 / 握把 / 槍托） | Attachment (Scope / Muzzle / Magazine / Grip / Stock) |
-| 消耗品 | Consumable |
-| 載具 | Vehicle |
-
-> 具名槍械（P92、AKM、AWM、M416、Kar98k 等）均為現實槍械專有名詞，**保留原英文名不譯**。
-
----
-
-*本術語表為「絕地戰場 / Last Stand TRPG」翻譯之唯一權威來源。新增術語請回寫本表以保持一致。*
+> 其餘所有區域與冠軍名（Demacia, Noxus, Ionia, Freljord, Shurima, Bilgewater, Piltover, Zaun, Shadow Isles, the Void, Viktor, Jinx, Singed, Garen, Lux, Darius, Swain, Ashe, Braum, Thresh, Kalista, Hecarim, Malzahar, Azir, Renekton, Xerath, Jayce, Caitlyn, Pyke, Gangplank, Miss Fortune, Lissandra, Irelia, Zed, Karma, Nasus, Sylas, Katarina, Sejuani, Baron Nashor, Elemental Drakes…）均為 Riot 官方英文名，已逐字鎖定，無須再確認。

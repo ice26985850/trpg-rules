@@ -1,315 +1,302 @@
-"items":
-  - "id": "BE-01"
-    "name": "Standard Uniform"
-    "category": "I. Basic Equipment (BE)"
-    "price": 10
-    "effect": "Basic protection; ignores minor environmental damage"
-    "notes":
-      "Rarity": "Common"
-  - "id": "BE-02"
-    "name": "High-Power Flashlight"
-    "category": "I. Basic Equipment (BE)"
-    "price": 15
-    "effect": "Illumination in dark areas; DC −5 when facing Smilers"
-    "notes":
-      "Rarity": "Common"
-  - "id": "BE-03"
-    "name": "Basic Rations (3-day supply)"
-    "category": "I. Basic Equipment (BE)"
-    "price": 10
-    "effect": "Sustains mission duration; without rations, DC +5 for each day exceeded"
-    "notes":
-      "Rarity": "Common"
-  - "id": "BE-04"
-    "name": "Almond Water (Standard ×3 units)"
-    "category": "I. Basic Equipment (BE)"
-    "price": 25
-    "effect": "Detox, mental soothing, low-tier entity expulsion. Recommended at least 1 unit per person per mission"
-    "notes":
-      "Rarity": "Common"
-  - "id": "BE-05"
-    "name": "Basic Toolbox"
-    "category": "I. Basic Equipment (BE)"
-    "price": 30
-    "effect": "Simple repairs; can fix 1 Basic/Combat equipment item (DC 50)"
-    "notes":
-      "Rarity": "Common"
-  - "id": "BE-06"
-    "name": "First Aid Kit"
-    "category": "I. Basic Equipment (BE)"
-    "price": 30
-    "effect": "Minor wound → no casualty (consumable, consumed after use)"
-    "notes":
-      "Rarity": "Common"
-  - "id": "BE-07"
-    "name": "Comms Headset"
-    "category": "I. Basic Equipment (BE)"
-    "price": 25
-    "effect": "Maintains squad comms; comms-interruption chance −10%"
-    "notes":
-      "Rarity": "Common"
-  - "id": "CE-01"
-    "name": "Assault Rifle"
-    "category": "II. Combat Equipment (CE)"
-    "price": 80
-    "effect": "Basic firepower; combat mission DC −5"
-    "notes":
-      "Rarity": "Common"
-  - "id": "CE-02"
-    "name": "Tactical Armor"
-    "category": "II. Combat Equipment (CE)"
-    "price": 100
-    "effect": "Casualty rate −5%"
-    "notes":
-      "Rarity": "Common"
-  - "id": "CE-03"
-    "name": "Flashbang (×3)"
-    "category": "II. Combat Equipment (CE)"
-    "price": 45
-    "effect": "Encounter-escape chance +10% (consumable)"
-    "notes":
-      "Rarity": "Common"
-  - "id": "CE-04"
-    "name": "Shotgun"
-    "category": "II. Combat Equipment (CE)"
-    "price": 70
-    "effect": "Close-range encounter advantage, DC −10 (indoor only)"
-    "notes":
-      "Rarity": "Common"
-  - "id": "CE-05"
-    "name": "Stun Baton"
-    "category": "II. Combat Equipment (CE)"
-    "price": 40
-    "effect": "Non-lethal subdual; can expel entities below TL2"
-    "notes":
-      "Rarity": "Common"
-  - "id": "CE-06"
-    "name": "Smoke Grenade (×3)"
-    "category": "II. Combat Equipment (CE)"
-    "price": 35
-    "effect": "Retreat cover; extraction DC −10 (consumable)"
-    "notes":
-      "Rarity": "Common"
-  - "id": "CE-07"
-    "name": "Sniper Rifle"
-    "category": "II. Combat Equipment (CE)"
-    "price": 150
-    "effect": "Long-range fire support; can weaken entities before encounter (DC −8)"
-    "notes":
-      "Rarity": "Rare"
-  - "id": "SE-01"
-    "name": "High-Capacity Almond Water Jug"
-    "category": "III. Survival Equipment (SE)"
-    "price": 60
-    "effect": "6 units of Almond Water. Poison/mental contest +10%"
-    "notes":
-      "Rarity": "Common"
-  - "id": "SE-02"
-    "name": "Radiation Suit"
-    "category": "III. Survival Equipment (SE)"
-    "price": 90
-    "effect": "Environmental damage resistance; radiation/toxic zones DC −10"
-    "notes":
-      "Rarity": "Common"
-  - "id": "SE-03"
-    "name": "Reinforced Tent"
-    "category": "III. Survival Equipment (SE)"
-    "price": 40
-    "effect": "Safe rest point for long missions; stress-recovery effect doubled"
-    "notes":
-      "Rarity": "Common"
-  - "id": "SE-04"
-    "name": "Navigation Beacon"
-    "category": "III. Survival Equipment (SE)"
-    "price": 50
-    "effect": "Reduces chance of getting lost; retreat DC −5"
-    "notes":
-      "Rarity": "Common"
-  - "id": "SE-05"
-    "name": "Portable Water Filter"
-    "category": "III. Survival Equipment (SE)"
-    "price": 35
-    "effect": "Replenishes water source; Almond Water consumption halved"
-    "notes":
-      "Rarity": "Common"
-  - "id": "SE-06"
-    "name": "Thermostatic Sleeping Bag"
-    "category": "III. Survival Equipment (SE)"
-    "price": 30
-    "effect": "Adapts to extreme temperatures; environmental penalty −5"
-    "notes":
-      "Rarity": "Common"
-  - "id": "SE-07"
-    "name": "Climbing Gear Kit"
-    "category": "III. Survival Equipment (SE)"
-    "price": 45
-    "effect": "Terrain traversal; movement-related DC −5"
-    "notes":
-      "Rarity": "Common"
-  - "id": "TE-01"
-    "name": "Micro Recon Drone"
-    "category": "IV. Tech Equipment (TE)"
-    "price": 100
-    "effect": "Intel Bias −1 tier, encounter chance −5% (limited to 1 use per mission)"
-    "notes":
-      "Rarity": "Rare"
-  - "id": "TE-02"
-    "name": "Cross-Level Communicator"
-    "category": "IV. Tech Equipment (TE)"
-    "price": 150
-    "effect": "The Director can order immediate retreat. Retreat casualty rate −10%"
-    "notes":
-      "Rarity": "Rare"
-  - "id": "TE-03"
-    "name": "Thermal Imager"
-    "category": "IV. Tech Equipment (TE)"
-    "price": 80
-    "effect": "Ignores dark environments; DC −10 for Smilers/lights-out missions"
-    "notes":
-      "Rarity": "Common"
-  - "id": "TE-04"
-    "name": "Sonar Detector"
-    "category": "IV. Tech Equipment (TE)"
-    "price": 90
-    "effect": "Sense behind walls; DC −10 for underwater/enclosed-space missions"
-    "notes":
-      "Rarity": "Common"
-  - "id": "TE-05"
-    "name": "Environmental Analyzer"
-    "category": "IV. Tech Equipment (TE)"
-    "price": 120
-    "effect": "Early warning of environmental hazards; encounter trigger rate −10%"
-    "notes":
-      "Rarity": "Rare"
-  - "id": "TE-06"
-    "name": "Electronic Unlocker"
-    "category": "IV. Tech Equipment (TE)"
-    "price": 70
-    "effect": "Cracks electronic locks; DC −10 for specific missions"
-    "notes":
-      "Rarity": "Common"
-  - "id": "TE-07"
-    "name": "Holographic Map Projector"
-    "category": "IV. Tech Equipment (TE)"
-    "price": 200
-    "effect": "All subsequent missions on the same Level DC −5 (permanent)"
-    "notes":
-      "Rarity": "Rare"
-  - "id": "EE-01"
-    "name": "Prototype Teleporter"
-    "category": "V. Experimental Equipment (EE)"
-    "price": 300
-    "effect": "+4 bonus; can escape one encounter"
-    "notes":
-      "Side Effect (d100)": "01–30: Displacement (1 person missing); 31–60: EMP blast (whole team lightly wounded); 61–100: Normal"
-      "Rarity": "Very Rare"
-  - "id": "EE-02"
-    "name": "Almond Water Concentrate Injector"
-    "category": "V. Experimental Equipment (EE)"
-    "price": 180
-    "effect": "+3 bonus; severe wound → minor wound"
-    "notes":
-      "Side Effect (d100)": "01–40: Injector suffers mental breakdown; 41–70: Half effect; 71–100: Normal"
-      "Rarity": "Rare"
-  - "id": "EE-03"
-    "name": "Resonance Destroyer"
-    "category": "V. Experimental Equipment (EE)"
-    "price": 250
-    "effect": "+4 bonus; area attack against entities"
-    "notes":
-      "Side Effect (d100)": "01–50: Overheat shutdown; 51–100: Normal"
-      "Rarity": "Rare"
-  - "id": "EE-04"
-    "name": "Cognitive Enhancement Helmet"
-    "category": "V. Experimental Equipment (EE)"
-    "price": 220
-    "effect": "+3 bonus; immunity to mental attacks"
-    "notes":
-      "Side Effect (d100)": "01–30: Addiction (psychological downgrade + dependency); 31–100: Normal"
-      "Rarity": "Rare"
-  - "id": "EE-05"
-    "name": "Phase Vest"
-    "category": "V. Experimental Equipment (EE)"
-    "price": 280
-    "effect": "+3 bonus; physical damage halved"
-    "notes":
-      "Side Effect (d100)": "01–40: User severely wounded; 41–100: Normal"
-      "Rarity": "Very Rare"
-  - "id": "EE-06"
-    "name": "Dimensional Stabilizer"
-    "category": "V. Experimental Equipment (EE)"
-    "price": 350
-    "effect": "+4 bonus; immunity to spatial anomalies"
-    "notes":
-      "Side Effect (d100)": "01–50: Overheat shutdown; 51–100: Normal"
-      "Rarity": "Very Rare"
-  - "id": "EE-07"
-    "name": "Telepathic Amplifier"
-    "category": "V. Experimental Equipment (EE)"
-    "price": 300
-    "effect": "+3 bonus; foresee encounters"
-    "notes":
-      "Side Effect (d100)": "01–50: Mental backlash (user trauma); 51–100: Normal"
-      "Rarity": "Very Rare"
-  - "id": "RES-01"
-    "name": "Almond Water"
-    "category": "VI. Resource Items (RES)"
-    "price": ""
-    "effect": ""
-    "notes":
-      "Use": "① Nutritional supplement (1 unit sustains 1 day) ② Detox ③ Mental sedation (Stress −1) ④ Expel low-tier entities (2 units) ⑤ First aid (3 units, death → severe wound)"
-      "Acquisition": "Level 1 Outpost +3 per month; randomly found on some Levels"
-      "Rarity": "Common"
-  - "id": "RES-02"
-    "name": "Royal Ration"
-    "category": "VI. Resource Items (RES)"
-    "price": ""
-    "effect": ""
-    "notes":
-      "Use": "High-energy food, essential for long missions. 1 unit sustains 3 days and provides a morale bonus"
-      "Acquisition": "Produced only in specific rooms of Level 5"
-      "Rarity": "Rare"
-  - "id": "RES-03"
-    "name": "Liquid Silence"
-    "category": "VI. Resource Items (RES)"
-    "price": ""
-    "effect": ""
-    "notes":
-      "Use": "For 30 minutes after drinking, Presence −50%, entities find you hard to detect. Side effect: permanent slight decrease in Presence (after 3+ cumulative uses)"
-      "Acquisition": "Hidden corners of a few Levels"
-      "Rarity": "Very Rare"
-  - "id": "SPC-01"
-    "name": "Rift Core Sample"
-    "category": "VII. Special Items (Story-Related) (SPC)"
-    "price": ""
-    "effect": "Unlocks the Dimensional Theory tech tree. Submitting to the R&D Lab grants extra research progress"
-    "notes":
-      "Source": "S3 Abyssal Probe (special operation success)"
-  - "id": "SPC-02"
-    "name": "The Unifier Archive"
-    "category": "VII. Special Items (Story-Related) (SPC)"
-    "price": ""
-    "effect": "Grants 'Knowledge of the Unifier' — all entity encounters DC −10 (permanent); 20% chance of triggering the Unifier's attention when used"
-    "notes":
-      "Source": "S5 The Archive's Secret"
-  - "id": "SPC-03"
-    "name": "Crimson Order Comms Device"
-    "category": "VII. Special Items (Story-Related) (SPC)"
-    "price": ""
-    "effect": "Intel +3; unlocks Crimson Order comms frequency; subsequent missions against the Crimson Order DC −5"
-    "notes":
-      "Source": "S4 Crimson Frontier (captured)"
-  - "id": "SPC-04"
-    "name": "Former Director's Log"
-    "category": "VII. Special Items (Story-Related) (SPC)"
-    "price": ""
-    "effect": "Story clues + roleplay material. May contain hidden intel or guilt-related content"
-    "notes":
-      "Source": "Random event (61–62)"
-  - "id": "SPC-05"
-    "name": "Cherished Keepsake"
-    "category": "VII. Special Items (Story-Related) (SPC)"
-    "price": ""
-    "effect": "Gains a +20 one-time bonus when facing The Hollow. After use, the keepsake shatters — cannot be repaired"
-    "notes":
-      "Source": "Character creation or story acquisition"
+# Backrooms Walker TRPG — Item Catalog (Structured Data)
+# All items use Traditional Chinese. Rarity: Common / Scarce / Uncommon / Rare
+
+items:
+  # ===== Light Sources =====
+  - category: Light Sources
+    name: Flashlight
+    weight: 0.5
+    rarity: Common
+    effect: Illuminates near to mid range. Essential on dark Levels
+    durability: 6 hours battery
+  - category: Light Sources
+    name: Glow Stick (pack of 3)
+    weight: 0.1
+    rarity: Common
+    effect: Illuminates near range. Dimmer than a flashlight but does not attract entity attention
+    durability: 6 hours (each)
+  - category: Light Sources
+    name: Lighter
+    weight: 0.05
+    rarity: Common
+    effect: Illuminates near range. Can ignite flammable objects. Battery never runs out
+    durability: 100 uses
+  - category: Light Sources
+    name: Headlamp
+    weight: 0.2
+    rarity: Uncommon
+    effect: Illuminates near to mid range. Frees both hands
+    durability: 8 hours battery
+  - category: Light Sources
+    name: Camping Lantern
+    weight: 1
+    rarity: Uncommon
+    effect: Illuminates mid range. Can cover a small room. Battery cannot be replaced
+    durability: 12 hours battery
+  - category: Light Sources
+    name: Oil Lamp
+    weight: 1.5
+    rarity: Rare
+    effect: Illuminates mid to far range. Warm, steady light. Some entities dislike firelight
+    durability: Requires fuel
+
+  # ===== Weapons & Tools =====
+  - category: Weapons & Tools
+    name: Metal Pipe
+    weight: 2
+    rarity: Common
+    effect: Can be used as a lever
+    damage: 1D6 Bludgeoning
+  - category: Weapons & Tools
+    name: Screwdriver
+    weight: 0.1
+    rarity: Common
+    effect: Can pick locks, dismantle equipment
+    damage: 1D3 Piercing
+  - category: Weapons & Tools
+    name: Hammer
+    weight: 1.5
+    rarity: Common
+    effect: Can break obstacles
+    damage: 1D6 Bludgeoning
+  - category: Weapons & Tools
+    name: Scissors
+    weight: 0.1
+    rarity: Common
+    effect: Can cut items
+    damage: 1D4 Piercing
+  - category: Weapons & Tools
+    name: Machete
+    weight: 1
+    rarity: Uncommon
+    effect: Can cut through ropes
+    damage: 1D8 Edged
+  - category: Weapons & Tools
+    name: Fire Axe
+    weight: 3
+    rarity: Uncommon
+    effect: Can break doors and obstacles. Cumbersome
+    damage: 1D10 Edged
+  - category: Weapons & Tools
+    name: Homemade Spear
+    weight: 2
+    rarity: Scarce
+    effect: Mid-range. Requires Crafting skill (Knowledge DC14)
+    damage: 1D6 Piercing
+  - category: Weapons & Tools
+    name: Multi-tool Knife
+    weight: 0.2
+    rarity: Common
+    effect: Multi-purpose — can be used as scissors, screwdriver, can opener
+    damage: 1D3 Edged
+
+  # ===== Food & Water =====
+  - category: Food & Water
+    name: Canned Food
+    weight: 0.5
+    rarity: Common
+    effect: Restores 2 Calories
+  - category: Food & Water
+    name: Energy Bar
+    weight: 0.1
+    rarity: Common
+    effect: Restores 1 Calorie
+  - category: Food & Water
+    name: Bottled Water (500ml)
+    weight: 0.5
+    rarity: Common
+    effect: Maintains hydration for 1 day
+  - category: Food & Water
+    name: Military Ration
+    weight: 0.8
+    rarity: Uncommon
+    effect: Restores 3 Calories, no need to eat for 24 hours
+  - category: Food & Water
+    name: Thermos (coffee)
+    weight: 0.5
+    rarity: Scarce
+    effect: Restores 1 Calorie, resists one fatigue effect within 6 hours
+  - category: Food & Water
+    name: Insulated Bag (with food)
+    weight: 0.3
+    rarity: Scarce
+    effect: Restores 2 Calories
+
+  # ===== Medical Supplies =====
+  - category: Medical Supplies
+    name: Bandage (5 uses)
+    weight: 0.2
+    rarity: Common
+    effect: Restores 2D6 HP, removes Bleeding status
+  - category: Medical Supplies
+    name: First Aid Medicine (3 uses)
+    weight: 0.1
+    rarity: Uncommon
+    effect: Restores 3D6 HP, removes Poisoned and Bleeding
+  - category: Medical Supplies
+    name: Disinfectant Alcohol (5 uses)
+    weight: 0.3
+    rarity: Common
+    effect: Prevents wound infection (hardcore mode)
+  - category: Medical Supplies
+    name: Sedative (2 uses)
+    weight: 0.05
+    rarity: Uncommon
+    effect: Restores 1D6 SP, temporarily resists Panic
+  - category: Medical Supplies
+    name: Complete First Aid Kit
+    weight: 1
+    rarity: Rare
+    effect: Contains Bandage×5, First Aid Medicine×3, Disinfectant Alcohol×5, Sedative×2
+
+  # ===== Clothing & Protection =====
+  - category: Clothing & Protection
+    name: Work Gloves
+    weight: 0.1
+    rarity: Common
+    effect: Protects hands — +1 when climbing and handling dangerous items
+  - category: Clothing & Protection
+    name: Medical Gloves (2 pairs)
+    weight: 0.05
+    rarity: Common
+    effect: No Physique check needed when handling contaminated items
+  - category: Clothing & Protection
+    name: Protective Vest
+    weight: 2
+    rarity: Uncommon
+    effect: DEF+1, reduces physical damage by 1
+  - category: Clothing & Protection
+    name: Nurse Uniform
+    weight: 0.3
+    rarity: Scarce
+    effect: Multiple pockets — Carry Capacity +1 kg
+
+  # ===== Communication & Recording =====
+  - category: Communication & Recording
+    name: Notebook and Pen
+    weight: 0.2
+    rarity: Common
+    effect: Record a log — each diary entry restores 1 SP (once per day)
+  - category: Communication & Recording
+    name: Walkie-Talkie (pair)
+    weight: 0.5
+    rarity: Uncommon
+    effect: Communication within mid range. Requires battery
+  - category: Communication & Recording
+    name: Voice Recorder
+    weight: 0.1
+    rarity: Scarce
+    effect: Record a voice log — each recording restores 1 SP (once per day)
+  - category: Communication & Recording
+    name: Mobile Phone
+    weight: 0.2
+    rarity: Common
+    effect: No signal but can be used as a flashlight (2 hours battery) or for recording
+
+  # ===== Special Items =====
+  - category: Special Items
+    name: Almond Water (250ml)
+    weight: 0.3
+    rarity: Common
+    effect: "Drink: Restores 1D6 HP + 1D4 SP. Throw: dispels specific entities. 1 unit per use"
+  - category: Special Items
+    name: Concentrated Almond Water
+    weight: 0.2
+    rarity: Uncommon
+    effect: Doubled effect + 1 hour of darkvision. Exclusive to Level 2
+  - category: Special Items
+    name: Tape (roll)
+    weight: 0.3
+    rarity: Common
+    effect: Universal repair tool. Can temporarily repair any item
+  - category: Special Items
+    name: Rope (10 m)
+    weight: 1
+    rarity: Common
+    effect: Climbing, binding, setting traps
+  - category: Special Items
+    name: Universal Key
+    weight: 0.1
+    rarity: Uncommon
+    effect: Automatic success on simple locks (DC12 or below). 3 uses
+  - category: Special Items
+    name: Backrooms Map (fragment)
+    weight: 0.05
+    rarity: Scarce
+    effect: Shows part of a specific Level. May be outdated
+  - category: Special Items
+    name: Large Backpack
+    weight: 0.5
+    rarity: Scarce
+    effect: Carry Capacity +3 kg
+  - category: Special Items
+    name: Calculator
+    weight: 0.1
+    rarity: Scarce
+    effect: +1 to Knowledge-related checks
+
+# ===== Rarity Scavenge DC Reference =====
+scavenge_dc:
+  common: 8
+  scarce: 12
+  uncommon: 15
+  rare: 18
+
+# ===== Shelf Life (Soft Cap) =====
+shelf_life_note: Almond Water has no explicit expiration, but long-term storage (over one month of in-game time) has a low chance (about 5% per week) of becoming contaminated — drinking contaminated Almond Water requires a Physique DC12 check, otherwise an extra -1D4 SP. This is a soft throttle to prevent early hoarding from causing a surplus later; the GM may adjust or disable it based on campaign length.
+
+# ===== Trade Price Reference (Almond Water as common currency) =====
+trade_prices:
+  note: Actual prices are determined by the GM and Level supply and demand; may rise 2-3× when scarce. BNTG offers credit loans (high interest); M.E.G. prefers exchanging supplies for mission contributions.
+  items:
+    - name: Almond Water (1 unit)
+      buy: 1
+      sell: 1.5
+      note: Base currency
+    - name: Concentrated Almond Water
+      buy: 3
+      sell: 5
+      note: Exclusive to Level 2
+    - name: Canned Food
+      buy: 0.5
+      sell: 1
+    - name: Energy Bar
+      buy: 0.2
+      sell: 0.5
+    - name: Bandage (5 uses)
+      buy: 1
+      sell: 2
+    - name: First Aid Medicine (3 uses)
+      buy: 2
+      sell: 4
+    - name: Flashlight
+      buy: 1
+      sell: 2
+    - name: Headlamp
+      buy: 2
+      sell: 4
+    - name: Machete
+      buy: 2
+      sell: 4
+    - name: Fire Axe
+      buy: 4
+      sell: 8
+    - name: Homemade Spear
+      buy: 1
+      sell: 3
+      note: Requires Crafting skill
+    - name: Universal Key
+      buy: 3
+      sell: 6
+    - name: Backrooms Map (fragment)
+      buy: 2
+      sell: 5
+      note: High information value
+    - name: Rare Level Intel
+      buy: "3-5"
+      sell: null
+      note: GM discretion
+    - name: Complete Level Map
+      buy: "5-10"
+      sell: null
+      note: GM discretion

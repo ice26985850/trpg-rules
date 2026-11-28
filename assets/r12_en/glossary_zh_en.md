@@ -1,290 +1,182 @@
-# 《市井倖存者》英譯術語表 / Urban Survivors — Chinese→English Glossary
+# 《帝國棄子》英譯術語表 / Exiles of the Empire — Chinese→English Glossary
 
 > **用法（重要）：** 所有翻譯 agent 必須先讀本表，鎖定以下官方英文譯名。
-> 全文統一使用「英文全名（縮寫）」格式（例：`難度等級（DC）` → `Difficulty Class (DC)`、`精神狀態` → `Mental State`）。
+> 全文統一使用「英文全名（縮寫）」格式（例：`目標值（TN）` → `Target Number (TN)`、`生命值（HP）` → `Hit Points (HP)`、`護甲值（AR）` → `Armor Rating (AR)`）。
 > 未列出但出現的中文字詞，按字面與本表風格直譯，並在首次出現時附中文括註。
-> 地名、人名、組織名按本表專名翻譯，**不要**音譯成拼音（Ostwin / Kolvannia / River Velta 等為已定英文名）。
+> 專名（人名/地名/組織/神明）已鎖定英文，**不要**音譯成拼音（Vergessen / Carcassonne / Tarr-Morag / Khorne 等）。
+> 地圖檔名（map01_cooling_tunnels.svg 等）本身已是英文，原樣保留。
 
 ---
 
 ## 一、遊戲名稱 / Game Title
-- 市井倖存者 → **Urban Survivors** (TRPG 標題，全大寫視場合使用 *Urban Survivors*)
-- 你不是英雄，你只是在圍城中努力活到明天的人 → "You are not a hero—you are just someone trying to survive to tomorrow in a city under siege."
-- 跑團規則工作室 → Tabletop Rule Studio (設計工作室署名)
+- 帝國棄子 TRPG → **Exiles of the Empire TRPG**（主標題用 *Exiles of the Empire*）
+- 在帝皇遺忘的角落，你的信仰還剩下多少？ → "In the corners the Emperor forgot, how much of your faith remains?"
+- 玩家手冊 / 玩家規則書 → **Player's Handbook**
+- GM 指南 / GM 規則書 → **GM Guide**
+- 跑團規則工作室 → Tabletop Rule Studio
+- 參考作品聲明 → Reference Work Disclaimer
+- 戰鎚40,000 → Warhammer 40,000
 
-## 二、核心骰種 / Core Dice
-- 3d6（三顆六面骰，貝爾曲線系統） → 3d6 (three six-sided dice, bell-curve system)
-- 3d6 + 屬性值 → 3d6 + attribute value
-- 4d6 取最高三顆 / 4d6k3 → 4d6 keep highest three
-- 4d6 取最低三顆 → 4d6 keep lowest three
-- 自然骰 → natural roll (the dice sum before modifiers)
-- 總值 → total (dice + modifiers)
+## 二、核心世界觀專名 / Setting Proper Nouns
+- 帝皇 → **the Emperor**
+- 混沌 → **Chaos**
+- 星際戰士 / 阿斯塔特 → **Astartes** (Space Marine)
+- 國教 → **the Ecclesiarchy**
+- 審判庭 → **the Inquisition**
+- 滅絕令 → **Exterminatus**
+- 審判官 → **Inquisitor**
+- 贖罪遠征隊 → **Penitent Expedition**
+- 贖罪者 → **Penitent**
+- 巢都 → **Hive City**
+- 動力裝甲 → **Power Armor**
+- 凡人贖罪者 → **Mortal Penitent**
+- 阿斯塔特遺棄者 → **Abandoned Astartes**
+- 帝皇崇拜 → **Emperor Worship**
+- 靈能 → **Psychic**（靈能者 = **Psyker**）
+- 智庫 → **Librarian**
+- 亞空間 → **the Warp**
+- 高哥特語 → **High Gothic**；低哥特語 → **Low Gothic**
+- 戰鬥修女「鏽日之女」 → **Sisters of Battle, the "Daughters of Rust-Sun"**
+- 鑄造世界 → **Forge World**
+- 法務部 → **the Arbites**
+- 星界軍 → **the Astra Militarum** (Imperial Guard)
 
-## 三、五大屬性 / The Five Attributes (範圍 0–5，20 點分配)
-- 體魄（身體） → **Physique (PHY)**
-- 機敏（敏捷） → **Agility (AGI)**
-- 意志（意志） → **Willpower (WIL)**
-- 社交（社交） → **Social (SOC)**
-- 手藝（手藝） → **Craft (CRA)**
+### 星區與地點 / Sector & Locations
+- 維爾蓋森星區 → **Vergessen Sector**
+- 審判要塞世界「卡爾卡松」 → Fortress-World **Carcassonne**
+- 鏽日（Rust-Sun） → **Rust-Sun**
+- 塔爾-莫拉格（巢都世界「鏽城」） → **Tarr-Morag** (Hive World, "Rust City")
+- 安魂星 → **Requiem**（滅絕令後的廢星）
+- 沉默之塔 → **Tower of Silence**
+- 審判官之環 → **Ring of Inquisitors**
+- 贖罪者軍營 → **Penitent Barracks**
+- 黑色碼頭 → **Black Dock**
+- 記憶檔案館 → **Memory Archive**
+- 鏽冠（主巢） → **Rust Crown** (Primary Hive)
+- 鐵肋（次巢） → **Iron Ribs** (Secondary Hive)
+- 骨堆（廢巢） → **Bone Pile** (Abandoned Hive)
+- 巢都層級 / Hive layers：尖塔 **Spires** / 上巢 **Upper Hive** / 中巢 **Mid Hive** / 下巢 **Lower Hive** / 底巢 **Underhive** / 深巢 **Deep Hive**
 
-## 四、衍生屬性 / Derived Attributes
-- 體力 → **Stamina** (體魄×2+5，每日行動點上限)
-- 飽足度 → **Satiety** (0–10，初始 7)
-- 溫暖度 → **Warmth** (0–10)
-- 精神狀態 → **Mental State** (意志×2；歸零→崩潰狀態)
-- 隱蔽值 → **Stealth** (機敏 + 環境掩體；敵方察覺的 DC)
-- 察覺值 → **Awareness** (敵軍發現玩家的偵測值)
+### 七大審判官 / The Seven Inquisitors
+- 阿斯塔羅斯（清教徒） → **Astaroth** (Puritan)
+- 瑟琳娜（清教徒） → **Selena** (Puritan)
+- 馬格努斯·鐵（激進） → **Magnus Iron** (Radical)
+- 伊利亞·科爾（激進） → **Ilya Cole** (Radical)
+- 維克多·黑（墮落） → **Victor Black** (Fallen)
+- 拉札爾·影（墮落） → **Lazarus Shadow** (Fallen)
+- 格蕾絲（神秘） → **Grace** (Mysterious)
+- 清教徒 → Puritan；激進 → Radical；墮落 → Fallen；神秘 → Mysterious
 
-## 五、檢定結果分級 / Check Result Tiers
-- 大失敗 → **Critical Failure**
-- 失敗 → **Failure**
-- 代價成功 → **Costly Success** (做到了但有代價)
-- 成功 → **Success**
-- 大成功 → **Critical Success**
-- 難度等級（DC） → **Difficulty Class (DC)**
-- 標準檢定（屬性檢定） → Standard Check (Attribute Check)
-- 對抗檢定 → Contest Check
-- 團隊檢定 → Group Check
+### 六大勢力 / The Six Factions
+- 審判庭 → **the Inquisition**
+- 國教 → **the Ecclesiarchy**
+- 機械教 → **the Adeptus Mechanicus** (the Machine Cult)
+- 帝國衛隊 → **the Imperial Guard**
+- 地方貴族 → **the Local Nobility**
+- 混沌教派 → **the Chaos Cult**（五大派系：恐虐、奸奇、納垢、色孽、混沌無分）
 
-## 六、優劣勢 / Advantage & Disadvantage
-- 優勢 → **Advantage** (4d6 取最高三顆)
-- 劣勢 → **Disadvantage** (4d6 取最低三顆)
-- 正常 → Normal (3d6)
+### 混沌神祇 / Chaos Pantheon
+- 恐虐 → **Khorne**；奸奇 → **Tzeentch**；納垢 → **Nurgle**；色孽 → **Slaanesh**；混沌無分 → **Chaos Undivided**
+- 混沌實體：變異體 → **Mutant**；變異體暴君 → **Mutant Tyrant**；亞空間之影 → **Warp Shadows**；混沌星際戰士 → **Chaos Space Marine**；地獄獸 → **Daemon**
 
-## 七、傷勢系統（取代 HP） / Wound System (replaces HP)
-- 傷勢 → **Wound** (取代生命值；分級如下)
-- 輕傷 → **Minor Wound**
-- 重傷 → **Serious Wound**
-- 致命傷 → **Fatal Wound**
-- 防禦值 → **Defense Value**
-- 傷害 → **Damage**
-- 命中 → **Hit**
+## 三、核心規則術語 / Core Rules
+- d100 擲低制 → **d100 Roll-Under**
+- 成功度（DoS） → **Degree of Success (DoS)**
+- 目標值（TN） → **Target Number (TN)**
+- 大失敗 → **Critical Failure**；大成功 → **Critical Success**
+- 對抗檢定 → **Opposed Test**；協助 → **Assistance**；團隊檢定 → **Group Test**
+- 優勢 → **Advantage**；劣勢 → **Disadvantage**
+- 屬性 ×10（基礎值） → Attribute × 10 (base)
+- 技能等級：未受訓 **Untrained** (+0) / 受訓 **Trained** (+10) / 專家 **Expert** (+20) / 大師 **Master** (+30)
+- 非法技能 → **Illegal Skill**；凡人的街頭智慧 → **Mortal Street Smarts**
 
-## 八、創傷與成長 / Trauma & Growth
-- 創傷 → **Trauma**
-- 創傷累積 → **Trauma Accumulation**
-- 創傷烙印 → **Trauma Brand** (退伍軍人起始獲得)
-- 適應性專長 → **Adaptive Talent**
-- 崩潰狀態 → **Breakdown State** (精神狀態歸零)
-- 脆弱點 → **Vulnerability** (學生職業起始額外獲得)
+### 五大屬性 / Five Attributes
+- 體魄（BOD） → **Body (BOD)**
+- 心智（MND） → **Mind (MND)**
+- 信仰（FTH） → **Faith (FTH)**
+- 技藝（TEC） → **Tech (TEC)**
+- 命運（FAT） → **Fate (FAT)**
 
-## 九、休息 / 力竭 / 士氣 / Rest, Exhaustion, Morale
-- 短休息 → **Short Rest**
-- 長休息（睡眠） → **Long Rest (Sleep)**
-- 完整休息日 → **Full Rest Day**
-- 力竭 → **Exhaustion** (等級 1–3)
-- 士氣 → **Morale**: 鼓舞 **Inspired** / 正常 **Normal** / 低落 **Low**
-- 安全環境 → safe environment
-- 結構（避難所結構完整度） → structure (see 避難所)
+### 十四項技能 / Fourteen Skills
+1. 運動（Athletics） 2. 近戰（Weapon Skill / WS） 3. 堅韌（Endurance） 4. 警覺（Awareness）
+5. 調查（Investigation） 6. 學識（Lore） 7. 醫療（Medicae） 8. 靈能感知（Psyniscience）
+9. 佈道（Oratory） 10. 遠程射擊（Ballistic Skill / BS） 11. 技術（Tech-Use） 12. 潛行（Stealth）
+13. 指揮（Command） 14. 欺瞞（Deceive）
 
-## 十、命運點 / Fate Points
-- 命運點 → **Fate Point (FP)** (初始 3，最多 5)
-- 重擲 → reroll
-- 規避代價 → avoid the cost
+### 衍生屬性 / Derived Attributes
+- 生命值（HP） → **Hit Points (HP)**
+- 信仰池 → **Faith Pool**；腐化值 → **Corruption**
+- 創傷上限 → **Wound Threshold**；心靈護盾 → **Psychic Ward**
+- 防禦值 → **Defense**；先攻值 → **Initiative**；移動速度 → **Movement**
+- 負重上限 → **Encumbrance**；命運點 → **Fate Points**
+- 創傷等級：輕微創傷 **Minor Wound** / 中等創傷 **Moderate Wound** / 重創 **Major Wound** / 致命創傷 **Lethal Wound**
+- 最終守望 → **Last Watch**；信念危機 → **Crisis of Faith**
+- 絕對底線（Red Line） → **Red Line**；誘惑紙條 → **Temptation Note**
+- 混沌的低語 → **Whisper of Chaos**；審判庭豁免 → **Inquisition Immunity**
+- 時間單位（TU） → **Time Unit (TU)**
 
-## 十一、時間時段 / Time of Day
-- 黎明 → **Dawn**
-- 白晝 → **Daytime** (狙擊手的時間)
-- 黑夜 → **Night** (玩家的機會)
+### 角色創建 / Character Creation
+- 前身職業 → **Former Profession**：巢都勞工 Hive Laborer / 星界軍退伍兵 Astra Militarum Veteran / 國教助祭 Ecclesiarchy Acolyte / 法務部執法官 Arbites Enforcer / 商船隊員 Merchant Fleet Crew / 貴族管家 Noble Steward / 科技學徒 Tech-Adept Novice / 醫護修士 Medicae Zealot / 巢都幫派成員 Hive Gang Member / 自由選擇 Free Choice
+- 判詞——你的罪名 → **Verdict — Your Crime**：異端 Heretic / 竊賊 Thief / 逃兵 Deserter / 靈能者 Psyker / 叛徒 Traitor / 貪官 Corrupt Official / 汙染者 Contaminator
+- 戰團（模式 B） → **Chapter** (Mode B)：聖血天使 Blood Angels / 暗鴉守衛 Raven Guard / 太空野狼 Space Wolves / 帝國之拳 Imperial Fists；基因缺陷：血渴 Blood Thirst / 暗影之怒 Shadow Wrath / 狼之血 Wolf Blood / 固執 Stubborn
+- 隊友關係 → **Companion Relationship**：舊識 Acquaintance / 欠債 Debt / 懷疑 Suspicion / 信任 Trust / 競爭 Rivalry / 陌生人 Stranger
+- 裝備配給 → **Equipment Ration**；小隊共享資源 → **Squad Shared Resources**
+- 模式 A（凡人） → **Mode A (Mortal)**；模式 B（阿斯塔特） → **Mode B (Astartes)**
 
-## 十二、避難所 / Shelter
-- 避難所 → **Shelter**
-- 結構完整度 → **Structural Integrity** (0–5)
-- 密封度 → **Sealing** (0–5)
-- 舒適度 → **Comfort** (0–5)
-- 避難所改善行動 → Shelter Improvement Action
+### 戰鬥 / Combat
+- 傷害類型：彈道 **Ballistic** / 能量 **Energy** / 爆炸 **Explosive** / 撕裂 **Rending** / 火焰 **Flame** / 鈍擊 **Bludgeoning**
+- 護甲值（AR） → **Armor Rating (AR)**；護甲減免 → **Armor Mitigation**
+- 壓制 → **Suppression**（壓制效果 Suppression Effect）
+- 全自動模式：單發 Single Shot / 連射 Burst / 壓制 Suppression / 掃射 Sweep
+- 暴擊 → **Critical Hit**；生命值（HP）緩衝 → **HP Buffer**；終結者 → **Terminator**
+- 穿甲 → **Armor Piercing (AP)**；過熱 → **Overheat**；可靠 → **Reliable**
 
-## 十三、角色創建 / Character Creation
-- 創角九步驟 → Nine-Step Character Creation
-- 戰前職業 → **Pre-war Profession** (12 種，非 Class)
-- 自由技能選擇 → Free Skill Selection
-- 保護對象 → **Protected One** (物品 or 人)
-- 羈絆記憶 → **Bond Memory** (失去之人相關；每場遊戲限一次重擲意志)
-- 隨身物品 → Personal Belongings
-- 負重 → **Carrying Capacity** (體魄×2，最低 2 槽)
-- 性格特質 → Personality Traits
-- 口頭禪或習慣 → Catchphrase or Habit
-- 秘密 → Secret
+### 武器與護甲 / Weapons & Armor
+- 遠程：自動手槍 Autopistol / 自動槍 Autogun / 雷射槍 Lasgun / 地獄槍 Hellgun (Plasma Gun) / 霰彈槍 Shotgun / 狩獵步槍 Hunting Rifle / 火焰噴射器 Flame Thrower / 熱熔槍 Meltagun
+- 近戰：戰鬥刀 Combat Knife / 鏈鋸劍 Chain Sword / 動力斧 Power Axe / 動力拳套 Power Fist / 棍棒/錘 Club/Maul
+- 護甲：防彈背心 Flak Vest / 防彈甲 Flak Armor / 甲殼甲 Carapace Armor / 重型甲殼 Heavy Carapace / 風暴兵甲 Storm Trooper Armor / 動力裝甲 Power Armor
 
-## 十四、十二種戰前職業 / The 12 Pre-war Professions
-1. 教師 → **Teacher**
-2. 醫護人員 → **Medic**
-3. 麵包師傅／廚師 → **Baker/Chef**
-4. 水電工／技工 → **Plumber/Mechanic**
-5. 小販／商販 → **Vendor/Peddler**
-6. 記者／撰稿人 → **Journalist/Writer**
-7. 學生 → **Student**
-8. 退伍軍人 ⚠️ → **Veteran** (⚠️ 罕見職業，需 GM 同意)
-9. 社工／輔導員／神職 → **Social Worker/Chaplain**
-10. 司機／送貨員 → **Driver/Deliveryman**
-11. 藝術家／音樂家 → **Artist/Musician**
-12. 會計師／公務員 → **Accountant/Civil Servant**
+### 物品與經濟 / Items & Economy
+- 帝皇幣（TG） → **Throne Gelt (TG)**；軍需官 → **Quartermaster**
+- 聖水 Holy Water / 聖油 Holy Oil / 照明彈 Flare / 醫療包 Medikit / 帝皇聖像 Emperor Icon / 禱文卷軸 Prayer Scroll
+- 個人聖物 → **Personal Relic**；被許可保留 → **Permitted to Keep**
 
-## 十五、二十項技能 / The 20 Skills
-### 體魄相關 / Physique
-- 耐力 → **Endurance**
-- 力氣 → **Might**
-- 承受 → **Resilience**
-### 機敏相關 / Agility
-- 潛行 → **Stealth**
-- 攀爬 → **Climbing**
-- 駕駛 → **Driving**
-- 搜索 → **Search**
-- 巧手 → **Sleight of Hand**
-### 意志相關 / Willpower
-- 鎮定 → **Composure**
-- 警覺 → **Vigilance**
-- 忍耐 → **Perseverance**
-- 記憶 → **Memory**
-### 社交相關 / Social
-- 說服 → **Persuasion**
-- 欺瞞 → **Deception**
-- 安撫 → **Soothing**
-- 議價 → **Bargaining**
-- 察言觀色 → **Read Intent**
-### 手藝相關 / Craft
-- 修理 → **Repair**
-- 急救 → **First Aid**
-- 烹飪 → **Cooking**
-- 藥理 → **Pharmacology**
-- 電工 → **Electrical**
+### 敵人類型 / Enemy Types（怪物圖鑑）
+- 巢都幫派 → **Hive Gang**；混沌教眾 → **Chaos Cultist**（侍僧 Acolyte）；變異體 → **Mutant**；變異體暴君 → **Mutant Tyrant**；亞空間之影 → **Warp Shadows**；混沌星際戰士 → **Chaos Space Marine**；地獄獸 → **Daemon**
 
-## 十六、技能熟練度階梯 / Skill Proficiency Ladder
-- 未受訓 → **Untrained** (+0)
-- 初通 → **Novice** (+1)
-- 熟練 → **Proficient** (+2)
-- 老手 → **Seasoned** (+3)
-- 專家 → **Expert** (+3 + Advantage)
-- 大師 → **Master** (+3 + Advantage + DC−1)
+### 劇本標題（鎖定英文） / Scenario Titles
+- s01 獨行者冷卻管線 → The Lone Walker's Cooling Tunnels
+- s02 獨白國教聖堂 → Soliloquy of the Ecclesiarchy Chapel
+- s03 回音骨堆 → Echoing Bone Pile
+- s04 唯一深巢 → The Sole Deep Hive
+- s05 單人禱告 → Solitary Prayer
+- s06 獨眠甦醒 → Awakening of the Solitary Sleeper
+- s07 灰燼信號 → Signal in the Ashes
+- s08 抉擇廢墟 → Ruins of Choice
+- s09 叛徒基因 → Traitor's Gene
+- s10 最後登陸艇 → The Last Landing Craft
+- s11 A1 鐵肋的鮮血 → Iron Ribs' Blood
+- s12 A2 鏽冠的沉默 → Silence of the Rust Crown
+- s13 A3 骨堆的低語 → Whisper of the Bone Pile
+- s14 A4 深巢的聖物 → Relic of the Deep Hive
+- s15 A5 黑色碼頭的最後禱告 → Last Prayer at Black Dock
+- s16 B1 甦醒 → Awakening
+- s17 B2 灰燼中的信號 → Signal Amid the Ashes
+- s18 B3 抉擇的廢墟 → Ruins of the Fateful Choice
+- s19 B4 叛徒的基因 → The Traitor's Genetic Legacy
+- s20 B5 最後一艘船 → The Last Ship
 
-## 十七、物品八大分類 / The 8 Item Categories
-- 食物類 → **Food**
-- 水類 → **Water**
-- 藥品類 → **Medicine**
-- 燃料類 → **Fuel**
-- 材料類 → **Materials**
-- 工具類 → **Tools**
-- 武器類 → **Weapons**
-- 奢侈品／安慰品類 → **Luxuries & Comforts**
-- 槽位 → **Slot**: 小型 **Small** (3/槽) / 中型 **Medium** (1 槽) / 大型 **Large** (2 槽)
-- 耐久 → **Durability**
-- 數量/耐久 → Quantity/Durability
-- 噪音等級 → **Noise Level**
-- 以物易物 → **Barter**
-- 交易參考 → Trade Reference
+### 地圖（檔名已是英文，照原樣保留）
+- map01_cooling_tunnels / map02_church / map03_bonestack / map04_temple / map05_dark_tower / map06_ravenhawk / map07_eldenfell / map08_thanos_outpost / map09_justicar / map10_starport / map11_cooling_tunnels / map12_chapel / map13_bonestack / map14_deep_temple / map15_silent_tower / map16_awakening / map17_eldenfell / map18_thanos7 / map19_justicar / map20_last_ship
+- 地圖內 <text> 譯法：冷卻管線 Cooling Tunnels / 國教聖堂 Ecclesiarchy Chapel / 骨堆 Bone Pile / 神殿 Temple / 黑暗之塔 Dark Tower / 渡鴉鷹 Ravenhawk / 艾爾登瀑布 Eldenfell / 薩諾斯前哨 Thanos Outpost / 正義者 Justicar / 星港 Starport / 禮拜堂 Chapel / 深巢神殿 Deep Temple / 沉默之塔 Silent Tower / 甦醒 Awakening / 最後之船 Last Ship
 
-## 十八、武器名稱 / Weapon Names
-- 突擊步槍 → **Assault Rifle**
-- 狙擊步槍 → **Sniper Rifle**
-- 手槍 → **Pistol**
-- 槍托（毆打） → **Rifle Butt**
-- 刺刀 → **Bayonet**
-- 軍刀 → **Saber**
-- 匕首 → **Dagger**
-- 棍棒／鐵管 → **Club/Pipe**
-- 小刀 → **Knife**
-- 獵槍／霰彈槍 → **Shotgun**
-- 菜刀／廚房刀 → **Kitchen Knife**
-- 鐵管／棒球棍 → **Pipe/Baseball Bat**
-- 胡椒噴霧 → **Pepper Spray**
-- 石頭／磚塊 → **Rock/Brick**
-- 增援 → **Reinforcement**
-- 火力覆蓋 → **Fire Coverage**
-
-## 十九、敵軍單位（怪物圖鑑 6 種） / Enemy Units (6)
-- 威脅等級 → **Threat Level** (1–5)
-- 巡邏兵 → **Patrol Soldier** (威脅 2)
-- 狙擊手 → **Sniper** (威脅 4)
-- 軍官 → **Officer** (威脅 3)
-- 逃兵 → **Deserter** (威脅 2)
-- 暴徒 → **Looter** (威脅 2–3)
-- 野狗 → **Feral Dog** (威脅 1–2)
-- 距離帶 → **Distance Band** (移動速度單位)
-- 移動速度 → Movement Speed
-- 特殊能力 → Special Ability
-- 弱點 → Weakness
-- 行為模式 → Behavior Pattern
-- 生存提示 → Survival Tip
-
-## 二十、世界觀與地理 / World & Geography
-- 奧斯特溫（Ostwin） → **Ostwin** (虛構東歐河谷城市)
-- 維爾塔河 → **River Velta**
-- 科爾瓦尼亞 → **Kolvannia** (國家；例：科爾瓦尼亞國家銀行 = Kolvannia National Bank)
-- 聯邦軍 → **Federal Army** (圍城方／攻方)
-- 黑河商會 → **Black River Merchant Guild** (黑市主導勢力)
-- 黑市 → **Black Market**
-- 圍城 → **Siege**
-- 倖存者 → **Survivor**
-- 砲擊 → **Artillery Shelling**
-- 崩塌 → **Collapse**
-- 難民營 → **Refugee Camp**
-
-### 城區與地點 / Districts & Locations
-- 舊城區 → **Old Town**
-- 市中心 → **City Center**
-- 工業區 → **Industrial District**
-- 大學城區 → **University District**
-- 北郊 → **North Suburb**
-- 南郊 → **South Suburb**
-- 狙擊手巷 → **Sniper Alley**
-- 舊城區地下通道 → **Old Town Underground Passages**
-- 黑市交易點 → **Black Market Hub**
-- 浮橋（聯邦軍控制） → **Pontoon Bridge (Federal Army-controlled)**
-- 維爾塔河 → **River Velta**
-
-### 地標 / Landmarks
-- 聖米迦勒大教堂 → **St. Michael's Cathedral**
-- 石橋市場 → **Stone Bridge Market**
-- 土耳其浴場遺址 → **Turkish Bath Ruins**
-- 共和國議會大廈 → **Republic Parliament Building**
-- 科爾瓦尼亞國家銀行 → **Kolvannia National Bank**
-- 自由廣場 → **Liberty Square**
-- 奧斯特溫大劇院 → **Ostwin Grand Theater**
-- 科爾瓦尼亞紡織聯合廠 → **Kolvannia Textile Union Factory**
-- 奧斯特溫發電廠 → **Ostwin Power Plant**
-- 貨運火車站 → **Freight Train Station**
-- 奧斯特溫國立大學主樓 → **Ostwin National University Main Building**
-- 大學圖書館 → **University Library**
-- 醫學院附屬診所 → **Medical School Affiliated Clinic**
-- 各國大使館（已撤離） → **Embassies of Various Countries (evacuated)**
-- 北郊購物中心 → **North Suburb Shopping Mall**
-- 聖安東尼國際醫院 → **St. Anthony International Hospital**
-- 奧斯特溫貨運樞紐 → **Ostwin Freight Hub**
-- 維爾塔河貨運碼頭 → **River Velta Freight Dock**
-- 南郊難民營 → **South Suburb Refugee Camp**
-
-### 道路 / Roads
-- 共和大道 → **Republic Avenue**
-- 河濱路 → **Riverside Road**
-- 環城公路 → **Ring Road**
-
-## 二十一、劇本 / Scenarios
-- 章節 → **Chapter** (or Act，依上下文)
-- 圍城天數 → **Siege Day**
-- 起始情境 → Starting Scenario
-- 核心主題 → Core Theme
-- 同舟共濟（mp01，多人） → **In the Same Boat** (mp01, multiplayer)
-- 第一天（s01） → **The First Day** (s01)
-- 漫長冬日（s02） → **The Long Winter** (s02)
-- 終局之門（s03） → **The Final Gate** (s03)
-- GM 提示 → GM Tip
-- 單人 GM 指引 → Solo GM Guide
-- 15 名預設 NPC 同伴 → 15 preset NPC companions
-
-## 二十二、其他機制詞 / Misc Mechanics
-- 資源稀缺 → resource scarcity
-- 道德抉擇 → moral choice
-- 隱蔽與潛行 → stealth and infiltration
-- 人際關係 → interpersonal relationships
-- 精神狀態管理 → mental-state management
-- 正面衝突 → frontal confrontation
-- 逃跑 → flee / retreat
-- 代價 → cost / consequence
+### 角色卡（sheets）
+- NPC夥伴卡 → NPC Companion Card；NPC角色卡合集 → NPC Sheet Collection；敵人角色卡合集 → Enemy Sheet Collection；空白_阿斯塔特角色卡 → Blank Astartes Sheet；空白NPC角色卡 → Blank NPC Sheet；空白敵人角色卡 → Blank Enemy Sheet；空白玩家角色卡 → Blank Player Sheet；範例玩家角色卡 → Sample Player Sheet
 
 ---
 
-## 附：連結與檔名約定 / Link & Filename Conventions
-- 本套英文包**檔名沿用中文原檔名**（如 `市井倖存者_玩家規則書.md`、`怪物圖鑑.md`、`奧斯特溫城市地圖.svg`），以與 `build_site.py` 及站內連結一致。
-- 若正文內出現 `.md` / `.yaml` 檔案連結引用（如 `../assets/怪物圖鑑.md`），**保留原路徑不變**（英文包同目錄同名）。
-- 翻譯時保留所有 Markdown 標題層級、表格、程式碼區塊（```）、frontmatter（如場景 YAML 頂部的 `# 註解`）、以及數值與骰子表示法（3d6、4d6k3、DC 6 等）。
-- 人名、地名、組織名已在本表鎖定，勿另行拼音化。
+## 連結處理約定
+- 本套 **catalogs 為 md-only**（中文源無 catalog yaml），英文包對應只放 `.md`，**不**補造 yaml。
+- 檔案內部的相對連結（如 `../assets/怪物圖鑑.md`）**保留原中文檔名不變**（英文包沿用相同檔名）。
+- 地圖 `.svg` 檔名已是英文，原樣保留；只翻譯 `<text>` 內可見文字，不改 id/座標/結構。
+- 不翻譯、不攜帶中文 `.pdf`（由英文 `.md` 重新渲染）。

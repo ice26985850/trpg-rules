@@ -1,152 +1,106 @@
-# 收鬼師TRPG — 中英術語表（Glossary: Ghost Collector TRPG）
+# 星海文明 — 中英術語表（Glossary: Galaxy Civilization TRPG）
 
-> 本表鎖定本套規則的官方英譯。所有翻譯 agent 必須優先套用此表。
+> Stellaris-inspired galactic civilization-management TRPG. 本表鎖定官方英譯，所有翻譯 agent 優先套用。
 > 格式慣例：中文全稱（縮寫）→ English Full Name (ABBR)。
 
-## 一、五大屬性（Attributes）
-- 身手（PHS）→ Prowess (PHS)
-- 道行（DOW）→ Dao Attainment (DOW)
-- 靈感（INS）→ Intuition (INS)
-- 知識（KNW）→ Knowledge (KNW)
-- 定力（CMP）→ Composure (CMP)
+## 一、六大文明屬性（Civilization Attributes）
+- 軍事力（MIL）→ Military Power (MIL)
+- 科研力（SCI）→ Science Power (SCI)
+- 經濟力（ECO）→ Economy Power (ECO)
+- 外交力（DIP）→ Diplomacy Power (DIP)
+- 凝聚力（UNI）→ Unity (UNI)
+- 情報力（INT）→ Intelligence Power (INT)
 
-## 二、衍生屬性（Derived Attributes）
-- 屬性修正值 → Attribute Modifier (Attr Mod)
-- 體力（HP）→ Health Points (HP)
-- 法力池（MP）→ Mana Pool (MP)
-- 陰氣值（YIN）→ Yin Value (YIN)
-- 陰氣閾值（YT）→ Yin Threshold (YT)
-- 靈視範圍（PR）→ Perception Range (PR)
-- 附身抗性（PRZ）→ Possession Resistance (PRZ)
-
-## 三、技能（22 Skills，分屬五大屬性）
-- 身手（PHS）：格鬥 Melee Combat；閃避 Dodge；攀爬 Climb；潛行 Stealth；追跡 Tracking
-- 道行（DOW）：畫符 Talisman Drawing；咒語 Incantation；手印 Hand Seals；開壇 Altar Opening；結界 Warding
-- 靈感（INS）：感知靈體 Spirit Perception；溝通 Communication；陰氣感知 Yin Perception；直覺 Intuition
-- 知識（KNW）：民俗學 Folklore；法脈知識 Lineage Knowledge；鑑識 Appraisal；文獻 Documentation
-- 定力（CMP）：意志 Will；抗恐 Fear Resistance；鎮定 Calm；抗毒 Poison Resistance
-
-## 四、核心判定與機制（Core Mechanics）
-- 陰氣（YIN）→ Yin Energy
-- 難度級數（DC）→ Difficulty Class (DC)
-- 大成功 → Critical Success；大失敗 → Critical Failure
-- 優勢 → Advantage；劣勢 → Disadvantage
+## 二、核心機制（Core Mechanics）
+- d10 骰池成功計數制 → d10 Dice Pool Success-Count System
+- 行動點數（AP）→ Action Points (AP)
+- 星曆週期（ST）→ Stellar Turn (ST)
+- 目標值（TN）→ Target Number (TN)
+- 難度階梯 → Difficulty Ladder；難度等級（DC）→ Difficulty Class (DC)
+- 成功度 → Degree of Success
 - 對抗檢定 → Contest Check
-- 先攻（INIT）→ Initiative (INIT)
-- 行動經濟 → Action Economy
-- 主動作（MA）→ Main Action (MA)；副動作（BA）→ Bonus Action (BA)
-- 命中 → Hit；傷害 → Damage
-- 殭屍硬皮減免 → Zombie Hard-Skin Mitigation
-- 挑戰等級（CR）→ Challenge Rating (CR)
-- 經驗值（EXP）→ Experience Points (EXP)
-- 等級（Lv.）→ Level (Lv.)
-- 冥通錢（COIN）→ Nether Coin (COIN)（貨幣）
-- 同化 → Assimilation
-- 五階段：接單 → 現場調查 → 備法 → 驅邪收鬼 → 善後
-  → Five Phases: Take Case → On-Site Investigation → Prepare Rite → Exorcise & Collect → Cleanup
+- 延續性行動 → Ongoing Action
+- 文明規模等級（Scale, 1-5）→ Civilization Scale Level (Scale, 1-5)
+- 派生屬性 → Derived Attributes
+- 人口系統 → Population System；人口 Population
+- 穩定度系統 → Stability System；穩定度 Stability
+- 帝國規模與懲罰 → Empire Size & Penalties
+- 派系系統 → Faction System；派系 Faction
+- 虛空擾動 → Void Disturbance（靈能文明專屬 psionic civs only）
+- 特質點數（TP）→ Trait Points (TP)
+- 五時代 → Five Eras；文明等級 → Civilization Level
+- 專長系統 → Specialization System；專長 Specialization
+- 科技樹 → Tech Tree
+- 標準行動清單 → Standard Action List
+- 修正來源彙總 → Summary of Modifier Sources
 
-## 五、五大法脈（Lineages / Traditions）
-- 茅山 → Maoshan
-- 六壬 → Liuren
-- 閭山 → Lushan
-- 自學天賦 → Self-Taught Talent
-- 民間雜派 → Folk Eclectic School
-- 紅頭（驅邪納福）→ Red-Head Rite (exorcism & blessing)；黑頭（超度亡靈）→ Black-Head Rite (deliverance of the dead)
-- 鐵板藏魂 → Iron-Plate Soul-Hiding（六壬招牌）
-- 三山符籙 → Three Mountains Talisman Tradition
-- 降頭師 → Nanyang Sorcerer (black art)
+## 三、文明創建（Civilization Creation）
+- 物種 → Species（十大可選物種 ten selectable species）
+- 特質系統 → Trait System（正面特質 positive traits / 負面特質 negative traits）
+- 倫理軸系統 → Ethics Axis System：
+  - 軍國主義 ↔ 和平主義 → Militarism ↔ Pacifism
+  - 排外主義 ↔ 親外主義 → Xenophobia ↔ Xenophilia
+  - 威權主義 ↔ 平等主義 → Authoritarianism ↔ Egalitarianism
+  - 唯物主義 ↔ 唯心主義 → Materialism ↔ Spiritualism
+- 政體（7 種）→ Government (7 types)
+- 起源（8 個）→ Origin (8)
+- 文明創建流程（10 步）→ Civilization Creation Flow (10 steps)
 
-## 六、五大職業（Classes）
-- 主法師 → Main Caster
-- 武師 → Warrior
-- 靈媒 → Medium
-- 學者 → Scholar
-- 助手／徒弟 → Assistant / Apprentice
+## 四、圖鑑主題（Codex Topics）
+- 倫理圖鑑 → Ethics Codex（社會結構 Social Structure；外交態度 Diplomatic Stance；生活形態 Life Form；科技觀 Technology View）
+- 政體圖鑑 → Government Codex
+- 武器圖鑑 → Weapon Codex
+- 物種圖鑑 → Species Codex
+- 特質圖鑑 → Trait Codex
+- 科技圖鑑 → Tech Codex（物理（PHYS）Physics；社會（SOC）Society；工程（ENG）Engineering）
+- 艦船圖鑑 → Ship Codex
+- 起源圖鑑 → Origin Codex
 
-## 七、十五天賦（15 Talents, T01–T15）
-- T01 鐵板藏魂 → Iron-Plate Soul-Hiding
-- T02 天生陰陽眼 → Innate Yin-Yang Eyes
-- T03 鎮定心神 → Calm Mind
-- T04 夜眼 → Night Eye
-- T05 符咒大師 → Talisman Master
-- T06 法器精通 → Spirit-Tool Mastery
-- T07 屍毒抗性 → Corpse-Poison Resistance
-- T08 鬼語者 → Ghost Speaker
-- T09 疾符 → Swift Talisman
-- T10 萬能鑰匙 → Master Key
-- T11 五雷灌掌 → Five-Thunder Infusion Palm
-- T12 結界大師 → Warding Master
-- T13 同甘共苦 → Share Weal and Woe
-- T14 請神附身 → Invite Deity Possession
-- T15 借壽禁術 → Life-Borrowing Forbidden Art
+## 五、戰鬥與武器（Combat & Weapons）
+- 武器 slot：S / L / X → Slot: S (Small) / L (Large) / X (XL)
+- 傷害 → Damage；射程 → Range（近 Close / 中 Medium / 遠 Long）；命中 → Accuracy
+- 護盾穿透 → Shield Penetration；裝甲穿透 → Armor Penetration；特殊 → Special
+- 武器剋制 → Weapon Counter
+- 船艦 → Vessel / Ship
 
-## 八、八種狀態效果（8 Status Effects）
-- 灼傷 → Burn
-- 定身 → Paralysis
-- 恐懼 → Fear
-- 附身 → Possession
-- 混亂 → Confusion
-- 虛弱 → Weakness
-- 鎮靜 → Calmed
-- 緩速 → Slowed
+## 六、NPC 夥伴文明（Solo Mode Companion Civilizations）
+- 翠綠護衛星 → Verdant Guardian
+- 鋼顱汗國 → Steel-Skull Khanate
+- 靜默觀察者 → Silent Observer
+- 忠誠度系統 → Loyalty System；背叛機制 → Betrayal Mechanic
+- 夥伴性格原型 → Companion Personality Archetype；夥伴成長系統 → Companion Growth System
 
-## 九、法術／符咒（Spells & Talismans）
-- 八種核心符咒（標準符）：驅邪符 Exorcism Talisman；鎮屍符 Corpse-Still Talisman；護身符 Warding Talisman；開眼符 Eye-Opening Talisman；引路符 Pathfinding Talisman；破穢符 Purification Talisman；定魂符 Soul-Calming Talisman；封門符 Door-Sealing Talisman
-- 六種高階法術：五雷掌 Five-Thunder Palm；招魂術 Summon Spirit Rite；超渡法事 Deliverance Rite；封魔陣 Demon-Sealing Array；請神附身 Invite Deity Possession；借壽 Life-Borrowing
-- 開壇 → Altar Opening；結界 → Warding Barrier / Array；符紙 → Talisman Paper；硃砂 → Cinnabar；毛筆 → Brush；香燭 → Incense & Candle；牌位 → Spirit Tablet
+## 七、世界觀與勢力（Setting & Factions）
+- 星聯紀元 → Stellar Union Era；母星 → Homeworld
+- 超空間航道 → Hyperspace Lanes；超空間跳躍 → Hyperspace Jump
+- 銀河共同體 → Galactic Community
+- 墮落帝國 → Fallen Empire；飛地勢力 → Enclave
+- NPC 文明生成器 → NPC Civilization Generator
+- 先驅者文明（4 個）→ Precursors (4)：鑄造者 The Forgers；虛空先驅 Void Precursors；靈能帝國 Psionic Empire；機械主宰 Machine Masters
+- 虛空之主 → Void Lord（高維存在 high-dimensional entity，終局威脅 endgame threat）
+- 銀河五區域 → Five Galactic Regions；恆星類型 → Star Type；宜居度 → Habitability
+- 異常現象 → Anomaly；考古遺址 → Archaeological Site；首次接觸 → First Contact
+- 三大危機 → Three Crises；四階段推進 → Four-Stage Progression
+- 歷史年表 → Historical Timeline；宇宙起源 → Cosmic Origin
 
-## 十、靈體與怪物（Spirits & Creatures）
-- 鬼魂類：地縛靈 Bound Spirit；遊魂 Wandering Soul；怨靈 Resentful Ghost；厲鬼 Fierce Ghost；嬰靈 Infant Spirit
-- 殭屍類：新屍 Fresh Corpse；白僵 White Zombie；黑僵 Black Zombie；跳屍 Hopping Corpse；飛屍 Flying Corpse；養屍 Cultivated Zombie
-- 其他：精怪 Spirit Beast；邪靈 Evil Entity；附身者 Possessed；鬼打牆 Ghost Wall（環境型）；凶宅 Haunted House（環境巢穴）
-- 紅雨褸 → Red Raincoat（本作 recurring motif ghost）
+## 八、戰役與劇本（Campaign & Scenarios）
+- 銀河孤舟 → Lone Vessel of the Galaxy（戰役名 campaign name）
+- 五幕 → Five Acts；第一幕：星際黎明 → Act I: Stellar Dawn
+- s01 銀河孤舟（單人）→ Campaign: Lone Vessel of the Galaxy (Solo)
+- s02 銀河孤舟_多人版 → Campaign: Lone Vessel of the Galaxy (Coalition Edition / Multiplayer)
+- 星曆週期（ST） → Stellar Turn (ST)；等級（LV）→ Level (Lv.)
 
-## 十一、物品與法器（Items & Spirit Tools）
-- 基本法器：桃木劍 Peachwood Sword；銅錢劍 Coin Sword；八卦鏡 Bagua Mirror；三清鈴 Three Pure Bell；墨斗 Ink Line Reel；羅庚 Luopan Compass；符紙・硃砂・毛筆 Talisman Kit；香爐・線香 Censer & Incense
-- 稀有法器：百年桃木劍 Century Peachwood Sword；天師符 Celestial Master Talisman；鎮魂鈴 Soul-Calming Bell；雷擊木 Thunder-Struck Wood；收魂葫蘆 Soul-Gathering Gourd
-- 材料／雜項：黃紙 Yellow Paper；硃砂 Cinnabar；糯米 Glutinous Rice；黑狗血 Black Dog Blood；紙錢 Hell Bank Notes；香燭 Incense & Candle；手電筒 Flashlight；相機 Camera；黑驢蹄子 Black Donkey Hoof
-- 治療消耗品：淨心符水 Purifying Talisman Water；金瘡藥 Golden Wound Salve
-- 防具：法袍 Ritual Robe
-- 稀有度：普通 Common；精良 Fine；稀有 Rare；史詩 Epic；傳奇 Legendary（依原文對應譯）
+## 九、地圖與資產（Maps & Assets）
+- 銀河星圖 → Galactic Star Map（檔名保留 銀河星圖.svg）
+- 星圖合集 → Star Chart Collection（xlsx）；星圖記錄卡 → Star Chart Record Card（xlsx）
 
-## 十二、勢力與 NPC（Factions & NPCs）
-- 收鬼師公會（三脈議事會）→ Ghost Collector Guild (Three-Lineage Council)
-- 殯儀館網絡「世出世」→ Funeral Home Network "Shi Chu Shi"
-- 陰差體系 → Yin Constable System (Underworld Bureaucracy)；城隍 City God；地府 Underworld；牛頭 Ox-Head；馬面 Horse-Face
-- 養屍邪派「九幽堂」→ Corpse-Cultivating Heretic Sect "Nine Nether Hall"
-- 警方特殊事件組「CID 雜項科」→ Police Special Incident Unit "CID Miscellaneous Section"
-- 關鍵 NPC：程規瑤 Cheng Guiyao（議事長，茅山）；無太師傅 Master Wu（六壬代表）；陳法青 Chen Faqing（閭山代表）；九叔 Uncle Nine（殮房主管）；牛頭．阿炳 Ox-Head Bing（駐九龍陰差）；煉屍人．七叔公 Corpse-Refiner Seventh Uncle（九幽堂香港站負責人）
-- 範例角色：阿堯 A-Yao
-
-## 十三、五類地點（5 Location Types）
-- 唐樓 → Tong Lau (old walk-up tenement)
-- 停屍間／殯儀館 → Mortuary / Funeral Home
-- 學校廁所／校園 → School Toilet / Campus
-- 墳場／村屋（圍村）→ Graveyard / Village House (Walled Village)
-- 公共屋邨／隧道 → Public Housing Estate / Tunnel
-
-## 十四、劇本標題（Scenario Titles, 案件檔案）
-- s01 樓梯間的紅雨褸 → Case File: The Red Raincoat in the Stairwell
-- s02 停屍間的第七抽屜 → Case File: The Seventh Drawer in the Mortuary
-- s03 圍村下的養屍窖 → Case File: The Corpse-Cultivating Cellar beneath the Walled Village
-- s04 長生士多的第十三位租客 → Case File: The Thirteenth Tenant of Cheung Sang Store
-- s05 風水林裡的空棺材 → Case File: The Empty Coffin in the Feng Shui Woods
-- s06 公屋邨的長壽契約 → Case File: The Longevity Contract of the Public Estate
-- s07 過海隧道的陰間列車 → Case File: The Underworld Train of the Cross-Harbour Tunnel
-- s08 九幽堂的還壽大典 → Case File: The Life-Restoring Rite of Nine Nether Hall
-- s09 群樓紅雨·小隊 → Case File: Red Rain over the Block · Squad
-
-## 十五、地圖檔名（Maps — 保留中文檔名）
-- S1_唐樓、S2_停屍間、S3_圍村祖屋、s09_群樓（英文包沿用相同中文檔名；內文標籤譯英）
-
-## 十六、慣用語（Style Tags）
+## 十、慣用語（Style Tags）
 - 戰鬥比重：重要 → Combat Weight: Important
 - 策略深度：高度策略 → Strategic Depth: High
 - 劇情驅動：劇情輔助 → Story-Driven: Story-Supporting
-- 資源管理：中度管理 → Resource Management: Moderate
-- 角色自訂度：中度自訂 → Character Customization: Moderate
-- 創角複雜度：中等 → Character Creation Complexity: Moderate
-- 規則密度：中規則 → Rules Density: Medium
-- GM 需求：需 GM → GM Required: Yes
-- 單人模式 → Solo Mode
-- 主持人 → Game Master (GM) / Host
+- 資源管理：重度管理 → Resource Management: Heavy
+- 角色自訂度：高度自訂 → Character Customization: High
+- 創角複雜度：複雜 → Character Creation Complexity: Complex
+- 規則密度：重規則 → Rules Density: Heavy
+- GM 需求：需 GM → GM Required: Yes（單人模式可改用 AI GM）
+- 單人模式 → Solo Mode；AI GM → AI Game Master

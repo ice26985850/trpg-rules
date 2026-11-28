@@ -1,43 +1,83 @@
-# Honkai: Star Rail TRPG — Introduction
+# Urban Survivors — You are not a hero; you are just someone trying to survive to tomorrow in a city under siege.
 
-**Adaptation Notice**: This ruleset is a tabletop role-playing game (TRPG) adaptation of *Honkai: Star Rail* (original by HoYoverse / miHoYo). It is an unofficial, unlicensed fan work intended solely for fellow enthusiasts and derivative creation.
+> A tabletop role-playing game (TRPG) about ordinary people in wartime. No legendary weapons, no heroic bloodlines. Just you, your neighbors, and a city that is dying yet not yet dead.
+
+---
 
 ## What kind of world is this?
 
-Board a train that lays "Star Tracks" across the stars and voyages through the galaxy — and you become a **Nameless (無名客)** who follows the Path of **Trailblaze (開拓)**: no nationality, belonging to no faction, loyal only to exploration itself. In this universe, the supreme beings known as **Aeons (星神)** coalesce from the convictions of all living things, each presiding over a single **Path (命途)**; meanwhile the **Stellarons (星核)** — anomalies that spread on their own and distort the laws of reality — quietly erode world after world. Your mission: at every world where the train makes port — the frozen Belobog, the eternal voyage of Xianzhou Luofu, the layered dreamscape of Penacony — uncover the truth of the Stellaron.
+The story takes place in Ostwin, a fictional river-valley city in Eastern Europe. Before the siege, it was an ordinary city with a university, a market, and cafés. After the siege began, water and power were cut off, bridges were blown up, and snipers took the high-rise buildings. Shells fall at irregular intervals. Food grows scarcer by the day. Neighbors vanish one after another. Outside the city are the besieging armies; inside the city are hunger, disease, and an ever-accumulating despair.
 
-## Who do you play? What do you play?
+The cause of the siege is not fixed — your GM may choose civil war, foreign invasion, or a compound crisis of total collapse. But whatever the setting, your starting point is the same: trapped in a city that is slowly dying.
 
-You are a Pathstrider: you choose the road you follow (one of seven — Destruction, Hunt, Erudition, Harmony, Nihility, Preservation, Abundance), trading conviction for an echo of Aeon-granted power. The core loop is intuitive — explore a planet, scout the Fragmentum, fight Stellaron-born creatures, return to the Astral Express to recuperate, level up, and set out again. Beyond combat, you will also decide which way the train turns through gang strife, dream puzzles, and moral choices.
+## Who do you play?
 
-## System Highlights
+You are not a soldier. Not a spy. Not any trained "combatant."
 
-- **Energy Point (EP) & Ultimate (Ult) Cycle**: attacking, taking hits, and landing kills all build Energy Points (EP); once full, you can insert a flashy Ultimate (Ult) at any moment. Some Paths can spend their own exclusive resource to empower the Ultimate (Ult) — a rhythm-rich loop.
-- **Weakness Break & Elemental Resonance**: every enemy has elemental weaknesses. Hitting the right element reduces their Toughness and triggers a "Break" control effect, and chains with your allies' different elements into a **Resonance Chain** — this makes "team composition" and "action order" themselves the heart of strategy.
-- **Tiered Success (MoS)**: a d20 check is not a simple pass/fail. The margin by which you beat the Difficulty Class (DC) is split into five tiers, affecting damage segments and extra effects — every pip on the die matters.
+You play an ordinary person who, the day before the siege, was still living a normal life — perhaps a history teacher of twenty years, a baker who inherited the family shop, a young doctor who just finished residency, or a university student preparing for final exams. You have no gun (and wouldn't know how to use one if you did), no special abilities, no protagonist's halo. All you have is the will to survive, and something you still want to protect — perhaps a person, an object, or a promise left unspoken.
+
+## What is the core gameplay?
+
+This is not a combat game. **Hide, do not fight.**
+
+Each day is divided into three periods: Dawn, Daytime, and Night. Daytime is the snipers' time — you hide in your shelter, repairing things, tending the wounded, or trying to keep the children quiet. Night is your opportunity — under cover of darkness you slip into ruined supermarkets to scavenge cans, crawl through underground passages to reach other survivors, or risk a trip to the black market to trade.
+
+At the end of each day, food runs a little lower, water a little lower, the temperature drops a little more, and your mental state wears down a little further. The real challenge is not killing the enemy, but deciding whether to give that last can of medicine to a feverish child, or save it for yourself, who may be wounded tomorrow.
+
+## What is most unique about this ruleset?
+
+**"Costly Success" — you did it, but at a cost.**
+Most TRPGs have only "success" or "failure." In Urban Survivors, you will often roll a "Costly Success" — you crossed that corridor, but glass shards pierced the sole of your shoe; you found the cans, but the noise drew attention. This middle ground forces you into a continuous chain of choices, each one accumulating story.
+
+**Wounds replace Hit Points.**
+There is no "HP." Being hit is not a number subtracted; it is moving into a wound tier of "Minor Wound → Serious Wound → Fatal Wound." A small cut, left untreated, can kill you three days later. This is not about calculating your health pool, but about feeling the weight of every injury.
+
+**Trauma is growth.**
+You do not level up by killing monsters. Your character changes through experiencing hardship and making choices — sometimes growing tougher, sometimes more broken. After accumulating enough Trauma, you may gain an "Adaptive Talent" — a survival instinct learned in the dark, but each one comes with a cost.
+
+**Solo play supported.**
+Only one player and one GM are needed. The game provides a Fate Point system, 15 preset NPC companions, and a complete solo GM guide.
 
 ## Who is this for?
 
-Players who enjoy **tactical planning** and **resource management** will feel most at home: you must think about when the Energy Point (EP) bursts, how to crack weaknesses, who goes first and who lands the finishing blow. At the same time it offers rich sci-fi exploration and character interaction, suiting groups who like to immerse in the world and cultivate party bonds. **Basic TRPG experience** is required (you know d20, ability checks, turn-based combat), but the character-creation flow has a clear six-step guide so newcomers can pick it up with guidance.
+If you prefer narrative immersion over combat, enjoy making hard choices under resource scarcity, and don't mind your character bearing genuine psychological trauma in the story — then you will find a home here. No TRPG experience is required; the learning curve is gentle (the core begins with 3d6 dice). If you have seen *This War of Mine* or read documentary literature about siege warfare, you will immediately understand the texture of this world.
+
+---
 
 ## Game Style Tags
 
-- Combat weight: **Important** (combat is a key segment but not everything)
-- Strategic depth: **Highly strategic** (every decision significantly affects the outcome; mistakes can be fatal)
-- Story-driven: **Story-supported** (clear plot but high player freedom)
-- Resource management: **Moderate management** (main resources to watch, but not oppressive)
-- Character customization: **Highly customizable** (many options to build a unique character)
-- Creation complexity: **Medium** (simple steps, quick to finish)
-- Rule density: **Medium rules** (core rules clear, not cumbersome)
-- GM requirement: **GM required** (a human GM must run it)
+**Combat Weight:** Supportive (combat exists but is not the focus — frontal confrontation is extremely lethal; stealth and flight are always the better option)
+
+**Strategic Depth:** Moderate (requires considering resource allocation, action priority, and risk assessment, but not overwhelmed by complex tactics)
+
+**Story-Driven:** Story-Supportive (there is a clear siege-story framework, but every moral choice the player makes changes the story's direction and ending)
+
+**Resource Management:** Heavy (food, water, medicine, and fuel are all scarce; every day's consumption makes you feel the pressure)
+
+**Character Customization:** Moderate (12 pre-war professions, 20 skills, 53 items — clear options without needing endless build optimization)
+
+**Character-Creation Complexity:** Medium (a nine-step creation flow combining narrative Q&A and numerical allocation, completable in about 15–20 minutes)
+
+**Rule Density:** Mid-weight (core mechanics use the 3d6 bell curve; rules are clear and uncluttered; the GM rulebook contains everything needed)
+
+**GM Requirement:** GM required (a game host is necessary to play NPCs, adjudicate rules, and manage the operation of the siege world)
+
+---
 
 ## Estimated Play Time
 
-- Single scenario: about **3–5 hours** (completable in one session).
-- Full campaign ("Elegy of Star Tracks", Levels 1–20): about **60–120 hours** (20–30 sessions).
+- **Single Scenario:** About 10–15 hours (5–7 sessions) — from the first day of the siege to establishing a stable shelter
+- **Full Campaign:** About 50–80 hours (26–38 sessions) — three linked scenarios, from the early siege to the final choice
+
+---
 
 ## Basic Info
 
-- Players: **1 GM + 3–5 players** (rules designed for 4; a solo mode of 1 player + 1 GM is also supported).
-- Core dice: **d20** (ability modifier + proficiency bonus vs Difficulty Class (DC)).
-- Character creation: 27-point buy for attributes; choose Origin, Identity, Path, and primary/secondary elements to forge a one-of-a-kind Trailblazer.
+- **Players:** 1 player + 1 GM (optionally supports 2–4 players)
+- **Core Dice:** 3d6 (three six-sided dice, bell-curve system)
+- **Design Studio:** Tabletop Rule Studio
+- **Full Rulebook:** Player Rulebook + GM Rulebook (Traditional Chinese), with character sheets, scenarios, maps, and catalogs
+
+---
+
+> *"In this city, everyone who lives to see tomorrow is a miracle. And behind every miracle, there is a choice."*

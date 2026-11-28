@@ -1,302 +1,221 @@
-# Hunter × Hunter TRPG — zh→en Glossary (Set #28 of 33)
+# 獸人戰國 — 中英術語鎖定詞表 / Beastman Warring States — Bilingual Locked Glossary
 
-**Official English Display Name:** `Hunter × Hunter TRPG`
-**Justification:** Faithful to the source manga's official English title *HUNTER×HUNTER* (冨樫義博 / Yoshihiro Togashi). We preserve the original `×` glyph rather than substituting a hyphen, since the franchise's official romanization uses it. Internal code name remains `hunter-trpg`.
-
-> NOTE: This glossary MAY contain Chinese text — it is a zh→en reference document, not a leak. Later translation agents MUST read this file FIRST and use the locked English terms below.
-
----
-
-## (a) Core Attributes / Stats (with ABBR)
-
-| 中文 | English | ABBR |
-|------|---------|------|
-| 體質 | Constitution | CON |
-| 敏捷 | Dexterity | DEX |
-| 感知 | Perception | PER |
-| 智力 | Intelligence | INT |
-| 意志 | Willpower | WIL |
-| 魅力 | Charisma | CHA |
-
-### Derived Stats
-
-| 中文 | English | ABBR |
-|------|---------|------|
-| 生命值 | Hit Points | HP |
-| 念量 | Spirit Points | SP |
-| 防禦等級 | Armor Class | AC |
-| 先攻值 | Initiative | — |
-| 念防禦 | Nen Defense | ND |
-| 有效等級 | Effective Level | EL |
-| 挑戰等級 | Challenge Rating | CR |
-| 遭遇點數 | Encounter Points | EP |
-
-> Format rule: always write **English Full Name (ABBR)** on first/major use, e.g. `Health Points (HP)`, `Spirit Points (SP)`, `Armor Class (AC)`, `Difficulty Class (DC)`, `Binding Pledge points (BP)`, `Experience Points (XP)`.
+> **用途**：本詞表鎖定 TRPG 規則集「獸人戰國」的所有關鍵術語，作為後續中英翻譯的唯一依據。
+> **說明**：左欄中文為參照詞（刻意保留，非翻譯遺漏）；右欄英文為正式鎖定譯名。
+> 凡屬性／能力／數值類名稱，統一採用「**English Full Name (ABBR)**」格式。
 
 ---
 
-## (b) Core Mechanics & Nen Terms
+## 0. 規則集中英文名稱
 
-| 中文 | English | ABBR |
-|------|---------|------|
-| d20 核心系統 | d20 core system | — |
-| 難度等級 | Difficulty Class | DC |
-| 技能檢定 | skill check | — |
-| 豁免檢定 | saving throw | — |
-| 對抗檢定 | contest check | — |
-| 團隊檢定 | group check | — |
-| 優勢 | advantage | ADV |
-| 劣勢 | disadvantage | DIS |
-| 自然 20（大成功） | natural 20 (critical success) | — |
-| 自然 1（大失敗） | natural 1 (critical failure) | — |
-| 暴擊 | critical hit | — |
-| 制約誓約點 | Binding Pledge points | BP |
-| 制約（限制） | restriction / constraint | — |
-| 誓約 | oath / pledge | — |
-| 經驗點 | Experience Points | XP |
-| 水見式 | Water Divination | — |
-| 念 | Nen (life energy / aura) | — |
-| 念能力 | Nen ability | — |
-| 念獸 | Nen beast | — |
-| 念具 | Nen-made tool / Nen equipment | — |
-| 戒尼 | Jenny (currency) | J |
-| 獵人執照 | Hunter License | — |
-| 星級 | star rating (★/★★/★★★) | — |
-| 死亡豁免 | death saving throw | — |
-| 重傷表 | grievous wound table | — |
-| 宣告逆序制 | reverse declaration order | — |
-| 流（念量三區分配） | Ryu (SP allocation across three zones) | — |
-| 戰術欺騙 | tactical deception | — |
-| 突襲輪 | surprise round | — |
-| 準備動作 | readied action | — |
-| 延遲 | delay | — |
-| 動作經濟 | action economy | — |
-| 標準動作 | standard action | — |
-| 移動動作 | move action | — |
-| 輔助動作 | minor action | — |
-| 反應動作 | reaction | — |
-| 自由動作 | free action | — |
+| 項目 | 中文 | 英文（鎖定） |
+|---|---|---|
+| 規則集顯示名（提議） | 獸人戰國 | **Beastman Warring States** |
+| 規則集簡稱（可選） | — | BWS / *Beastman Sengoku* |
+| 世界觀別稱 | 百獸戰國 | Beastman Sengoku (flavor name) |
+| 天下五劍相關史詩 | 魂刀編年史 | *Chronicle of the Soul Blades* (campaign name) |
 
-### The Six Nen Types (六大系 / 念系)
-
-| 中文 | English |
-|------|---------|
-| 強化系 | Enhancement |
-| 變化系 | Transmutation |
-| 放出系 | Emission |
-| 具現化系 | Conjuration |
-| 操作系 | Manipulation |
-| 特質系 | Specialization |
-
-### Four Major Techniques (四大行)
-
-| 中文 | English (romanization) |
-|------|-------------------------|
-| 纏 | Ten |
-| 絕 | Zetsu |
-| 練 | Ren |
-| 發 | Hatsu |
-
-### Advanced Application Techniques (高階應用技)
-
-| 中文 | English (romanization) |
-|------|-------------------------|
-| 凝 | Gyo |
-| 圓 | En |
-| 隱 | In |
-| 硬 | Ko |
-| 堅 | Ken |
-| 流 | Ryu |
-
-### Growth Stages (成長階段 / 六階段)
-
-| 中文 | English |
-|------|---------|
-| 新人 | Rookie |
-| 見習獵人 | Apprentice Hunter |
-| 合格獵人 | Licensed Hunter |
-| 專業獵人 | Professional Hunter |
-| 星級獵人 | Star Hunter |
-| 傳說級 | Legendary |
-
-### Hunter Fields / Domains (獵人領域)
-
-| 中文 | English |
-|------|---------|
-| 賞金獵人 | Bounty Hunter |
-| 幻獸獵人 | Beast Hunter |
-| 美食獵人 | Gourmet Hunter |
-| 遺跡獵人 | Ruins Hunter |
-| 契約獵人 | Contract Hunter |
-| 音樂獵人 | Music Hunter |
-| 黑名單獵人 | Blacklist Hunter |
-| 失落獵人 | Lost Hunter |
-
-### Skills (技能) — kept as English Full Name (no ABBR standard)
-
-耐久 Endurance · 生存 Survival · 運動 Athletics · 潛行 Stealth · 雜技 Acrobatics · 巧手 Sleight of Hand · 射擊 Marksmanship · 察覺 Perception · 追跡 Tracking · 洞察 Insight · 念感 Nen Sense · 念知識 Nen Knowledge · 調查 Investigation · 醫學 Medicine · 戰術 Tactics · 念控制 Nen Control · 專注 Concentration · 勇氣 Courage · 誓約 Oath · 交涉 Persuasion · 欺騙 Deception · 威嚇 Intimidation · 領袖 Leadership
-
-### Status Effects (狀態效果)
-
-束縛 Restrained · 中毒 Poisoned · 麻痺 Paralyzed · 出血 Bleeding · 疲勞 Fatigue · 昏厥 Unconscious · 恐懼 Frightened · 混亂 Confused · 魅惑 Charmed · 念封鎖 Nen Seal · 念干擾 Nen Interference · 念標記 Nen Mark · 念吸收 Nen Drain · 強制絕 Forced Zetsu
-
-### Proficiency Levels (熟練等級 / 四大行等級)
-
-| 中文 | English | +值 |
-|------|---------|-----|
-| 未熟練 | Unskilled | +0 |
-| 熟練 | Proficient | +2 |
-| 專精 | Expert | +4 |
-| 大師 | Master | +6 |
-| 初通 (Lv.1) | Novice | +1 |
-| 熟練 (Lv.2) | Skilled | +2 |
-| 精通 (Lv.3) | Adept | +3 |
-| 極致 (Lv.4) | Ultimate | +4 |
+> **命名說明**：「獸人」譯為 *Beastman*（亦可用 *Beastkin*，但全書統一用 *Beastman*）；「戰國」直譯 *Warring States*（對應日本 Sengoku 時代）。故顯示名定為 **Beastman Warring States**。備選名 *Beastman Sengoku* 僅作副標題或氛圍用，不取代主顯示名。
 
 ---
 
-## (c) Major Proper Nouns — Factions, Places, Characters
+## 1. 核心骰子系統 / Core Dice System
 
-### Factions / Powers (勢力)
-
-| 中文 | English |
-|------|---------|
-| 獵人協會 | Hunter Association |
-| 幻影旅團 | Phantom Troupe |
-| 揍敵客家族 | Zoldyck Family |
-| V5 | V5 |
-| V6 | V6 |
-| 卡金王國 | Kakin Kingdom |
-| 黑幫 | Mafia (underground syndicate) |
-| 協會內部派系 | Association internal factions |
-
-### Key Characters (from rulebook lore)
-
-| 中文 | English (official romanization — DO NOT pinyinize) |
-|------|------------------------------------------------------|
-| 尼特羅（會長） | Netero (Chairman) |
-| 莫老五 | Morel |
-| 諾布 | Knov |
-| 金 | Ging |
-| 帕里斯通 | Pariston |
-| 綺多 | Cheadle |
-| 康宰 | Botobai |
-| 米才伊茲那比（丑） | Mizaistom (Ox) |
-| 葛爾（未） | Gel (Ram) |
-
-### Places / Stages (場所)
-
-| 中文 | English |
-|------|---------|
-| 黑暗大陸 | Dark Continent |
-| 友克鑫 | Yorknew |
-| 天空競技場 | Heavens Arena |
-| 貪婪之島 | Greed Island |
-| 嵌合蟻 | Chimera Ant |
-| 枯枯戮山 | Kukuroo Mountain |
-| 第一文明 | First Civilization |
-| 結晶荒原 | Crystallized Wasteland |
-| 淚海 | Tear Sea |
-| 倒懸森林 | Inverted Forest |
-
-### Catalog Category Names (圖鑑)
-
-| 中文 | English |
-|------|---------|
-| 怪物圖鑑 | Monster Codex |
-| 物品圖鑑 | Item Codex |
-
-> (No 念能力圖鑑 / Nen Ability Codex exists in the CN source catalogs; do not invent one.)
+| 中文 | 英文（鎖定） | 備註 |
+|---|---|---|
+| 二十面骰 | d20 (Twenty-Sided Die) | 核心判定骰 |
+| 六面骰 | d6 (Six-Sided Die) | 傷害計算 |
+| 四面骰／八面骰／十面骰／十二面骰 | d4 / d8 / d10 / d12 | 依武器類型使用 |
+| 難度等級 | Difficulty Class (DC) | 檢定目標值 |
+| 檢定 | Check | d20 + 屬性值 + 技能加值 ≥ DC |
+| 對抗檢定 | Contest Check | 角色間直接對抗 |
+| 豁免檢定 | Saving Throw | 抵抗被動效果 |
+| 團隊檢定 | Group Check | 半數以上成功即整體成功 |
+| 協助 | Assist | 難度 DC 10，成功給予優位 |
+| 大成功 | Critical (Crit) | 自然骰 20 |
+| 大失敗 | Fumble | 自然骰 1 |
+| 優位 | Advantage (Adv) | 擲 2d20 取高 |
+| 劣位 | Disadvantage (Disadv) | 擲 2d20 取低 |
+| 成功度 | Margin of Success (MoS) | 結果超出 DC 的數值 |
+| 自然骰面 | Natural Roll | 計算加值前的原始骰面 |
+| 攻擊判定 | Attack Roll | d20 + 劍術值 + 武器技能加值 |
 
 ---
 
-## (d) Scenario Titles (劇本)
+## 2. 六大／五大屬性 / Core Attributes
 
-| 文件 | 中文標題 | English Title |
-|------|----------|---------------|
-| s01_獵人考試 | 獵人考試 | Hunter Exam |
-| s02_天空競技場 | 天空競技場 | Heavens Arena |
-| s03_友克鑫拍賣會 | 友克鑫拍賣會 | Yorknew Auction |
-| s04_危險生物討伐 | 危險生物討伐 | Dangerous Beast Subjugation |
-| s05_黑暗大陸 | 黑暗大陸 | Dark Continent |
-| s06_五大災難 | 五大災難 | Five Calamities |
-| s07_卡金王位 | 卡金王位 | Kakin Throne |
-| s08_守門人的黃昏 | 守門人的黃昏 | Twilight of the Gatekeeper |
-| s09_第一文明的審判 | 第一文明的審判 | Trial of the First Civilization |
-| s10_門的抉擇（系列終章） | 門的抉擇（系列終章） | The Choice at the Gate (Series Finale) |
-| s11_孤狼的試煉 | 孤狼的試煉 | Trial of the Lone Wolf |
-| s12_陰影中的獵物 | 陰影中的獵物 | Prey in the Shadows |
-| s13_遺跡深處的迴響 | 遺跡深處的迴響 | Echoes in the Depths of the Ruins |
-| s14_黑暗中的獵人 | 黑暗中的獵人 | Hunter in the Dark |
-| s15_門的呼喚 | 門的呼喚 | Call of the Gate |
+> 本作正式為**五大屬性**（第五章標題「十二獸族」對應；玩家規則書第三章稱「五大屬性」）。鎖定譯名如下：
+
+| 中文 | 簡稱 | 英文（鎖定） | 主要影響 |
+|---|---|---|---|
+| 劍術 | 劍 | Swordsmanship (SWM) | 攻擊命中、招式發動、極意解鎖 |
+| 體魄 | 體 | Physique (PHY) | 生命值上限、承受傷害、力氣對抗 |
+| 妖力 | 妖 | Yokai Power (YP) | 妖氣池上限、天賦技能、獸化強度 |
+| 機敏 | 敏 | Agility (AGI) | 先攻、防禦值、移動力 |
+| 魂魄 | 魂 | Spirit (SPT) | 刀緣初始值、抵抗失控、義理相關 |
 
 ---
 
-## (e) Map File Names (地圖)
+## 3. 衍生數值 / Derived Stats
 
-| 文件 | English |
-|------|---------|
-| chimera_ant.svg | Chimera Ant |
-| dark_continent.svg | Dark Continent |
-| first_civilization.svg | First Civilization |
-| greed_island.svg | Greed Island |
-| heavens_arena.svg | Heavens Arena |
-| hunter_exam.svg | Hunter Exam |
-| kakin_fleet.svg | Kakin Fleet |
-| kukuroo_meteor.svg | Kukuroo Mountain |
-| world_overview.svg | World Overview |
-| yorknew.svg | Yorknew |
-| 地圖總覽.yaml | Map Overview |
-
----
-
-## (f) Module / Section Name Reference (rulebook chapter → English)
-
-| CN Section | English |
-|-----------|---------|
-| 第一章：核心規則 | Chapter 1: Core Rules |
-| 第二章：角色創建 | Chapter 2: Character Creation |
-| 第三章：戰鬥與衝突 | Chapter 3: Combat & Conflict |
-| 第四章：世界與敘事 | Chapter 4: World & Narrative |
-| 附錄 | Appendix |
-| 附錄 A：快速參考表 | Appendix A: Quick Reference Tables |
-| 附錄 B：術語表 | Appendix B: Glossary |
-| 附錄 C：角色卡模板 | Appendix C: Character Sheet Template |
-| 附錄 D：設計師團隊 | Appendix D: Design Team |
-| 主持人（GM）手冊 | Game Master (GM) Handbook |
-| 玩家手冊 | Player Handbook |
-| 單人遊玩規則補充 | Solo Play Rules Supplement |
-| 支線任務集與隨機遭遇 | Side Quest Collection & Random Encounters |
-| 水見式：念系判定 | Water Divination: Nen Type Determination |
-| 念能力設計系統（制約與誓約） | Nen Ability Design System (Restrictions & Pledges) |
-| 四大行初始設定 | Initial Four Major Techniques |
-| 獵人領域 | Hunter Domains |
-| 裝備與經濟 | Equipment & Economy |
-| 成長系統 | Growth System |
-| 回合結構（每回合 10 階段） | Round Structure (10 phases per round) |
-| 宣告逆序制 | Reverse Declaration Order |
-| 念量分配系統（流） | Spirit Point Allocation System (Ryu) |
-| 高階應用技 | Advanced Application Techniques |
-| 怪物／NPC 模板 | Monster / NPC Templates |
-| 死亡與重傷 | Death & Grievous Wounds |
-| 世界觀總覽 | Worldview Overview |
-| 陣營與勢力 | Factions & Powers |
-| 獵人執照與星級 | Hunter License & Star Ratings |
-| 主持人（GM）運行指南 | GM Running Guide |
-| 模組框架 | Module Framework |
+| 中文 | 英文（鎖定） | 說明 |
+|---|---|---|
+| 生命值 | Hit Points (HP) | 角色生命值；公式：體魄×5 + 等級×3 |
+| 防禦值 | Defense Value (DV) | 命中目標值；公式：10 + 機敏 + 防具修正 |
+| 傷害減免 | Damage Reduction (DR) | 從傷害中減去的固定值 |
+| 先攻 | Initiative (INIT) | 公式：機敏值 + 1d6 |
+| 移動力 | Movement (MOVE) | 公式：5 + 機敏值 |
+| 妖氣值 | Yokai Value (YK) | 獸化進度 0–100，累積至 86+ 失控 |
+| 妖氣池 | Yokai Pool (YKP) | 招式能源；上限 = 妖力×2 + 5 |
+| 妖力 | Yokai Power (YP) | 見屬性表（五大屬性之一） |
+| 修行值 | Cultivation Points (XP) | 經驗值 |
+| 劍氣值 | Sword Aura Value (SAV) | 公式：劍術 + 魂魄 + 流派修行值/10 |
+| 刀緣 | Blade Bond (BB) | 與佩刀心靈連結 0–100 |
+| 義理值 | Giri Value (GI) | 道德／信念貨幣 |
+| 戰力值 | Combat Power (CP) | 合戰部隊綜合戰力 |
+| 士氣 | Morale (MOR) | 合戰部隊士氣 0–20 |
+| 指揮值 | Command Value (CV) | 合戰將領調度值 |
+| 氣勢值 | Momentum Value (MOM) | 一騎打氣勢對抗值 |
+| 聲望 | Reputation (REP) | 勢力知名度 −10～+10 |
+| 挑戰等級 | Challenge Rating (CR) | 敵人參考難度 |
+| 暴擊 | Critical Hit | 自然 20，傷害骰翻倍 |
 
 ---
 
-## (g) Character Name Romanization Rule
+## 4. 十二獸族與藩國 / Twelve Beast Clans & Provinces
 
-**Mandatory rule:** All *Hunter × Hunter* proper nouns (characters, places, factions) already have official Western/anime romanizations. **Use the official English romanization and DO NOT convert to pinyin** (e.g., `Netero`, `Zoldyck`, `Yorknew`, `Heavens Arena`, not pinyin forms). For original/creator-designed NPCs introduced by the rulebook (e.g., 東巴, 雙尾蛇·黑爾貝爾), keep the CN name transliterated consistently per the CN source; do not invent new English names unless the CN source itself gives one.
+| 生肖 | 中文 | 英文（鎖定） | 藩國 | 英文（鎖定） | 特性 |
+|---|---|---|---|---|---|
+| 子 | 鼠族 | Rat Clan | 伊賀國 | Iga Province | Land of Information |
+| 丑 | 牛族 | Ox Clan | 武藏國 | Musashi Province | Land of Smithing & Farming |
+| 寅 | 虎族 | Tiger Clan | 尾張國 | Owari Province | Land of the Hegemons |
+| 卯 | 兔族 | Rabbit Clan | 月見國 | Tsukimi Province | Land of the Moon-Reader |
+| 辰 | 龍族 | Dragon Clan | 天柱山 | Tenchūzan (Heaven Pillar Mountain) | Legendary Clan (sole bloodline) |
+| 巳 | 蛇族 | Snake Clan | 大和國 | Yamato Province | Land of Vipers |
+| 午 | 馬族 | Horse Clan | 駿河國 | Suruga Province | Land of Cavalry |
+| 未 | 羊族 | Sheep Clan | 淨土領 | Jōdo Territory | Temple Lands |
+| 申 | 猴族 | Monkey Clan | 紀伊國 | Kii Province | Land of Wanderers |
+| 酉 | 雞族 | Rooster Clan | 伊勢國 | Ise Province | Land of Fire |
+| 戌 | 犬族 | Dog Clan | 信濃國 | Shinano Province | Land of Loyalty |
+| 亥 | 豬族 | Boar Clan | 山城國 | Yamashiro Province | Land of Might |
+
+> 大名（Daimyō）示例鎖定：虎嵐齋 *Tora Arashi-zai*、犬塚義重 *Inutsuka Yoshishige*、月読姫 *Tsukuyomi-hime*、龍神司 *Ryūjinshi*、鳳凰院光秀 *Hōōin Mitsuteru*、騎馬の陣五郎 *Kiba no Jingorō*、蛇目千代 *Hebime Chiyo*、鼠小僧 *Nezumi Kozō*、鐵心斎 *Tesshin-sai*、猿飛佐助 *Sarutobi Sasuke*、豬突兵衛 *Chototsu Hyōe*、淨海僧正 *Jōkai Sōjō*。
 
 ---
 
-## (h) Filename / Path Rule
+## 5. 十二生肖流派 / Twelve Zodiac Schools
 
-**Filename/path references (strings ending in `.md` / `.yaml` / `.svg` / `.xlsx` / `.pdf`) are kept in their original Chinese — do NOT translate them.** Examples that must remain verbatim: `介紹.txt`, `獵人X獵人TRPG_完整規則書.md`, `怪物圖鑑.yaml`, `s01_獵人考試.md`, `chimera_ant.svg`, `空白玩家角色卡.xlsx`. When an English sentence references a CN source file, keep the filename in Chinese and wrap it in backticks.
+| 生肖 | 中文 | 英文（鎖定） | 哲學核心 |
+|---|---|---|---|
+| 子 | 潛影流 | Shadowmeld Style | 暗殺與潛行 |
+| 丑 | 不動流 | Immovable Style | 絕對防守 |
+| 寅 | 虎威流 | Tiger Might Style | 征服之劍 |
+| 卯 | 月影流 | Moon Shadow Style | 虛實幻惑 |
+| 辰 | 昇龍流 | Rising Dragon Style | 龍之吐息（龍族專屬） |
+| 巳 | 蛇咬流 | Snake Bite Style | 毒術專精 |
+| 午 | 疾風流 | Gale Style | 速度與騎乘 |
+| 未 | 淨土流 | Pure Land Style | 治療與結界 |
+| 申 | 變化流 | Transformation Style | 欺敵變幻 |
+| 酉 | 鳳凰流 | Phoenix Style | 火焰與遠程 |
+| 戌 | 忠義流 | Loyalty Style | 守護同伴 |
+| 亥 | 破山流 | Mountain Breaker Style | 純粹破壞 |
 
 ---
 
-*Glossary locked for Set #28 of 33. Later translation agents: read this file before translating any content file.*
+## 6. 重要地名 / Key Place Names
+
+| 中文 | 英文（鎖定） | 類型 |
+|---|---|---|
+| 百獸列島 | Hundred Beasts Archipelago (Hyakujū Retto) | 主世界 |
+| 天柱山 | Heaven Pillar Mountain (Tenchūzan) | 聖山／封印地 |
+| 龍帝陵寢 | Dragon Emperor Mausoleum | 聖地遺跡 |
+| 鬼哭原 | Wailing Plains (Onikoehara) | 千年古戰場 |
+| 千刃峽 | Thousand-Blade Gorge (Senzangyō) | 試煉場 |
+| 月鏡湖 | Moon-Mirror Lake (Gekkyōko) | 聖湖 |
+| 魂刀塚 | Soul-Blade Mound (Tamashiritsuka) | 傳說地點 |
+| 內匠町 | Takumi-chō | 刀匠公會總部 |
+| 影見村 | Kagemi Village | S1 任務村莊 |
+| 北境／中原／關東／關西 | Northern Frontier / Central Plains / Kantō / Kansai | 地理分區 |
+
+---
+
+## 7. 四大劇本 / The Four Scenarios
+
+| 編號 | 中文 | 英文（鎖定） | 對應幕 |
+|---|---|---|---|
+| S1 | 鬼哭原之影 | Shadow of the Wailing Plains | 第一幕（Lv 1–4） |
+| S2 | 魂刀之呼喚 | Call of the Soul Blade | 第二幕（Lv 6–9） |
+| S3 | 天下布武之影 | Shadow of Tenka Fubu | 第三幕（Lv 11–14） |
+| S4 | 封印之巔 | Apex of the Seal | 第四幕（Lv 16–20） |
+
+> 術語：**天下布武** *Tenka Fubu*（「以武力統一天下」），保留羅馬字並括註，不另行意譯為核心標題。
+
+---
+
+## 8. 兩大圖鑑 / The Two Catalogs
+
+| 中文 | 英文（鎖定） | 路徑 |
+|---|---|---|
+| 怪物圖鑑 | Monster Compendium | assets/怪物圖鑑.md |
+| 物品圖鑑 | Item Compendium | assets/物品圖鑑.md |
+
+---
+
+## 9. 招牌機制與能力 / Signature Mechanics & Abilities
+
+| 中文 | 英文（鎖定） | 說明 |
+|---|---|---|
+| 妖氣雙軌 | Yokai Dual-Track | 妖氣池(YKP) 能源 + 妖氣值(YK) 獸化 |
+| 獸化 | Beastification | 妖氣累積轉獸 |
+| 完全獸化 | Full Beastification | YK 86–100，GM 接管 |
+| 妖氣四階段 | Four Yokai Stages | 平靜／躁動／獸性／失控 |
+| 流派極意 | School Secret Technique (Gokui) | 六階層招式體系 |
+| 極意階層 | Secret Technique Tiers | 初傳／中傳／奧傳／極傳／皆極／宗師 |
+| 刀格 | Blade Nature | 名刀性格（守護／霸者／迅雷／慈悲／狂亂／忠誠／孤高／妖艷） |
+| 刀銘 | Blade Inscription | 名刀記憶（仇恨／守護／復仇／羈絆／覺悟／破軍／妖斬／試煉／傳承） |
+| 刀緣 | Blade Bond (BB) | 見衍生數值表 |
+| 魂刀 | Soul Blade | 十二劍聖所化之刀 |
+| 天下五劍 | Five Swords Under Heaven | 天叢雲／鬼切丸／月華／龍鱗／無銘 |
+| 妖刀 | Cursed Blade | 墮落之刃（血染／狂骨／嘆き／黑月） |
+| 合戰場 | Mass Battle | 大規模軍事衝突 |
+| 一騎打 | Single Combat (Duel) | 武將單挑三回合制 |
+| 三環相剋 | Three-Cycle Counter | 攻之氣／技之氣／守之氣 |
+| 名乘 | Name Declaration | 一騎打戰前禮儀 |
+| 義理 | Giri | 道德重力／承諾 |
+| 誓約 | Vow | 創角時立下的誓 |
+| 背義 | Giri-Breach | 汙點／墮落／無間三階段 |
+| 贖罪 | Atonement | 背義後的補償任務 |
+| 妖氣侵蝕 | Yokai Erosion | 特殊狀態 |
+| 大妖禍 | Great Yokai Calamity | 被封印的混沌存在 |
+| 黑月會 | Black Moon Society | 反派組織 |
+| 義理同盟 | Giri Alliance | 犬族領導的防衛聯盟 |
+| 天下布武會 | Tenka Fubu League | 虎族擴張派 |
+| 影牙眾 | Shadow Fang Collective | 鼠族忍者團 |
+| 內匠寮 | Takumi-ryō | 刀匠核心組織 |
+| 魂鋼碎片 | Soul-Steel Shard | 鍛造名刀材料 |
+| 龍脈石 | Dragon-Vein Stone | 恢復奧義次數 |
+| 七大德目 | Seven Virtues | 義／忠／刃／修／律／譽／滅 |
+| 動作類型 | Action Types | 主要／移動／附隨／反應／自由動作 |
+| 狀態效果 | Status Effects | 震懾／中毒／重毒／燃燒／麻痺／流血／倒地／目盲／恐懼／沉默／魅惑 |
+
+---
+
+## 10. 常見專有名詞補充 / Additional Proper Nouns
+
+| 中文 | 英文（鎖定） | 說明 |
+|---|---|---|
+| 遊戲主持人 | Game Master (GM) | — |
+| 非玩家角色 | Non-Player Character (NPC) | — |
+| 玩家角色 | Player Character (PC) | — |
+| 角色卡 | Character Sheet | — |
+| 劍聖 | Sword Saint | 上古十二傳承者 |
+| 大名 | Daimyō | 藩國統治者 |
+| 獸人武士 | Beastman Samurai | 玩家角色類型 |
+| 浪人 | Rōnin | 無主武士 |
+| 足輕 | Ashigaru | 最低級雜兵 |
+| 鐵砲 | Tanegashima (Firearm) | 火繩槍 |
+| 魂鋼 | Soul-Steel | 鍛造名刀原料 |
+
+---
+
+> **鎖定聲明**：本詞表為「獸人戰國 / Beastman Warring States」中英翻譯唯一準據。任何後續書籍、劇本、圖鑑之翻譯須以此表譯名為準，新增術語須追加於本表並標註來源。

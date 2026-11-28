@@ -1,96 +1,212 @@
-# 《建國模擬》英譯術語表 / Nation Building TRPG — Chinese→English Glossary
+# 後室管理局 TRPG — 中英術語表（Glossary）
 
-> **用法（重要）：** 所有翻譯 agent 必須先讀本表，鎖定以下官方英文譯名。
-> 全文統一使用「英文全名（縮寫）」格式（例：`難度等級（DC）` → `Difficulty Class (DC)`、`生命值（HP）` → `Hit Points (HP)`、`人口（POP）` → `Population (POP)`）。
-> 未列出但出現的中文字詞，按字面與本表風格直譯，並在首次出現時附中文括註。
-> 專名（地名/種族/神明）已鎖定英文，**不要**音譯成拼音（Elden、The Sundering、Ley Lines 等）。
+> 本表鎖定本套規則的官方英文譯名。所有翻譯必須以此表為準，不得自行創譯。
+> This glossary locks the official English translations. All translation must follow it.
 
----
+## 一、世界觀與陣營（World & Factions）
 
-## 一、遊戲名稱 / Game Title
-- 建國模擬 TRPG → **Nation Building TRPG**（副標「你不是冒險者，你是國王」→ *"You are no adventurer — you are the King."*）
-- 玩家規則書 → Player's Handbook；GM 規則書 → GM Guide
-- 遊戲主持人（GM） → **Game Master (GM)**（簡稱 GM）
-- 跑團規則工作室 → Tabletop Rule Studio
+| 中文 | English | 備註 |
+|------|---------|------|
+| 後室 | The Backrooms | 異空間總稱 |
+| 後室管理局 | The Backrooms Administration Bureau | 簡稱「管理局」 |
+| 管理局 / 管理局主任 | The Bureau / The Director | Director = 玩家扮演的「管理局主任」 |
+| 管理局部門 | Administration Department | 玩家的「角色」本體 |
+| 探險部門 | Exploration Department | 同管理局部門 |
+| 探險員 | Explorer | 被派遣進入後室的角色 |
+| 據點 | Outpost | 安全據點 / 前線據點 = Safe / Frontline Outpost |
+| 前線據點 | Frontline Outpost | |
+| 實體 | Entity | 後室中的威脅存在 |
+| 杏仁水 | Almond Water | |
+| 主要探索者集團 | M.E.G. (Major Explorer Group) | 保留縮寫 |
+| 後室非營利貿易團 | BNTG (Backrooms Nonprofit Trade Group) | 保留縮寫 |
+| 派系 | Faction | |
+| 猩紅秩序 | Crimson Order | |
+| 歸一者 | The Unifier | |
+| 維度理論 | Dimensional Theory | |
+| 阈限空間 | liminal space | 文化參考詞，保留英文 |
 
-## 二、世界觀專名 / Setting Proper Nouns
-- 新大陸「埃爾登」 → the new continent of **Elden**
-- 大崩解（The Sundering） → **The Sundering**
-- 魔力流（Ley Lines） → **Ley Lines**
-- 五族 → the Five Races：人類 **Human** / 矮人 **Dwarf** / 精靈 **Elf** / 獸人 **Orc** / 龍裔 **Dragonborn**
-- 混種 → **Mixed-blood** (Half-breed)；融合科技 → **Fusion Tech**
-- 種族滿意度 → **Racial Satisfaction**
-- 飛行城市 → **Sky City**；與神明對話 → **converse with the gods**
+## 二、核心系統（Core Systems）
 
-## 三、核心規則術語 / Core Rules
-- 國家六維 → **National Six Dimensions**：人口（POP）Population (POP) / 資源（RES）Resources (RES) / 經濟（ECO）Economy (ECO) / 軍事（MIL）Military (MIL) / 科技（TEC）Technology (TEC) / 民心（MOR）Morale (MOR)
-- 國力（NP） → **National Power (NP)**（衍生）
-- 難度等級（DC） → **Difficulty Class (DC)**
-- 調整值（MOD） → **Modifier (MOD)**
-- d20 系統 → **d20 System**；屬性調整值公式 MOD = ⌊(屬性值−10)÷5⌋
-- 優勢（ADV） → **Advantage (ADV)**（擲 2d20 取較高）；劣勢（DIS） → **Disadvantage (DIS)**（取較低）
-- 大成功（爆擊） → **Critical Success (Crit)**；大失敗（災難） → **Critical Failure (Fumble)**
-- 自然擲出 20 / 自然擲出 1 → natural 20 / natural 1
-- 標準檢定 → **Standard Check**；對抗檢定 → **Opposed Check**；集體檢定 → **Group Check**；協助檢定（Aid） → **Aid Check**
-- 四季調整 → **Seasonal Modifiers**：春 Spring / 夏 Summer / 秋 Autumn / 冬 Winter（一年四回合）
-- 時代演進 → **Era Progression**：部落時代 **Tribal Age** / 城邦時代 **City-State Age** / 王國時代 **Kingdom Age** / 帝國時代 **Empire Age** / 傳奇時代 **Legendary Age**
-- 危機牌組（Crisis Deck） → **Crisis Deck**；危機事件 → **Crisis Event**
-- 種族與文化融合 → **Race & Culture Fusion**
+| 中文 | English | 備註 |
+|------|---------|------|
+| 難度等級 | Difficulty Class (DC) | 保留縮寫 DC |
+| d100（百分比骰） | d100 (percentile dice) | |
+| 調整值 | Modifier | |
+| 檢定 | Check | |
+| 擲骰 / 擲 | Roll | |
+| 偏差骰 | Bias Die | |
+| 偏差 | Bias | |
+| 情報等級 | Intel Tier | 無情報 none / 基礎情報 basic / 詳細情報 detailed / 精確情報 precise / 完美情報 perfect |
+| 情報偏差 | Intel Bias | |
+| 情報偏差機制 | Intel Bias Mechanic | |
+| 邊際 | Margin | 檢定值 − 實際 DC |
+| 結果判定 | Outcome Resolution | |
+| 災難 | Catastrophe | |
+| 大成功 | Critical Success | |
+| 成功 | Success | |
+| 勉強成功 | Marginal Success | |
+| 失敗 | Failure | |
+| 方針 | Doctrine | 謹慎 Cautious / 標準 Standard / 激進 Aggressive |
+| 安全軸 | Safety Axis | |
+| 收穫軸 | Reward Axis | |
+| 傷亡率 | Casualty Rate | |
+| 傷亡檢定 | Casualty Check | |
+| 威脅等級 | Threat Level (TL) | 保留縮寫 TL |
+| 攻擊基礎傷亡率 | Base Attack Casualty Rate | |
+| 樓層 | Level | Level 0, Level 1, … Level Fun |
+| Boss | Boss | |
+| Boss 三階段 | Boss Three-Phase | |
+| 狀態效果 | Status Effects | 中毒 Poison / 燃燒 Burning / 減速 Slow / 環境傷害 Environmental Damage / 黑暗 Darkness / 存在侵蝕 Existence Erosion |
+| 存在感 | Presence | |
+| 歸零 | Erasure | 被遺忘、從存在中抹除 |
+| 壓力 | Stress | |
+| 創傷 | Trauma | |
+| 崩潰 | Breakdown | |
+| 緊張 | Nervous | |
+| 意志對抗 | Will Contest | |
+| 醫療檢定 | Medical Check | |
+| 體質對抗 | Constitution Contest | |
+| 心理檢定 | Psychological Check | |
 
-## 四、英雄單位 / Hero Units
-- 英雄單位（Hero） → **Hero Unit (Hero)**
-- 英雄九項屬性（nine hero attributes）：力量 **Strength (STR)** / 敏捷 **Dexterity (DEX)** / 體質 **Constitution (CON)** / 智力 **Intelligence (INT)** / 感知 **Wisdom (WIS)** / 魅力 **Charisma (CHA)** / 學識 **Knowledge (KNW)** / 手藝 **Craft (CRF)** / 其餘英雄屬性依原文括註縮寫照譯（如 幸運 Luck、意志 Will 等）。
-- 英雄攜帶上限 → **Hero Carrying Cap**
+## 三、核心屬性與衍生屬性（Attributes）
 
-## 五、魔法 / Magic
-- 法力值（MP） → **Mana (MP)**；冷卻（CD） → **Cooldown (CD)**；法術 → **Spell**
-- 施法檢定 → **Casting Check**；施法屬性 → **Casting Attribute**；效果 → **Effect**；大成功/大失敗 → Critical Success/Failure
-- 六大魔法類型：奧術 **Arcane** / 神聖 **Divine** / 自然 **Nature** / 符文 **Rune** / 煉金 **Alchemy** / 時空 **Chrono**
-- 法術名：奧術飛彈 Arcane Missile / 魔法護盾 Arcane Shield / 隕星術 Meteor Strike / 治療術 Heal / 驅邪 Turn Undead / 草木纏繞 Entangle / 動物溝通 Speak with Beasts / 附魔 Enchant / 守護符文 Warding Rune / 炸藥 Explosive / 治療藥劑 Healing Draught / 時間停止 Time Stop
-- 束縛（BIND） → **Bind**；不死／邪異 → **Undead / Aberrant**；元素精華 → **Elemental Essence**（火焰 Flame / 冰霜 Frost / 雷電 Thunder）；虛空精華 → **Void Essence**；龍血 → **Dragon Blood**；神明碎片 → **Divine Shard**
+| 中文 | English | 縮寫 |
+|------|---------|------|
+| 人力 | Manpower | MPW |
+| 裝備 | Equipment | EQP |
+| 情報 | Intelligence | INT |
+| 聲望 | Reputation | REP |
+| 每月預算 | Monthly Budget | BGT |
+| 任務上限 | Mission Cap | MSC |
+| 裝備損耗率 | Equipment Depletion Rate | EDR |
+| 情報精確度 | Intel Accuracy | IAC |
+| 起始金庫 | Starting Treasury | |
+| 核心屬性 | Core Attributes | |
+| 衍生屬性 | Derived Attributes | |
 
-## 六、物品與經濟 / Items & Economy
-- 稀有度：普通 **Common** / 稀有 **Rare** / 史詩 **Epic** / 傳奇 **Legendary** / 神話 **Mythic**
-- 金幣 → **Gold (gp)**；基礎價值 → **Base Value**
-- 建築材料：木材 Wood / 石材 Stone / 鐵礦石 Iron Ore / 銅礦石 Copper Ore / 寶石原石 Raw Gem / 金礦石 Gold Ore / 秘銀礦石 Mithril Ore / 魔法水晶 Magic Crystal
-- 糧食與資源：小麥 Wheat / 魚獲 Fish / 獵物 Game / 藥草 Herbs / 香料 Spice / 鹽 Salt / 蜂蜜 Honey
-- 軍事裝備：木盾 Wooden Shield / 鐵劍 Iron Sword / 皮甲 Leather Armor / 長弓 Longbow / 鎖子甲 Chainmail / 騎兵矛 Cavalry Lance / 攻城槌 Battering Ram / 板甲 Plate Armor / 鋼製長劍 Steel Longsword / 火繩槍 Arquebus / 龍鱗甲 Dragon Scale Armor / 秘銀劍 Mithril Sword / 天神砲 God-Cannon
-- 魔法物品：初級法力藥水 Lesser Mana Potion / 治療藥水 Healing Potion / 高階治療藥水 Greater Healing Potion / 龍血藥劑 Dragon Blood Elixir / 傳奇治療藥水 Legendary Healing Potion / 魔力水晶 Mana Crystal / 傳送卷軸 Scroll of Teleport / 神明碎片 Divine Shard
-- 外交與文化物品：外交國書 Letter of Credentials / 貴重禮品 Valuable Gift / 王室徽章 Royal Insignia / 和平條約卷軸 Treaty Scroll / 世界地圖 World Map / 上古文獻 Ancient Text / 史詩樂譜 Epic Score / 英雄契約 Hero Contract
-- 特殊物品：命運硬幣 Coin of Fate / 建築藍圖 Blueprint / 種族和諧卷軸 Scroll of Racial Harmony / 豐收之角 Horn of Plenty / 戰爭號角 War Horn / 移民船票 Immigration Pass / 上古科技核心 Ancient Tech Core
+## 四、角色與合約（Characters & Contracts）
 
-## 七、怪物 / Monsters（怪物圖鑑）
-- 欄位：挑戰等級（CR）Challenge Rating (CR) / 生命值（HP）Hit Points (HP) / 攻擊力（ATK）Attack (ATK) / 防禦力（DEF）Defense (DEF) / 移動力（MOV）Movement (MOV) / 士氣 Morale / 傷害類型 Damage Type / 數量 Count / 特殊能力 Special Ability / 戰術行為 Tactical Behavior / 戰利品 Loot
-- 怪物名（依上下文）：哥布林掠奪者 Goblin Raider / 森林巨狼 Forest Dire Wolf / 骷髏戰士 Skeleton Warrior（其餘怪物照原文類別譯：巨魔 Troll、石像鬼 Gargoyle、巨龍 Dragon、元素 Elemental 等）
-- 物理 → Physical；逃跑本能 → Flight Instinct；狼群戰術 → Pack Tactics
+| 中文 | English | 備註 |
+|------|---------|------|
+| 探險員階級 | Explorer Rank | 見習 Trainee / 正式 Regular / 資深 Veteran / 菁英 Elite (ELT) / 傳奇 Legendary |
+| 經驗值 | Experience (EXP) | |
+| 專長 | Specialty | |
+| 合約 | Contract | |
+| 週薪 | Weekly Salary | |
+| 招募 | Recruit | |
+| 角色卡 | Character Sheet | 玩家 / NPC / 敵人 = Player / NPC / Enemy |
+| 空白角色卡 | Blank Character Sheet | |
+| 範例角色卡 | Sample Character Sheet | |
+| 角色卡合集 | Character Sheet Collection | |
+| 玩家角色卡 | Player Character Sheet | |
+| NPC 角色卡 | NPC Character Sheet | |
+| 敵人角色卡 | Enemy Character Sheet | |
 
-## 八、劇本標題（鎖定英文） / Scenario Titles
-- s01 荒野新生 → Wilderness Birth
-- s02 三方鼎立 → Three-Way Standoff
-- s03 帝國的遺產 → Empire's Legacy
-- s04 至暗時代 → The Darkest Age
-- s05 繼承之戰 → War of Succession
-- s06 拓荒競賽 → Pioneer Contest
-- s07 諸侯爭霸 → Lords' Struggle
-- s08 列王紛爭 → Kings' Strife
-- s09 帝國餘暉 → Empire's Afterglow
-- s10 神王之戰 → War of the God-King
+## 五、時間與循環（Time & Cycle）
 
-## 九、地圖（檔名已是中文，照原樣保留，只譯 <text>/值）
-- S1_荒野新生_起始區域 → (Starting Region) Wilderness Birth
-- S2_三方鼎立_區域地圖 → (Regional Map) Three-Way Standoff
-- S3_帝國的遺跡_遺跡區域 → (Ruins Region) Empire's Legacy（註：檔名「帝國的遺產」譯 Empire's Legacy）
-- S4_至暗時代_災難區域 → (Disaster Region) The Darkest Age
-- S5_繼承之戰_帝國分裂 → (Empire Divided) War of Succession
-- 地圖內 <text> 譯法：起始區域 Starting Region / 區域地圖 Regional Map / 遺跡區域 Ruins Region / 災難區域 Disaster Region / 帝國分裂 Empire Divided / 營地 Camp / 農田 Farmland / 森林 Forest / 山地 Mountains / 河流 River / 平原 Plains / 遺跡 Ruins 等照原文地名譯。
+| 中文 | English | 備註 |
+|------|---------|------|
+| 遊戲月 | Game Month | 基本時間單位 |
+| 週 | Week | 1 月 = 4 週 |
+| 回合 | Turn | 設施升級 / 科技研發 / 訓練單位 |
+| 天 | Day | 搜救任務時間窗口 |
+| 任務循環 | Mission Cycle | |
+| 任務池 | Mission Pool | |
+| 月初結算 | Month-Start Settlement | |
+| 派遣 | Dispatch | |
+| 任務 | Mission | |
+| 主線 | Main Story | |
+| 特殊事件 | Special Event | |
+| 搜救任務 | Search and Rescue Mission | |
+| 設施升級 | Facility Upgrade | |
+| 科技研發 | Tech Research | |
+| 訓練 | Training | |
+| 宿舍 | Dormitory | |
+| 研發實驗室 | R&D Lab | |
 
-## 十、角色卡（sheets）
-- NPC角色卡合集 → NPC Sheet Collection；敵人角色卡合集 → Enemy Sheet Collection；空白NPC角色卡 → Blank NPC Sheet；空白敵人角色卡 → Blank Enemy Sheet；空白玩家角色卡 → Blank Player Sheet；範例玩家角色卡 → Sample Player Sheet
+## 六、裝備稀有度與類別（Equipment Rarity & Categories）
 
----
+| 中文 | English | 備註 |
+|------|---------|------|
+| 稀有度 | Rarity | 普通 Common / 稀有 Rare / 極稀有 Very Rare |
+| 基本裝備 | Basic Equipment (BE) | 編號 BE-xx |
+| 戰鬥裝備 | Combat Equipment (CE) | 編號 CE-xx |
+| 生存裝備 | Survival Equipment (SE) | 編號 SE-xx |
+| 科技裝備 | Tech Equipment (TE) | 編號 TE-xx |
+| 實驗裝備 | Experimental Equipment (EE) | 編號 EE-xx |
+| 資源物品 | Resource Item (RES) | 編號 RES-xx |
+| 特殊物品 | Special Item (SPC) | 編號 SPC-xx |
+| 物品編號 | Item Code | 一律保留原文（BE-01 等） |
 
-## 連結處理約定
-- 本套 catalogs 含 .md + .yaml（中文源有），英文包對應放 `.md` + `.yaml`，**不**補造缺漏檔。
-- maps 含 .svg + .yaml；svg 檔名已是中文，原樣保留，只譯 `<text>`（不改 id/座標/結構）；yaml 保持英文鍵、譯中文字值。
-- 檔案內部相對連結（如 `../assets/怪物圖鑑.md`）**保留原中文檔名不變**。
-- 不翻譯、不攜帶中文 `.pdf`（由英文 `.md` 重新渲染）。
+## 七、實體名錄（Entity Bestiary）
+
+| 中文 | English |
+|------|---------|
+| 微笑者 | Smilers |
+| 派對客 | Partygoers |
+| 死亡飛蛾 | Death Moths |
+| 無面靈 | Facelings |
+| 獵犬 | Hounds |
+| 剝皮者 | Skin-Stealers |
+| 哀嚎者 | Wretches |
+| 肢團 | Clumps |
+| 劇毒飛蛾 | Toxic Moths |
+| 空洞 | The Hollow |
+
+## 八、劇本標題（Scenario Titles）
+
+| 中文 | English |
+|------|---------|
+| 戰役一：新手主任 | Campaign One: The Rookie Director |
+| S1：例行巡邏 | S1: Routine Patrol |
+| S2：異常訊號 | S2: Anomaly Signal |
+| S3：深淵探測 | S3: Abyssal Probe |
+| S4：猩紅邊境 | S4: Crimson Frontier |
+| S5：檔案室的秘密 | S5: The Archive's Secret |
+| S6：最後的任務 | S6: The Final Assignment |
+
+## 九、地圖檔名（Map Filenames — 保留中文原文）
+
+下列地圖檔名在英文包中**保持中文不變**（英文地圖複用相同中文檔名）：
+
+- 據點地圖_Level1_主任辦公室.svg
+- 檔案室內部_Level99_S5_檔案室的秘密.svg
+- 深海恐懼_Level7_S3_深淵探測.svg
+- 猩紅前哨站_Level4_S4_猩紅邊境.svg
+- 電氣站C區_Level3_S2_異常訊號.svg
+
+## 十、遊戲風格標籤（Game Style Tags）
+
+| 中文 | English |
+|------|---------|
+| 戰鬥比重 | Combat Weight |
+| 策略深度 | Strategic Depth |
+| 劇情驅動 | Story-Driven |
+| 資源管理 | Resource Management |
+| 角色自訂度 | Character Customization |
+| 創角複雜度 | Character Creation Complexity |
+| 規則密度 | Rules Density |
+| GM 需求 | GM Requirement |
+| 輔助 | Supporting |
+| 高度策略 | Highly Strategic |
+| 劇情輔助 | Story-Supporting |
+| 重度管理 | Heavy Management |
+| 中度自訂 | Moderate Customization |
+| 中等 | Moderate |
+| 中規則 | Medium Rules |
+| 可選 GM | Optional GM |
+
+## 十一、其他固定譯法（Misc Fixed Terms）
+
+| 中文 | English |
+|------|---------|
+| 遊戲主持人 | Game Master (GM) |
+| 單人模式 | Solo Mode |
+| 玩家介紹 | Player Introduction |
+| 參考作品聲明 | Reference Works Statement |
+| 設計哲學 | Design Philosophy |
+| 設計定位 | Design Positioning |
+| 核心遊戲循環 | Core Game Loop |
+| 部門起源 | Department Origin |
+| 上司 | Superior |
+| 愧疚 | Guilt |

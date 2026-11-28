@@ -1,41 +1,42 @@
-# Galaxy Civilization — A Galactic Species-Management TRPG
+# Starship Boarding Assault TRPG
 
-## Reference Disclosure
-This ruleset's worldview and core gameplay are inspired by *Stellaris* (a galactic civilization strategy game developed by Paradox Development Studio), borrowing elements such as galactic exploration, civilization management, and endgame-crisis confrontation. This is an original TRPG adaptation, not an officially licensed product.
+**What kind of world is this?** You are not the officer giving orders on the bridge — you are the boarding trooper fired by an ejection pod onto an enemy ship's hull, cutting through armor with a Plasma Cutter, face-to-face with alien creatures in zero-G corridors. Every enemy vessel is a separate tactical dungeon.
 
-## One-Line Pitch
-You do not control a single adventurer — you steer an entire interstellar civilization, starting from one homeworld and writing your own epic across the dark, vast galaxy.
+## Setting
 
-## Worldview in Brief
-In Stellar Union Era Year 847, the galaxy sits in a delicate balance. Thousands of star systems are linked by hyperspace lanes; the Galactic Community maintains a fragile peace, while ancient threats stir in the depths of the void. You may be a newborn civilization just stepping into the stars, or the heir of some lost species. Here, every survey may uncover the ruins of the precursors, and every diplomatic choice may reshape the galactic order — until one day the high-dimensional entity known as the Void Lord awakens from its slumber.
+In the starship wars of the Terran Stellar Concord (TSC), victory is rarely decided by broadside exchanges — it is decided by whoever can send a team cutting into the enemy's interior. Human destroyers have tiered corridors and a deeply buried Command Core; insectoid bio-ships are built from writhing organs and sphincter-channels; silicon crystal ships regenerate and heal their own walls; energy-being ships have no air at all. You never know whether the next door opens to a corridor or a stomach — until you cut through it.
 
-## Who Do You Play? What Is the Core Gameplay?
-You play the leader of an interstellar civilization. Each Stellar Turn (ST) you spend Action Points (AP) to survey unknown systems, colonize planets, research technology, forge alliances, or dispatch fleets to war. The game unfolds across Five Eras and twenty levels — from a fragile newborn fumbling at the edge of its local stars, to a galactic hegemon that stands equal with the Fallen Empires.
+## What You Play — Core Gameplay
 
-What is most special: in Solo Mode you are never truly alone. You befriend NPC companion civilizations — the Verdant Guardian, the Steel-Skull Khanate, the Silent Observer — who have personalities, goals, and may even betray you because of your choices.
+You belong to the mothership as a member of a Starship Assault Boarding Team (SABT). A single mission runs through five phases: Breach → Enter → Advance → Objective → Extract. The most thrilling part is the desperate sprint once the enemy's self-destruct countdown starts: you must race back to the airlock before the hull detonates. Shoot aliens, hack enemy systems, seize the gravity field to float your enemies — one person can do a lot, but survival depends on teamwork.
 
 ## System Highlights
-- d10 Dice Pool Success-Count System: Your attribute score IS your dice pool. Military Power (MIL) 5 means rolling 5 ten-sided dice; each die showing ≥ the Target Number counts as one success. Simple and intuitive — attribute growth is visible.
-- Six Civilization Attributes: Military (MIL), Science (SCI), Economy (ECO), Diplomacy (DIP), Unity (UNI), Intelligence (INT) — six development paths, no "single correct answer."
-- NPC Companion Loyalty System: Companions are not tools, but living powers that hold grudges, feel gratitude, and may sacrifice for you or turn away at the crucial moment.
 
-## Who Is It For?
-Those who love grand narrative and strategic management will dive right in. If you enjoy the achievement of "building an empire from nothing," weighing diplomacy against war, or immersing in "my choices change the world," this is your game. Basic TRPG experience is needed, but you need not be a hardcore wargamer.
+- **Gravity as Tactics:** Zero-G, High-G, and Variable-G are not backdrop. You can use an Engineering (ENG) check to take over the enemy ship's gravity system, pinning the garrison to the floor, or making the ceiling instantly become the ground.
+- **Vessel-as-Dungeon:** The structural logic and hazards of five racial vessel types are completely different; every boarding is a brand-new tactical map.
+- **Fleet Quota (FQ):** High-tier gear is claimed with Quota Points accumulated from mission performance — the scarcity makes every deployment's loadout choice feel like a gamble.
+
+## For What Kind of Players
+
+Players who enjoy close-quarters breaching, team coordination, and time-pressure will love this. Combat fans relish the crossfire and positioning; strategists study gravity control and routes; story fans can watch a squad grow from rookies to legends across five connected scenarios. Requires a little TRPG foundation — d20 is quick to learn, no veteran needed.
 
 ## Game Style Tags
+
 - Combat Weight: Important
 - Strategic Depth: High
 - Story-Driven: Story-Supporting
-- Resource Management: Heavy
-- Character Customization: High
-- Character Creation Complexity: Complex
-- Rules Density: Heavy
-- GM Required: Yes (Solo Mode may use an AI GM instead)
+- Resource Management: Moderate
+- Character Customization: Moderate
+- Character Creation Complexity: Moderate
+- Rules Density: Medium
+- GM Required: Optional
 
 ## Estimated Play Time
-- Single scenario (one act): about 8–12 hours
-- Full campaign (Lone Vessel of the Galaxy, five connected acts): about 40–60 hours
 
-## Basic Information
-- Players: 1 GM + 1–4 players (each runs a civilization); Solo Mode is 1 player + AI GM
-- Core dice: d10 (ten-sided die) dice pool
+- Single scenario: 3–5 hours
+- Full campaign (five connected scenarios): 25–40 hours
+
+## Basic Info
+
+- Players: 1–6 (default supports solo adventure)
+- Core Dice: d20 Roll System

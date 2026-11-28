@@ -1,222 +1,320 @@
-# 深淵領主 中英術語表 / Abyss Lord — Chinese→English Glossary
+# Hearthside Tales — 爐邊譚 Bilingual Glossary (zh → en) — Set #27/33
 
-Official English Display Name: 深淵領主 → **"Abyss Lord TRPG"**  (this is the English homepage card name)
-
-> This is a zh→en REFERENCE glossary for translators. It MAY contain Chinese — that is expected and is NOT a leak. Every later translation agent MUST read this file FIRST (glossary-first workflow).
-
----
-
-## (a) Display Name
-- 深淵領主 → **Abyss Lord TRPG** (English homepage / product card name)
+> **Official English Display Name:** `Hearthside Tales` (full subtitle: *Hearthside Tales: A Shopkeeping TRPG*).
+> **Justification:** The CN title 爐邊譚 literally means "Hearthside Tales / Tales by the Hearth" (爐邊 = by the fireplace/hearth, 譚 = tales/discourses). The game's own CN rulebooks already embed the English line *"Hearthside Tales: A Shopkeeping TRPG"* in their headers, so this is the canonical, author-sanctioned English name. Use `Hearthside Tales` as the display name everywhere; `爐邊譚` remains the Chinese key for file/path references.
+>
+> This glossary LOCKS official English terms for the bilingual project. Later translation agents MUST read this file FIRST and use these terms consistently. Chinese entries are expected here (this is a zh→en reference, NOT a leak).
 
 ---
 
-## (b) zh→en Term Table
+## (a) Core Display Name
 
-### Core Attributes — 五大核心屬性 (Lord attributes, range 1–5; value = base dice)
-| 中文 | English | Abbrev |
-|------|---------|--------|
-| 詭計 | Cunning | CUN |
-| 威儀 | Dominion | DOM |
-| 魔力 | Arcana | ARC |
-| 匠造 | Industry | IND |
-| 戰策 | Warfare | WAR |
-
-> Note: In earlier drafts WAR was "War"; the locked full name is **Warfare**. 戰策(WAR) covers tactics, command, deterrence, and fear.
-
-### Dungeon Derived Attributes — 地城五大派生屬性 (range 1–15; scale/threshold stats)
-| 中文 | English | Abbrev |
-|------|---------|--------|
-| 深度 | Depth | DEP |
-| 惡名 | Infamy | INF |
-| 防禦 | Defense | DEF |
-| 財富 | Wealth | WLH |
-| 魔力 | Magic | MAG |
-
-### Core Mechanics Terms — 核心機制
-| 中文 | English | Notes |
-|------|---------|-------|
-| d6 骰池 | d6 Dice Pool | 5–6 = success, 6 explodes (+1 die) |
-| 成功 | Success | die face 5–6 |
-| 爆擊 / 爆炸 | Explosion (Critical) | a rolled 6 grants +1 extra die (chains) |
-| 淨成功數 | Net Successes | successes − DC (or opposed successes) |
-| 成功度 | Margin of Success (MoS) | = net successes |
-| 失敗度 | Margin of Failure (MoF) | deficit below DC |
-| 難度 / 難度等級 | Difficulty Class (DC) | required successes (Easy1/Standard2/Hard3/Extreme4/Epic5+) |
-| 目標數 | Target Number (TN) | = DC |
-| 大成功 | Critical Success | net successes ≥3, or ≥3 sixes |
-| 大失敗 | Critical Failure | 0 successes AND ≥3 ones |
-| 傳奇成功 | Legendary Success | net successes ≥4 |
-| 部分成功 | Partial Success | 1 success |
-| 完全成功 | Full Success | 2 successes |
-| 失敗 | Failure | 0 successes |
-| 標準檢定 | Standard Check | |
-| 對抗檢定 | Opposed Check | |
-| 團隊檢定 | Team Check | |
-| 優勢 | Advantage | add dice before roll |
-| 劣勢 | Disadvantage | remove highest dice before roll |
-| 屬性骰 | Attribute Dice | from attribute value (1d6–5d6) |
-| 技能骰 | Skill Dice | from skill level (0–5) |
-| 環境骰 | Modifier Dice | from gear/terrain/aid (±3d6) |
-| 經營貢獻值 | Management Value (MV) | monster contribution when assigned to economy |
-| 戰鬥貢獻值 | Combat Value (CV) | monster contribution when assigned to defense |
-| 意志力 | Willpower (WIL) | captive resistance vs interrogation |
-| 體力 | Stamina (STA) | captive labor pool |
-| 職業等級 | Profession Level (PL) | captive profession skill |
-| 俘虜 Tier | Captive Tier | T1–T5 (Tier) |
-| 冒險者 Tier | Adventurer Tier | T1–T5 (Tier) |
-| 階段制回合 | Phase-based Combat Round | six phases |
-| 預警階段 | Preparation Phase | |
-| 先攻階段 | Initiative Phase | |
-| 行動階段 | Action Phase | |
-| 環境階段 | Environment Phase | |
-| 士氣階段 | Morale Phase | |
-| 推進階段 | Advance Phase | |
-
-### Resources — 資源
-| 中文 | English | Symbol |
-|------|---------|--------|
-| 暗金幣 | Dark Coins | (暗金幣) |
-| 魔力結晶 | Mana Crystals | ◇ |
-| 建材 | Building Materials | ■ |
-| 靈魂精華 | Soul Essence | ● |
-
-### Catalog Category Names — 圖鑑名稱
 | 中文 | English |
 |------|---------|
-| 勢力圖鑑 | Faction Codex |
-| 怪物圖鑑 | Monster Codex |
-| 戰技圖鑑 | Combat Arts Codex |
-| 物品圖鑑 | Item Codex |
-| 魔法圖鑑 | Spell Codex |
-
-### Proper Nouns — 專有名詞
-#### The setting / world
-| 中文 | English |
-|------|---------|
-| 深淵 | Abyss |
-| 深淵領主 | Abyss Lord |
-| 深淵帝國 | Abyss Empire |
-| 大裂隙 | the Great Rift |
-| 裂隙紀元 | Rift Era |
-| 世界之殼 | World Shell |
-| 二元原初 | the Primordial Duality |
-| 二元盟約 | the Dual Covenant |
-| 奧斯 | Aoth (light / order) |
-| 奈克西斯 | Nexis (abyss source / change) |
-| 表層（奧斯之域） | Surface (Aoth's Domain) |
-| 光明諸國 | Realms of Light |
-| 深層（奈克西斯之域） | Deep (Nexis's Domain) |
-| 深淵領域 | Abyssal Realm |
-| 裂隙邊境帶 | Rift Borderlands |
-| 奈克西斯的甦醒 | Awakening of Nexis (final campaign event) |
-
-#### Surface nations (地表世界)
-| 中文 | English |
-|------|---------|
-| 晨曦王國 | Kingdom of Dawn (capital 光耀城 = Radiance City) |
-| 白銀聯邦 | Silver Federation (capital 輝石城 = Glimmerstone City) |
-| 聖輝教國 | The Holy See (capital 聖光之城 = City of Holy Light) |
-
-#### Abyssal regions (地下世界)
-| 中文 | English |
-|------|---------|
-| 暗影之海 | Sea of Shadows |
-| 熔岩平原 | Magma Plains |
-| 幽暗森林 | Gloom Forest |
-| 廢鐵峽谷 | Scrap Canyon |
-| 深淵核心 | Abyssal Core |
-
-#### Adventurer factions — GM-controlled (冒險者派系)
-| 中文 | English |
-|------|---------|
-| 光明教團 | The Order of Light |
-| 冒險者公會 | Adventurers' Guild |
-| 皇家調查團 | Royal Investigation Corps (RIC) |
-| 民間獵魔人 | Freelance Hunters |
-| 變節者同盟（可選） | Renegade Alliance (optional) |
-
-#### Dungeon factions (地下城陣營)
-| 中文 | English |
-|------|---------|
-| 深淵領主同盟 | Pact of the Abyss |
-| 深淵議會 | Abyssal Council |
-| 深淵法約 | Abyssal Accord (the Law of the Abyss) |
-| 四大聯盟 | the Four Alliances |
-
-#### The Six Archetypes — 六大地下城主原型
-| 中文 | English |
-|------|---------|
-| 亡靈之主 | Necromancer Lord |
-| 深淵惡魔 | Abyssal Overlord |
-| 瘋狂巫師 | Mad Sorcerer |
-| 遠古巨龍 | Ancient Wyrm |
-| 暗影議會 | Shadow Council |
-| 地精工程師 | Goblin Tinkerer |
-
-#### Key historical / legendary figures
-| 中文 | English |
-|------|---------|
-| 莫迪拉斯 | Modiras (first to capture-convert adventurers) |
-| 聖騎士艾德溫 | Edwin the Paladin |
-| 黑龍皇帝阿茲拉罕 | Azrahan, the Black Dragon Emperor |
-
-#### Preset NPC Dungeon Lords (8) — 八個預設NPC地城
-| 中文 | English |
-|------|---------|
-| 「鐵骨侯爵」馬爾薩斯 | Malthus, "Iron-Bone Marquis" (Necromancer Lord Lv8) |
-| 「裂地者」巴爾澤克 | Balzec, "Earth-Render" (Abyssal Overlord Lv10) |
-| 「織網者」維拉 | Vera, "Web-Weaver" (Shadow Council Lv6) |
-| 「大工匠」扳手 | Wrench, "Grand Artificer" (Goblin Tinkerer Lv5) |
-| 「千面者」莫瑞斯 | Moris, "Thousand-Faces" (Mad Sorcerer Lv7) |
-| 「古鱗」瑟拉希爾 | Selathil, "Ancient Scale" (Ancient Wyrm Lv12) |
-| 「虛空編織者」艾瑟琳 | Ethlin, "Void-Weaver" (Mad Sorcerer Lv5) |
-| 「鏽蝕公爵」科爾溫 | Corwin, "Rusted Duke" (Necromancer Lord Lv6) |
-
-### Scenario Titles — 劇本標題
-| CN filename | English Title |
-|-------------|---------------|
-| s01_初次入侵與深淵帝國戰役 | First Incursion & the Abyss Empire Campaign |
-| s02_深淵帝國獨行 | Abyss Empire Solo |
+| 爐邊譚 | Hearthside Tales |
+| 爐邊譚（副標） | Hearthside Tales: A Shopkeeping TRPG |
 
 ---
 
-## (c) Module / Section Name Reference (for `reference_files` consistency)
-| CN module / file | English |
-|------------------|---------|
-| 核心機制 (assets/core-mechanics-revised.md) | Core Mechanics |
-| 戰鬥系統 (assets/combat-system-v2.md) | Combat System |
-| 角色地城系統 (assets/character-dungeon-system-revised.md) | Character & Dungeon System |
-| 世界觀與GM指南 (assets/worldbuilding-gm-guide.md) | Worldbuilding & GM Guide |
-| 深淵領主_玩家規則書 | Abyss Lord Player Rulebook |
-| 深淵領主_GM規則書 | Abyss Lord GM Rulebook |
-| 深淵領主_完整規則書 | Abyss Lord Complete Rulebook |
-| 深淵領主_劇本手冊 | Abyss Lord Scenario Manual |
-| 勢力圖鑑 | Faction Codex |
-| 怪物圖鑑 | Monster Codex |
-| 戰技圖鑑 | Combat Arts Codex |
-| 物品圖鑑 | Item Codex |
-| 魔法圖鑑 | Spell Codex |
+## (b) zh → en Term Table
 
-Numbered module names found inside rulebooks:
-- 第一章：核心規則 / 角色創建與地城經營 → Chapter One: Core Rules / Character Creation & Dungeon Management
-- 第一章：戰鬥與衝突 (GM) → Chapter One: Combat & Conflict
-- 起始模組「初次入侵」 → Starter Module "First Incursion"
-- 戰役框架「從洞窟到深淵帝國」 → Campaign Framework "From Cavern to Abyss Empire"
-- 四大幕：立足期 / 成長期 / 威脅期 / 霸主期 → Acts: Establishment (Lv1–3) / Growth (Lv4–7) / Threat (Lv8–11) / Overlord (Lv12–15)
+### Core Attributes (五大屬性, 1–5)
+
+| 中文 | English (Full Name) | ABBR | Note |
+|------|---------------------|------|------|
+| 技藝 | Craft | CFT | 手工/精細操作 |
+| 鑑定 | Appraisal | APP | 材料辨別/真偽判斷 |
+| 交涉 | Social | SOC | 溝通/說服/魅力 |
+| 靈感 | Inspiration | INS | 創造力/直覺 |
+| 體力 | Stamina | STA | 身體能力 |
+
+> Use the **"English Full Name (ABBR)"** format on first mention, e.g. `Craft (CFT)`. Follow-up mentions may use the ABBR alone.
+
+### Derived Attributes & Resources
+
+| 中文 | English (Full Name) | ABBR |
+|------|---------------------|------|
+| 靈感點 | Inspiration Points | IP |
+| 行程耐力 | Action Points | AP |
+| 品質上限 | Quality Cap | — |
+| 店舖評級 | Shop Rating | — |
+| 聲望 | Reputation | — |
+| 疲勞 | Fatigue | — |
+| 資金 | Funds (Gold) | G |
+| 經驗值 | Experience | XP |
+| 職業經驗 | Class EXP | — |
+| 成長標記（tick） | Growth Tick | tick |
+| 熟練度/技能等級 | Skill Level | — |
+
+### Core Mechanics
+
+| 中文 | English |
+|------|---------|
+| 3d6 鐘形曲線 | 3d6 Bell Curve |
+| 檢定 | Check |
+| 難度（DC） | Difficulty (DC) |
+| 難度階梯 | Difficulty Ladder |
+| 自然骰 | Natural Roll (nat) |
+| 大成功 | Critical Success (nat 16–18) |
+| 大失敗 | Critical Failure / Fumble (nat 3–5) |
+| 對抗檢定 | Contest Check |
+| 合作製作 | Cooperative Crafting |
+| 主手 / 副手 | Lead / Support |
+| 招牌技能 | Signature Skill |
+| 技能樹 | Skill Tree (T1 / T2 / T3) |
+| 逆向工程 | Reverse Engineering |
+| 自創配方 | Custom Recipe |
+| 批次製作 | Batch Crafting |
+| 兼職 | Side Class |
+| 協同效果 | Synergy |
+| 用進廢退 | Use-it-or-lose-it growth |
+
+### Quality Tiers (品質系統)
+
+| 中文 | English | Stars | DC Offset |
+|------|---------|-------|-----------|
+| 粗製 | Crude | ★ | DC −5 |
+| 普通 | Standard | ★★ | DC ±0 |
+| 精良 | Fine | ★★★ | DC +5 |
+| 卓越 | Superior | ★★★★ | DC +10 |
+| 傳世 | Legendary | ★★★★★ | DC +15 + Crit Success |
+
+### Rarity (稀有度)
+
+| 中文 | English |
+|------|---------|
+| 普通 | Common |
+| 罕見 | Uncommon |
+| 稀有 | Rare |
+| 傳說 | Legendary |
+
+### Material / Craft Properties
+
+| 中文 | English |
+|------|---------|
+| 新鮮度 | Freshness |
+| 產地 | Origin |
+| 產季 | Harvest Season |
+| 風味值 | Flavor Value |
+| 效力值 | Potency |
+| 完整性 | Integrity |
+| 耐久度 | Durability |
+| 附魔 | Enchantment |
+| 滿意度 | Satisfaction |
+| 客流 | Foot Traffic |
+| 市場波動 | Market Fluctuation |
+| 隨機事件 | Random Event |
+| 狀態效果 | Status Effect |
+| 受傷（三級） | Injury (3 tiers) |
+| 疲勞（0–10） | Fatigue (0–10) |
+
+### Factions — 六大陣營 (Six Major Factions)
+
+| 中文 | English |
+|------|---------|
+| 六大陣營 | Six Major Factions |
+| 萬象行（材料商會） | Myriad Guild (Material Merchant Guild) |
+| 斷刃盟（獵人行會） | Broken Blade League (Hunters' Guild) |
+| 熄燈塔（冒險者公會） | The Snuffed Lantern (Adventurers' Guild) |
+| 暗湧網（黑市） | Undercurrent Network (Black Market) |
+| 五大家族（貴族階層） | The Five Great Families (Nobility) |
+| 爐邊會（同業互助） | Hearthside Circle (Trade Mutual-Aid) |
+| 暗湧值 | Undercurrent Value |
+| 互助點數 | Mutual Aid Points |
+| 好感度 | Favor / Affinity |
+
+### The Five Great Families (五大家族)
+
+| 中文 | English |
+|------|---------|
+| 銀葉 | Silverleaf |
+| 鐵冠 | Ironcrown |
+| 海風 | Seawind |
+| 金穗 | Goldwheat |
+| 灰塔 | Greytower |
+
+### World & Lore (世界觀)
+
+| 中文 | English |
+|------|---------|
+| 尹瑟嘉德 | Ynserghard (world continent) |
+| 後英雄時代 | Post-Heroic Age |
+| 裂痕戰爭 | Rift War |
+| 魔王 | Demon Lord |
+| 鋤頭換劍 | "Hoes for Swords" program |
+| 旅神 | the Wanderer God |
+| 安居令 | Settlement Decree |
+| 國王艾德溫三世 | King Edwin III |
+| 連鎖商會 | Chain Merchant Guild (generic competitor) |
+
+### Five Major Regions (五大地區)
+
+| 中文 | English |
+|------|---------|
+| 王都艾德溫納 | Royal Capital Edwyna |
+| 港都汐風城 | Port City Seabreeze |
+| 礦山城鐵砧鎮 | Mountain City Anvilhearth |
+| 森都翠葉谷 | Forest City Verdantvale |
+| 邊境鎮守望堡 | Border Town Watchkeep |
+
+### Seasons (四季)
+
+| 中文 | English |
+|------|---------|
+| 春 | Spring |
+| 夏 | Summer |
+| 秋 | Autumn |
+| 冬 | Winter |
+
+### Races (種族)
+
+| 中文 | English |
+|------|---------|
+| 人類 | Human |
+| 矮人 | Dwarf |
+| 精靈 | Elf |
+| 半身人 | Halfling |
+| 半獸人 | Half-Orc |
+
+### Classes / Professions (職業)
+
+| 中文 | English | Signature Skill |
+|------|---------|-----------------|
+| 料理人 | Cook | Secret Recipe |
+| 鍛造師 | Smith | Smith's Soul |
+| 藥劑師 | Alchemist | Tasting Constitution |
+| 商人 | Merchant | Sense the Opportunity |
+| 採集者 | Gatherer | Nature's Guidance |
+| 研究者 | Researcher | Reverse Engineering |
+
+### Skills (技能, 0–3)
+
+| 中文 | English |
+|------|---------|
+| 鍛造 | Smithing |
+| 烹飪 | Cooking |
+| 縫紉 | Tailoring |
+| 煉金 | Alchemy |
+| 採集 | Foraging |
+| 議價 | Haggling |
+| 接待 | Hospitality |
+| 設計 | Design |
+| 野外生存 | Survival |
+
+### Shop Tiers & Reputation (店舖 / 聲望)
+
+| 中文 | English |
+|------|---------|
+| 店舖等級（Lv.1–5） | Shop Level (Lv.1–5) |
+| 無名小店 | Unknown Shop |
+| 街坊名店 | Neighborhood Favorite |
+| 城市知名 | City-Renowned |
+| 王國馳名 | Kingdom-Famous |
+| 傳說之店 | Legendary Shop |
+| 裝潢 | Decor |
+| 雇員 | Employee |
+| 週維護費 | Weekly Maintenance |
+
+### Catalog / Codex Category Names (圖鑑與資料庫)
+
+| 中文文件名片段 | English Catalog Name |
+|------|---------|
+| 材料圖鑑 | Material Codex |
+| 配方與製作物品資料庫 | Recipe & Crafted-Item Database |
+| GM規則書 | GM Guide (Game Master's Guide) |
+| 玩家規則書 | Player Handbook |
+| 單人模式規則補充 | Solo Mode Rules Supplement |
+| 尹瑟嘉德區域地圖 | Ynserghard Regional Map |
+| NPC角色卡合集 | NPC Character Card Collection |
+| 敵人角色卡合集 | Enemy Character Card Collection |
+| 爐邊譚_NPC夥伴卡 | Hearthside Tales NPC Companion Cards |
+| 爐邊譚_威脅麻煩卡 | Hearthside Tales Threat & Trouble Cards |
+| 空白NPC角色卡 | Blank NPC Character Card |
+| 空白敵人角色卡 | Blank Enemy Character Card |
+| 空白玩家角色卡 | Blank Player Character Card |
+| 範例玩家角色卡 | Sample Player Character Card |
+
+> Material Codex internal chapter names (第一章：食材 → Chapter 1: Ingredients, etc.) follow the Module/Section mapping below.
+
+### Scenario Titles (劇本)
+
+| 中文文件 | type | English Title |
+|------|------|---------------|
+| s01_這個月的房租 | 主線劇本 (Main) | This Month's Rent |
+| s02_失蹤的供應商 | 主線劇本 (Main) | The Missing Supplier |
+| s03_王室的婚宴 | 主線劇本 (Main) | The Royal Wedding Banquet |
+| s04_龍熄之地的祕藥 | 主線劇本 (Main) | The Secret Medicine of Dragonsfall |
+| s05_旅神的最後一頁 | 主線劇本 (Main) | The Wanderer God's Last Page |
+| sp01_一盞燈 | 短篇劇本 (Side) | A Single Lamp |
+| sp02_街角的聲音 | 短篇劇本 (Side) | Voices on the Corner |
+| sp03_一個人的盛宴 | 短篇劇本 (Side) | A Feast for One |
+| sp04_獨行者的遠征 | 短篇劇本 (Side) | The Lone Traveler's Expedition |
+| sp05_燈火相傳 | 短篇劇本 (Side) | Passing On the Hearthfire |
+
+> `s` = main scenario (主線劇本); `sp` = side/short scenario (短篇劇本).
+
+### Key NPCs (named, sample)
+
+| 中文 | English | Note |
+|------|---------|------|
+| 稅務官哈洛 | Tax Officer Harlo | transliterated CN name |
+| 麵包師傅貝蒂 | Baker Betty | transliterated CN name |
+| 流浪貓小炭 | Stray Cat Soot | mascot |
+| 老鐵 | Old Iron | retired guardsman NPC |
+| 艾琳 | Eileen | already Western |
+| 馬爾科男爵 | Baron Marco | already Western |
+| 「狐狸」 | "Fox" | black-market broker |
+| 「甜牙」瑪莎 | "Sweet Tooth" Martha | competitor |
+| 「金穗商行」 | Goldwheat Trading Co. | competitor |
+| 「無名」 | "Nameless" | mysterious competitor |
 
 ---
 
-## (d) Character Name Convention
-Character / NPC names are **already given in romanized Western form inside the CN source** (e.g., 馬爾薩斯 → Malthus, 艾德溫 → Edwin, 瑟拉希爾 → Selathil). Use EXACTLY the romanization present in the CN text. Do NOT invent new English names. Where only Chinese appears, romanize per standard pinyin (surname-first) and keep the Chinese alongside on first mention. Chinese designer/world-architect names (e.g., 景世雯) likewise keep pinyin romanization.
+## (c) Module / Section Name Reference (for reference_files consistency)
+
+### Player Handbook (玩家手冊 / 玩家規則書)
+- 第一章：基礎規則 → Chapter 1: Basic Rules
+- 第二章：角色創建 → Chapter 2: Character Creation
+- 第三章：製作與招牌技能 → Chapter 3: Crafting & Signature Skills
+- 第四章：裝備與店舖 → Chapter 4: Equipment & Shop
+- 第五章：兼職規則 → Chapter 5: Side-Class Rules
+- 附錄：角色卡模板 → Appendix: Character Sheet Template
+
+### GM Guide (GM 手冊 / GM規則書)
+- 第一章：世界觀 → Chapter 1: Lore
+- 第二章：GM 運行指南 → Chapter 2: GM Running Guide
+- 第三章：系統深度 → Chapter 3: System Depth
+- 第四章：模組框架 → Chapter 4: Module Framework
+- 第五章：擴展內容 → Chapter 5: Expanded Content
+- 附錄 → Appendix (GM Quick Reference / Glossary)
+
+### Material Codex (材料圖鑑)
+- 第一章：食材 → Chapter 1: Ingredients
+- 使用說明 → How to Use
+
+### Recipe & Crafted-Item Database (配方與製作物品資料庫)
+- 第一章：配方資料庫 → Chapter 1: Recipe Database
+- 配方難度速查 → Recipe Difficulty Quick Reference
+
+### Solo Mode Rules Supplement (單人模式規則補充)
+- (supplement; section names TBD by translator, keep CN section headers verbatim then translate)
 
 ---
 
-## (e) Path & Format Conventions (MANDATORY)
-- **Filename/path references** (any string ending in `.md` / `.yaml` / `.svg` / `.xlsx` / `.pdf`) are kept in their ORIGINAL CHINESE — do NOT translate them. Example: reference `assets/深淵領主_玩家規則書.md` stays exactly as-is; only the human-readable link text or description around it may be English.
-- **"English Full Name (ABBR)" format rule**: On first mention of any stat/term, write the English full name followed by its abbreviation in parentheses, e.g., Health Points (HP), Combat Value (CV), Management Value (MV), Difficulty Class (DC), Margin of Success (MoS), Willpower (WIL), Stamina (STA), Profession Level (PL). After first mention, the abbreviation alone may be used.
-- Attribute dice notation: write as `詭計(CUN)`, `威儀(DOM)`, `魔力(ARC)`, `匠造(IND)`, `戰策(WAR)`; dungeon attributes as `深度(DEP)`, `惡名(INF)`, `防禦(DEF)`, `財富(WLH)`, `魔力(MAG)`. Keep the Chinese character + (ABBR) pairing where the source uses it.
+## (d) Character Name Romanization Rule
+
+NPC/character names in this system are **mixed**: some are Chinese-transliterated invented names, some are already Western.
+
+- **Mandatory rule:** For Chinese-transliterated names, provide a faithful, pronounceable romanization and keep it stable across all files (e.g. 貝蒂 → Betty, 哈洛 → Harlo, 小炭 → Soot, 老鐵 → Old Iron, 瑪莎 → Martha).
+- Already-Western names are kept **as-is** (艾琳 → Eileen, 馬爾科 → Marco). Do NOT "re-translate" them.
+- Nicknamed/code names keep quotes: 「狐狸」 → "Fox", 「甜牙」瑪莎 → "Sweet Tooth" Martha, 「無名」 → "Nameless".
+- When a name's romanization is uncertain, preserve the Chinese name in parentheses on first appearance, e.g. `Harlo (哈洛)`.
 
 ---
 
-*Glossary for set #26 of 33 — Abyss Lord TRPG bilingual project. Last updated at glossary stage.*
+## (e) Hard Rules for Translators
+
+1. **Filename/path references are NEVER translated.** Any string ending in `.md` / `.yaml` / `.svg` / `.xlsx` / `.pdf` is kept in its ORIGINAL Chinese form. Examples to keep verbatim: `介紹.txt`, `爐邊譚_玩家規則書.md`, `s01_這個月的房租.yaml`, `尹瑟嘉德區域地圖.svg`, `NPC角色卡合集.xlsx`, `爐邊譚.pdf`. Reference them inside English prose exactly as written.
+2. **"English Full Name (ABBR)" format:** On first mention of any stat/resource, write the full English name followed by its abbreviation in parentheses, e.g. `Action Points (AP)`, `Inspiration (INS)`, `Difficulty (DC)`, `Experience (XP)`. Subsequent mentions may use the ABBR alone.
+3. Use the locked terms in sections (a)–(c) verbatim; do not invent synonyms (e.g. always "Shop" not "store", always "Reputation" not "fame", always "Check" not "roll/test" for 檢定).
+4. Currency: `G` = Gold (金幣); `S` = Silver (銀幣); `C` = Copper (銅幣). Keep the letter symbols.

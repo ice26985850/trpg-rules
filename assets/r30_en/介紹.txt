@@ -1,37 +1,40 @@
-# League of Legends TRPG — An Invitation to Adventurers
+# Lord of the Mysteries TRPG — Player Introduction
 
 ## Reference Work Disclaimer
-This ruleset is a non-commercial fan adaptation TRPG based on *League of Legends* (Riot Games) and its Runeterra world setting. It borrows the original regions, champions, and abilities and transforms them into a tabletop experience. It has no official affiliation with Riot Games.
+This rulebook is a TRPG adaptation of the novel *Lord of the Mysteries* by Cuttlefish That Loves Diving, and fully incorporates the original work's settings for all 22 Pathways and Sequences from Sequence 9 down to Sequence 0. This is an unofficial fan creation, intended solely for the enjoyment of fellow enthusiasts.
 
 ## What Kind of World Is This?
-You are about to set foot in Runeterra. In a single sentence: amid the magic-banning Demacia, the iron-blooded Noxus, the shadow-wreathed Shadow Isles, and the alchemical mists of Zaun, you play an adventurer who wields the power of champions, and write your own Rune War.
+In a Victorian-style metropolis woven from steam and thick fog, you swallow a potion and become a "Beyonder" — one who can glimpse the world's true face. But power is never free: with every step you climb upward, a measure of your humanity slips away, and you draw one step closer to the fate of "losing control and becoming a monster."
 
-## Worldview Overview
-Runeterra is not a fairy-tale continent waiting to be saved, but a living world already torn apart by power, still bleeding yet still struggling. The World Runes scattered across it can reshape reality, yet are enough to unleash world-ending catastrophe, and the factions struggle over them without end. There is no pure good or evil here: Demacia's magic-banning order, Noxus's will of the strong, Ionia's shattered balance, and Freljord's icy destiny each have their own logic and cruelty. Between the three axes of "power and cost," "order and chaos," and "belonging and exile," you will make your own choices.
+## Worldview
+The story unfolds in a steampunk world akin to 19th-century London: on the surface there are top hats, pocket watches, and private detectives, yet beneath it writhes the unspeakable and the horrific. Through "digesting potions," people climb the 22 Pathways from Sequence 9 all the way to Sequence 0 — the price being gradual corruption by Beyonder power. Churches, secret organizations, and Outer Deities wrestle in the shadows, while "Sealed Artifacts" — objects of wondrous power that carry terrifying side effects — are at once temptation and trap.
 
-## What Do Players Play? What Is the Core Gameplay?
-You play an adventurer hailing from one of eight regions, choosing your combat role from five archetypes: Assassin, Warrior, Mage, Marksman, and Support. The most distinctive experience is this: combat brings *League of Legends* "skill-shotting" to the tabletop — Non-Targeted Skills require you to roll dice to hit your opponent's Evasion DC (Difficulty Class), and to maneuver, ambush, and kite on a grid map. You may delve into dungeons to hunt Epic Monsters, navigate the powers of towns, or forge Bonds with legendary champions to unlock exclusive abilities.
+## Who Do You Play? Core Gameplay
+You are a bottom-rung Beyonder, starting out at Sequence 9 (street level). The core loop is not about grinding monsters, but the "Acting Method": you must truly live as the role of your Sequence (a Seer must genuinely divine, a Marauder must genuinely steal) in order to digest the potion and advance safely. Amid bizarre commissions you investigate the truth, walking a tightrope between resources and loss of control; in solo mode, you may also lead 1–2 NPC companions as you navigate the conspiracy.
 
 ## System Highlights
-First, the Two-Layer Attribute Architecture: Combat Attributes (Attack Damage (AD), Ability Power (AP), Health Points (HP), Armor (Armor), Magic Resistance (MR), etc.) and Character Abilities (Strength (STR), Agility (AGI), Constitution (CON), Intelligence (INT), Perception (PER), Charisma (CHA)) are separated, so that "number-crunching builds" and "roleplaying" each shine in their own arena. Second, five Talent Trees combined with a gold-and-equipment economy create nearly limitless build combinations. Third, the Regional Origin System: your origin is not mere background, but grants unique traits and an initial Bond — Demacians resist magic yet draw the hatred of mages, Noxians are fierce yet trusted by no one; every choice comes with a price.
+- **Acting Method Experience System**: Experience points are not earned by slaying monsters — they accumulate as you "live as your Sequence role." The more convincingly you act, the stronger you become — and the more dangerous.
+- **Loss of Control (LoC)**: Every use of a Beyonder Power builds up corruption. Cross the "Loss of Control Threshold (LoCT)" and you must make a check; failure means you are forever reduced to a monster. This is the most distinctive source of tension in the entire ruleset.
+- **The Temptation of Sealed Artifacts**: Powerful, miraculous items are within easy reach, yet each comes at a cost — permanent injury, memory loss, even the collapse of your Pathway. Take it, or leave it?
+- **Blasphemy Slate Fragments**: A slate left behind by the Ancient Sun God prophesies the apocalypse — by collecting the scattered fragments across the campaign, you will become a "Slate-Bearer" whom even angels cannot ignore.
 
 ## Who Is This For?
-Players who enjoy tactical positioning, ability combos, and build synergy will feel right at home; it also suits narrative players who love morally gray stories, faction choices, and immersive worldbuilding. Whether you are a TRPG newcomer (with recommended starter builds and quick-character sheets) or a veteran tabletop veteran (deep Talents and a multiclass system), you will find your fun.
+Players who enjoy Cthulhu-style mystery investigation, immersive storytelling, and roleplay will feel most at home; it also suits players who relish the strategic feel of "weighing resources against risk." Basic TRPG experience is recommended (character creation has real depth), but the d100 resolution is intuitive and easy to pick up.
 
-## Game Style Tags
-- Combat Weight: Core (combat is the main gameplay)
-- Strategic Depth: Moderate strategy (requires considering ability combos and resource timing)
-- Story-Driven: Story-assisted (has a clear plot but high player freedom)
-- Resource Management: Moderate management (must watch primary resources but not overly punishing)
-- Character Customization: High customization (many options to create a unique character)
-- Character Creation Complexity: Moderate (simple steps, can be completed quickly)
-- Rules Density: Heavy rules (many mechanics to learn)
-- GM Requirement: Requires a GM (a human GM must run the game)
+## Playstyle Tags
+- Combat weight: Significant
+- Strategic depth: Highly strategic
+- Story-driven: Story-led
+- Resource management: Moderate
+- Character customization: Highly customizable
+- Character creation complexity: Complex
+- Rules density: Medium
+- GM required: Yes
 
 ## Estimated Play Time
-- Single scenario: about 3–5 hours (the intro module "White Wall Rift" is about 4 hours)
-- Full campaign: four chapters leveling from Lv.1 to Lv.20, about 40–60 hours
+- Single scenario: about 3–6 hours (Sequences 9–5); advanced scenarios about 4–10 hours (Sequence 4 and above)
+- Full campaign: about 140–220 hours (8 interconnected scenarios, advancing from street level all the way to the apocalyptic finale — you need not become a god, only hold the slate and walk to the end)
 
 ## Basic Information
-- Players: 3–5 players + 1 GM (a Solo / Duet mode is also provided: 1 player + 1 host)
-- Core die: d20 (for Advantage / Disadvantage, roll 2d20 and take the higher / lower)
+- Player count: Group mode 4–5 players + 1 GM; Solo mode 1 player + 1 GM (with NPC companions)
+- Core die: d100 percentile die (roll-under — a roll ≤ the Target Number is a success)

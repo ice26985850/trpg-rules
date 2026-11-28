@@ -1,89 +1,93 @@
-# 星艦突擊登艦隊 — 中英術語表（Glossary: Starship Boarding Assault TRPG）
+# 星間船團 TRPG — English Glossary (locked terms)
 
-> d20 太空登艦突擊 TRPG（太空陸戰 / 艦艇地城化 / 重力戰術）。本表鎖定官方英譯，所有翻譯 agent 優先套用。
-> 格式慣例：中文全稱（縮寫）→ English Full Name (ABBR)。
+Set English name: **Starship Convoy TRPG** (working title; use "Starship Convoy TRPG" in doc titles)
+Doc titles: `# Starship Convoy TRPG — Player Manual` / `# Starship Convoy TRPG — GM Rulebook`
 
-## 一、五大屬性（Five Attributes）
-- 戰術（TAC）→ Tactics (TAC)
-- 工程（ENG）→ Engineering (ENG)
-- 機動（MOB）→ Mobility (MOB)
-- 感知（PER）→ Perception (PER)
-- 韌性（RES）→ Resilience (RES)
-- 屬性修飾值 → Attribute Modifier
-- 熟練加值 → Proficiency Bonus
-- 環境修飾值 → Circumstance Modifier
+## Core dice / checks
+- d20 + 屬性值 vs 難度等級（DC）→ **d20 + Attribute vs Difficulty Class (DC)**
+- 自然 20（骰面=20）→ **Natural 20 (Critical Breakthrough)** — auto success + bonus
+- 自然 1（骰面=1）→ **Natural 1 (Catastrophic Failure)** — auto fail + consequence
+- 優勢 → **Advantage** (roll 2d20, take higher)
+- 劣勢 → **Disadvantage** (roll 2d20, take lower)
+- 難度等級（DC）→ **Difficulty Class (DC)**
+- 臨界突破 → **Critical Breakthrough**; 災難失誤 → **Catastrophic Failure**
 
-## 二、核心機制（Core Mechanics）
-- d20 擲骰系統 → d20 Roll System
-- 檢定 → Check；檢定結果 = 1d20 + 屬性修飾值 + 熟練加值 + 環境修飾值
-- 難度等級（DC）→ Difficulty Class (DC)
-- 成功 / 失敗 → Success / Failure
-- 優勢（擲 2d20 取高）→ Advantage (roll 2d20, take higher)
-- 劣勢（擲 2d20 取低）→ Disadvantage (roll 2d20, take lower)
-- 重投 → Reroll；暴擊 → Critical (Crit)
-- 行動點（AP）→ Action Points (AP)
-- 回合 → Round；階段 → Phase
-- 先攻（INIT）→ Initiative (INIT)
-- 五階段任務流程 → Five-Phase Mission Flow：切入（Breach）→ 突入（Enter）→ 推進（Advance）→ 目標（Objective）→ 撤離（Extract）
-- 自毀倒數 → Self-Destruct Countdown
+## Five Captain Attributes (五大船長屬性) — keep codes
+- 指揮 → **Command (CMD)**
+- 工程 → **Engineering (ENG)**
+- 航導 → **Navigation (NAV)**
+- 交涉 → **Diplomacy (DIP)**
+- 直覺 → **Intuition (INT)**
+- Note: attribute value is used directly as a modifier (attribute 7 = d20+7).
 
-## 三、戰鬥與艦艇（Combat & Vessels）
-- 生命值（HP）→ Hit Points (HP)
-- 裝甲（ARM）→ Armor (ARM)
-- 護盾值（SHD）→ Shield (SHD)
-- 結構值（HULL）→ Hull (HULL)
-- 能量值（EN）→ Energy (EN)
-- 精準 → Accuracy；射擊 → Firearms
-- 等離子切割器 → Plasma Cutter
-- 彈射艙 → Ejection Pod
-- 重力系統 / 重力戰術 → Gravity System / Gravity Tactics
-- 零重力 / 高重力 / 可變重力 → Zero-G / High-G / Variable-G
-- 艦艇部位：外殼 → Hull Plating；氣閘 → Airlock；艦橋 → Bridge；走廊 → Corridor；反應爐 → Reactor；引擎 → Engine；指揮核心 → Command Core
-- 艦艇即地城 → Vessel-as-Dungeon
+## Five Ship Attributes (五大船艦屬性)
+- 引擎 → **Engine**
+- 裝甲 → **Armor**
+- 火力 → **Firepower**
+- 感測器 → **Sensors**
+- 貨倉 → **Cargo Hold**
 
-## 四、狀態效果（Status Effects）
-- 灼燒 → Burning；中毒 → Poisoned；流血 → Bleeding；凍結 → Frozen；震盪 → Stunned；致盲 → Blinded；眩暈 → Dazed；恐慌 → Panicked；束縛 → Restrained；電擊 → Electrified；輻射 → Irradiated；腐蝕 → Corroded；麻痺 → Paralyzed
+## Five Resources (五種資源) — persistently consumed
+- 燃料 → **Fuel**
+- 食物 → **Food**
+- 零件 → **Parts**
+- 彈藥 → **Ammunition**
+- 藥物 → **Medicine**
 
-## 五、艦隊配額（Fleet Quota, FQ）
-- 艦隊配額（FQ）→ Fleet Quota (FQ)
-- 配額點數 → Quota Points
-- 聲望 → Reputation；經驗值（XP）→ Experience Points (XP)
+## Crew / ship
+- 船長 → **Captain**
+- 星艦 → **Starship**
+- 船團 → **Convoy** (a fleet of 3–5 starships)
+- 船員 → **Crew**; 橋梁船員 → **Bridge Crew**
+- 首席工程師 → **Chief Engineer**
+- 大副 → **First Mate**
+- 忠誠度 → **Loyalty**
+- 隱藏目標 → **Hidden Agenda**
+- 船體 → **Hull**; 船體值/裝甲值 → **Hull Points / Armor**
+- 砲塔 → **Turret**; 護盾 → **Shield**
 
-## 六、陣營與艦種（Factions & Vessel Types）
-- 人類星際協約（TSC）→ Terran Stellar Concord (TSC)
-- 自由星系同盟（FSA）→ Free Star Alliance (FSA)
-- 協約聯合艦隊（CUF）→ Concord United Fleet (CUF)
-- 母艦仲裁者號 → Mothership Arbitrator
-- 星艦登艦突擊隊（SABT）→ Starship Assault Boarding Team (SABT)
-- 艦種：人類驅逐艦 → Human Destroyer；昆蟲族生物艦 → Insectoid Bio-Ship；矽基晶體艦 → Silicon Crystal Ship；能量生命艦 → Energy Being Ship
+## Voting system (投票系統)
+- 投票 → **Vote / Voting**
+- 簡單多數 → **Simple Majority**
+- 三分之二多數 → **Two-Thirds Majority**
+- 全票 → **Unanimous**
+- 說服 → **Persuade** (Diplomacy (DIP) check vs target's Command (CMD))
 
-## 七、五艦艇與戰役（Five Vessels & Campaign）
-- 邊境之眼號（S1）→ Border Eye (S1)
-- 永恆守望號（S2）→ Eternal Watch (S2)
-- 孵化者級生物艦（S3）→ Broodmother-class Bio-Ship (S3)
-- 暴君之拳號（S4）→ Tyrant's Fist (S4)
-- 雙子末日（S5）→ Twin Doom (S5)
-- 戰役五劇本：s01 處女航 → Maiden Voyage；s02 深淵走廊 → Abyssal Corridor；s03 巢穴 → The Brood Nest；s04 叛逃者 → The Defector；s05 最後的代價 → The Final Price
+## World / setting (世界觀)
+- 衰退紀元 → **Era of Decline / Age of Decline**
+- 玻璃海星域 → **Glass Sea Sector**
+- 跳躍門 → **Jump Gate**; 跳躍門網絡 → **Jump Gate Network**
+- 深淵門 → **Abyss Gate** (the last functioning space station)
+- 空間站 → **Space Station**
+- 廢棄殖民地 → **Abandoned Colony**
+- 戰爭遺跡自動防禦系統 → **Automated War-Ruins Defense System**
+- 最後港口 → **the Last Port**
 
-## 八、角色與 NPC（Characters & NPCs）
-- 維克多·凱恩上校 → Colonel Victor Kane
-- 莫羅艦長 → Captain Moro
-- AI 隊友：Kirk / Ada / Lin / Ghost / Bastion（保留原文）
-- 角色職能：突擊手 → Assault；工程師 → Engineer；醫療兵 → Medic；偵察兵 → Scout；重火力手 → Heavy Gunner
+## Voyage events (航行事件)
+- 廢棄飛船探索 → **Derelict Ship Exploration**
+- 求救訊號 → **Distress Signal** (may be a trap)
+- 海盜伏擊 → **Pirate Ambush**
+- 時間膨脹區 → **Time Dilation Zone**
+- 跳躍 → **Jump** (FTL travel between sectors)
 
-## 九、敵人（Enemies / Codex）
-- 艦員 → Crewman；警衛 → Guard；陸戰 → Marine；砲台 → Turret；機器人 → Robot；蟲守 → Brood Guardian；指揮官 → Commander；矽基 → Silicate；能量實體 → Energy Entity
+## Reference works (keep original names)
+- 《FTL: Faster Than Light》 → **FTL: Faster Than Light** (keep)
+- 《星際牛仔》 → **Cowboy Bebop** (keep)
 
-## 十、地圖與資產（Maps & Assets）
-- 地圖檔名保留中文：邊境之眼號_S1.svg / 永恆守望號_S2.svg / 孵化者級生物艦_S3.svg / 暴君之拳號_S4.svg / 雙子末日_S5.svg（同名 .yaml 一併保留中文檔名）
-- 艦隊配額FQ.xlsx → Fleet Quota FQ.xlsx（檔名保留中文）
+## Catalog / scenarios / maps
+- 怪物圖鑑 → **Bestiary**; 物品圖鑑 → **Item Compendium**
+- 稀有度 → **Rarity**; 標記 → **Mark**; 取得方式 → **Acquisition Method**
+- 名稱 → **Name**; 類型 → **Type**; 效果 → **Effect**; 價格 → **Price**; 重量 → **Weight**
+- s01_最後的廣播 → **S01 The Last Broadcast**
+- s02_孤星_單人戰役 → **S02 Lone Star (Solo Campaign)**
+- 單人戰役_孤星 → **Solo Campaign: Lone Star**
+- 單人模式規則補充 → **Solo Mode Rules Supplement**
+- 星域地圖 → **Star Sector Map**
+- YAML `source_md:` line MUST keep the original Chinese filename untranslated.
 
-## 十一、慣用語（Style Tags）
-- 戰鬥比重：重要 → Combat Weight: Important
-- 策略深度：高度策略 → Strategic Depth: High
-- 劇情驅動：劇情輔助 → Story-Driven: Story-Supporting
-- 資源管理：中度管理 → Resource Management: Moderate
-- 角色自訂度：中度自訂 → Character Customization: Moderate
-- 創角複雜度：中等 → Character Creation Complexity: Moderate
-- 規則密度：中規則 → Rules Density: Medium
-- GM 需求：可選 GM → GM Required: Optional（支援單人 AI GM）
+## Translation rules
+- Translate ALL prose fully into English. Do NOT leave Chinese inline.
+- Proper nouns (ship/crew/NPC/place names) may keep Chinese in parentheses on FIRST occurrence only, e.g. "the Abyss Gate (深淵門)".
+- Keep all dice notation (d20, 2d20), numbers, percentages, and formulas intact.
+- Keep locked abbreviations: CMD/ENG/NAV/DIP/INT, DC, HP.
+- For YAML: translate BOTH keys and values to English; preserve structure/indentation; keep `source_md:` line exactly.

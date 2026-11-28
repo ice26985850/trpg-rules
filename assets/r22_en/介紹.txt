@@ -1,36 +1,44 @@
-Death Return TRPG — Learn through death, in the endless loop
+# Yonghe Martial Codex — A Wuxia Life Story, from Greenhorn to Grandmaster
 
-## Reference Work Disclaimer
-The core mechanic of this work, "Death Return (Return)" — returning to a save point after death, keeping your memories yet losing everything else — was inspired by the same-named ability in *Re:Zero − Starting Life in Another World* (original story by Tappei Nagatsuki). This rulebook is an original setting and system expansion, not an officially licensed adaptation.
+Have you ever imagined what it would be like to roam the Jianghu yourself? *Yonghe Martial Codex* is a tabletop role-playing (TRPG) system rooted in Chinese martial-arts culture. Here, you are not a battle-machine on a stat card — you are a Jianghu person who takes a master, trains in the martial arts, makes enemies, and builds a reputation. Beginning as a raw beginner who has only just peeked through the gate in the Yonghe era, you cultivate your way up to a return-to-simplicity Grandmaster — and this journey is yours to write.
 
-## What kind of world is this?
-You are a "Returner" who returns to the past after dying. In Ashfall City of the Age of Embers, time is leaking from the seams — some streets repeat the same minute, while different districts flow at wildly different speeds. Legend says that when the Time Serpent Ouroboros was pierced, the mark its blood stamped upon mortal souls granted you the curse of starting over again and again. There are no heroic epics here — only an ordinary person, between death and rebirth, trying to piece together the truth buried within the loop.
+## Worldview
 
-## Who do you play, and what is the core gameplay?
-You play a Returner who has just awakened. Every time you die, you are dragged back to the nearest Save Point, carrying away all your memories yet losing your money, equipment, and relationships. The core loop is simple: gather intel → plan your route → take action → die or succeed. You don't need to get it right the first time — you only need to survive back to the start, and carry the truth you learned this round into the next.
+The story unfolds in the fictional "Yonghe era," a time that resembles the Song yet is not the Song — a age of cultural brilliance where border troubles are quietly rising. The martial arts of the world bloom in a hundred flowers, and eight great powers each hold their own corner: the orthodox and renowned such as the Tianjian Alliance, Wanfo Temple, and Taixu Palace; the half-righteous, half-evil such as Yaowang Valley, the Beggar Sect, Tang Sect, and Qianji Pavilion; and the Demon Cult — the Blood Moon Cult — lurking in the Western Regions. The Jianghu now finds itself woven through by the "Four Clouds of the Age": a leadership succession, unrest in the Demon Cult, a legend of a hidden treasury, and war on the Northern Frontier — countless grudges and adventures await to draw you in.
+
+## Who do you play? What do you play?
+
+You play a son or daughter of the Jianghu. The core loop is: join a sect, learn martial arts, undergo adventures, and break through to new heights — until at last you create your own unique style. Beyond fists, blades, and swords, the Jianghu is also about human relationships — whether your renown is high or low, the tangle of gratitude and enmity, and the trade-off between chivalry and infamy often shape your fate more than any single victory.
 
 ## System Highlights
-- **Memory Fragments**: This is the rule's most distinctive resource. Each round you can carry only a limited number of memory fragments — about an event, a person, a place, a skill, even a fate. The more you remember, the stronger you become next round; but capacity is limited, so you must choose "what matters most to carry forward."
-- **Memory Is Power**: The first time you face an enemy you are at a disadvantage; but once you carry a memory fragment about it, the higher your Memory Value and the more weaknesses you know, the more you turn the tables — even automatically seeing through its weaknesses. Your experience is written directly into combat.
-- **Rift Marks (Rift) and Their Cost**: Every death accumulates Rift Marks — psychological trauma; the higher they climb, the closer you are to losing control and madness. Death is not a free do-over; it leaves a mark upon your soul.
 
-## Who is this for?
-Players who enjoy mystery deduction, narrative immersion, and "learn-to-grow-stronger" time-loop stories will feel right at home. You needn't be a combat fanatic — investigating the mayor's death, maneuvering among three great factions, and persuading key NPCs are often more effective than drawing your sword. Suited to players with basic TRPG experience who enjoy strategy and resource trade-offs; the character-creation flow is clear, and newcomers can get started smoothly under a GM's guidance. The rules default to solo play (1 player + 1 GM), and can be expanded to 2–3 players via the GM Rules Book 14-3 "Multi-Player Variant"; each scenario's ending includes "Multi-Player GM Tips" noting specific role division and enemy scaling.
+First, the dice use a bell-curve design of 2d10 against a Difficulty Class (DC). The stronger the character, the more success is decided by skill rather than dice luck; and that mere 1% "natural double-ten" critical success is the true, heart-pounding highlight moment.
 
-## Play Style Tags
-- Combat weight: Important
-- Strategic depth: High strategy
+Second, Qi is the soul resource of combat. It serves as both attack amplification and defense, as mobility and as a last-resort lifeline — how you spend your Qi is itself a tactical contest. Combat is not a collision of numbers, but a martial exchange of technique-countering-technique, of reading and unravelling the opponent's moves.
+
+Third, martial arts drive growth. Over thirty named techniques, a six-tier realm system, paired with eight great sects and the twin tracks of Chivalry and Infamy, let you forge a unique path through the martial world.
+
+## Who is it for?
+
+Players who enjoy tactical combat as well as story immersion and resource management will feel it most. You need a little TRPG experience, but the core rules are clear and not cumbersome — read them through once and you can start.
+
+## Game Style Tags
+
+- Combat weight: Significant
+- Strategic depth: Highly strategic
 - Story-driven: Story-supported
 - Resource management: Moderate management
-- Character customization: High
-- Character creation complexity: Medium
-- Rule density: Mid-weight
-- GM requirement: GM required
+- Character customization: Highly customizable
+- Character-creation complexity: Complex
+- Rule density: Medium rules
+- GM requirement: GM required (a two-person group is 1 player + 1 GM)
 
 ## Estimated Play Time
-- Single scenario: ~3–6 hours (from character creation to scenario completion; the epic final chapter is longer)
-- Full campaign: The connected "Age of Embers" main plot of S1–S5, ~30–50 hours
+
+- Single scenario: 3–5 hours (one session, including character creation)
+- Full campaign: 60–100 hours (the six-chapter "One-Dragon" connected campaign, about 22–34 sessions)
 
 ## Basic Information
-- Player count: 1 player + 1 GM (expandable via the multi-player variant)
-- Core dice: twenty-sided die (d20). The check formula is "d20 + Attribute Modifier (MOD) + Skill Level" against the Difficulty Class (DC)
+
+- Players: 1 player + 1 GM (two-person group) up to 4–6 players + 1 GM (team group)
+- Core dice: 2d10

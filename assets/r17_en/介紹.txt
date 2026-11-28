@@ -1,36 +1,42 @@
-Search, Attack, Retreat TRPG — In the collapsed Quarantine Zone, getting out alive is victory
+# "Ghost Collector" — Modern Hong Kong Exorcism Files
 
-[Reference Works Note]
-This work's setting and core "Extraction" gameplay are inspired by the extraction mechanics of Escape from Tarkov and Dark and Darker. It is not an officially licensed adaptation of any original work; rather, it brings the tense Scavenge—Fight—Extract loop into the narrative depth of a TRPG.
+A phone rings. Another case. You are a Ghost Collector.
 
-[What kind of world is this?]
-Three years ago, the Ashila Research Facility of the Northern Federation lost control during a high-energy experiment codenamed "Curtain," tearing open an unstable dimensional rift. An anomalous pulse rewrote the physical laws within the zone; life began to mutate, and residents who couldn't evacuate in time were twisted into non-human "Residuals." The military erected a perimeter wall and founded the "Quarantine Zone Administration Commission (QZAC)" to permanently isolate this land—and you are one of the scavengers who risk death to infiltrate the Quarantine Zone.
+## What Kind of World Is This?
 
-[What do you do in this world?]
-You play a Scavenger—a mercenary, a treasure hunter, or someone with their back against the wall. Every deployment is a life-or-death gamble: prepare your gear at the hideout, choose an entry point, infiltrate the ruins to scavenge high-value supplies, then race to an extraction point and escape before the pulse surge or enemies arrive. Every bullet and every piece of body armor you bring in is a stake; only by getting out alive does the loot truly become yours. Die? You lose everything you carried—not a deducted XP, but a real strike through your character sheet.
+"Ghost Collector" is a supernatural investigation TRPG (tabletop role-playing game) set in modern-day Hong Kong and the Lingnan regional sphere. Here, ghosts are not monsters from special-effects blockbusters, but wronged souls who died with unfinished business, the newly dead whose bodies mutate inside a mortuary drawer, wandering spirits pestering you to deliver a family letter. You are not a Taoist priest, nor a hero — you are a grey-zone professional who makes a living handling paranormal commissions. On the street they call you "Sifu"; the guild officially registers you as a "Folk Customs Consultant." The blue-red-white plastic bags at midnight, the scent of incense at a household altar, the air-conditioning of a funeral parlor — that is your office.
 
-[System Highlights]
-1. Seven-Part Independent Hit Points (HP): Head, chest, abdomen, and limbs each have their own HP pool. A headshot is instant death, a chest hit is mortal, a shattered leg means you can't walk—hit location makes every shot matter.
-2. Courage (CRG) Dual Mechanic: This ruleset turns "fear" and "greed" into a diceable psychological system. Can you stay calm when you hear footsteps? When you spot gold legendary loot but your backpack is full, can you suppress the temptation and extract in time?
-3. True Death × Insurance × Inheritance: Death is real, but the insurance mechanic and hideout inheritance let you rise again—you lose your gear, yet keep your facilities, relationships, and stories.
+## What Do You Play? Core Gameplay
 
-[Who is this for?]
-Those who love tension, resource management, and tactical trade-offs will fall for it. You needn't be a TRPG veteran—there's a 3-minute quick character creation, as well as a 7-step deep creation. If you enjoy the greedy tug-of-war of "knowing you should leave but reluctant to," and like negotiating or ambushing other motivated NPC scavengers, this is your world.
+You play a Ghost Collector. Every "case" is a sharply paced investigation: Take Case → On-Site Investigation → Prepare Rite → Exorcise & Collect → Cleanup. You take cases over WhatsApp, sweep your flashlight across the cinnabar glint on a talisman, and use Intuition (INS) to sense shifts in Yin energy. The point was never "can you win the fight," but "should you fight at all" — many cases are settled through talk; helping a bound spirit fulfill its wish or setting up a spirit tablet for a wandering soul is often more dignified than dispelling it.
 
-[Game Style Tags]
-- Combat Weight: Significant
-- Strategic Depth: Highly Strategic
-- Narrative Drive: Narrative-Supported
-- Resource Management: Heavy Management
-- Character Customization: Highly Customizable
+## System Highlights
+
+- Yin energy is environmental pollution, not hit points: Every paranormal site has its own Yin Value (YIN). The deeper and colder it gets, the more the lights flicker and space distorts, forcing Composure (CMP) checks; crossing the threshold may assimilate you. Knowing when to stop and when to retreat becomes the real strategy.
+- Spells are tools, not special effects: Opening an altar takes time, drawing talismans needs talisman paper and cinnabar, chanting consumes your Mana Pool (MP). A Ghost Collector is no superhero — just a professional with bills to pay.
+- Spirits have right and wrong, not just strong and weak: Five kinds of ghosts and six kinds of zombies each have their cause and a "correct way to handle them." Deliverance, negotiation, subjugation, destruction — choose the wrong method and bear the consequences.
+
+## Who Is It For?
+
+Players who enjoy investigation and puzzle-solving, character immersion, and making choices in the grey zone will feel right at home; it also suits strategic players who like to manage resources (mana, materials, Yin energy). This game is designed for Solo + 1 GM (Host); that lonely, oppressive feeling of "the whole tenement holds only you and one wronged soul" is hard to replicate in a larger group — though it can expand into a 4–5 person squad cooperating with divided roles. No TRPG experience needed to start.
+
+## Game Style Tags
+
+- Combat Weight: Important
+- Strategic Depth: High
+- Story-Driven: Story-Supporting
+- Resource Management: Moderate
+- Character Customization: Moderate
 - Character Creation Complexity: Moderate
-- Rules Density: Mid-Rules
-- GM Requirement: Optional GM
+- Rules Density: Medium
+- GM Required: Yes
 
-[Estimated Play Time]
-- Single Scenario: 3–5 hours
-- Full Campaign: 40–60 hours
+## Estimated Play Time
 
-[Basic Info]
-- Players: 2–4 (plus 1 GM to run; Solo Supplement rules allow 1 player)
-- Core Dice: 3d6 (Bell Curve) + Attribute + Skill ≥ Target Number (TN)
+- Single scenario: about 3–5 hours
+- Full campaign (eight connected cases, Level 1→10): about 30–50 hours
+
+## Basic Information
+
+- Players: 1 player minimum, expandable to a 4–5 person squad, plus 1 GM (Host)
+- Core dice: 1d20 (twenty-sided die)

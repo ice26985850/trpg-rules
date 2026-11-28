@@ -1,699 +1,98 @@
 <!doctype html><html lang="zh-Hans"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>英雄聯盟 ／ s10_單人劇本補充 | TRPG 規則分享站</title>
+<title>詭祕之主 ／ s10_血錢幫的邀請 | TRPG 規則分享站</title>
 <link rel="stylesheet" href="../assets/style.css"></head>
 <body><header class="topbar"><span class="brand">TRPG 規則分享站</span>
 <a href="../index.html">規則總覽</a><span class="spacer"></span><a class="lang" href="../en/rules/r30_s10.html" data-lang="en" onclick="try{localStorage.setItem(&quot;siteLang&quot;,&quot;en&quot;)}catch(e){}">EN</a></header>
 <div class="ai-notice">本站所有規則、劇本、角色卡、圖鑑、地圖等產物皆由 AI 生成。</div>
-<main class="container"><p class="nav"><a href="r30.html">← 回規則頁</a> ｜ <a href="../index.html">⟵ 回到總頁</a></p><h1>s10_單人劇本補充（1 玩家 + 1 主持人 Duet 模式 · 單人劇本）</h1>
-<h1>英雄聯盟 TRPG — 單人劇本補充 v0.2</h1>
-<blockquote>
-<p>本文件為 1 玩家 + 1 主持人（Duet）模式的劇本改編指南。
-必須搭配 <code>adventures_campaign_v0.2.md</code>（戰役劇本集）和 <code>solo_rules_v0.2.md</code>（單人規則補充）使用。
-每個章節引用原始劇本的具體遭遇，並提供單人版本的調整數據。</p>
-</blockquote>
-<hr />
-<h2>一、通用改編原則</h2>
-<p>所有戰役劇本中的遭遇按以下規則自動調整（不需手算每一個）：</p>
-<table>
-<thead>
-<tr>
-<th>調整項目</th>
-<th>公式</th>
-<th>引用來源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>敵方數量</td>
-<td>原數量 × 0.4（向上取整，最少 1）</td>
-<td><code>solo_rules_v0.2.md</code> §4.1</td>
-</tr>
-<tr>
-<td>Boss HP</td>
-<td>原 HP × 0.35</td>
-<td><code>solo_rules_v0.2.md</code> §4.2</td>
-</tr>
-<tr>
-<td>Boss 階段</td>
-<td>3 階段合併為 2 階段</td>
-<td><code>solo_rules_v0.2.md</code> §4.3</td>
-</tr>
-<tr>
-<td>團隊檢定</td>
-<td>改為單人檢定，DC −5</td>
-<td>—</td>
-</tr>
-<tr>
-<td>EXP 獎勵</td>
-<td>保持原值（單人快速升級）</td>
-<td>—</td>
-</tr>
-<tr>
-<td>金幣獎勵</td>
-<td>保持原值</td>
-<td>—</td>
-</tr>
-</tbody>
-</table>
-<hr />
-<h2>二、主線戰役單人改編</h2>
-<h3>2.1 第一部：暗影擴散（Lv.1-5）</h3>
-<blockquote>
-<p>引用：原劇本見 <code>adventures_campaign_v0.2.md</code> 第一部。</p>
-</blockquote>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">章節</th>
-<th style="text-align: center;">原等級</th>
-<th>原遭遇</th>
-<th>單人遭遇</th>
-<th>夥伴建議</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;">1.1</td>
-<td style="text-align: center;">Lv.1</td>
-<td>礦坑探索、走私犯審問</td>
-<td><strong>2 名走私犯</strong>（原 5 名）+ DC10 交涉審問（原 DC15）</td>
-<td>無（新手教學關）</td>
-</tr>
-<tr>
-<td style="text-align: center;">1.2</td>
-<td style="text-align: center;">Lv.2</td>
-<td>攔截走私車隊、邊境哨站滲透</td>
-<td><strong>3 名車隊守衛</strong>（原 6 名）+ 哨站滲透 DC10 潛行（原 DC15）</td>
-<td>可選：德瑪西亞衛兵 ×1（GM 贈送）</td>
-</tr>
-<tr>
-<td style="text-align: center;">1.3</td>
-<td style="text-align: center;">Lv.3</td>
-<td>前哨攻城戰、俘虜審問</td>
-<td><strong>4 名諾克薩斯士兵</strong>（原 10 名）+ DC12 交涉審問（原 DC18）</td>
-<td>蓋倫（劇情 NPC，短暫加入）</td>
-</tr>
-<tr>
-<td style="text-align: center;">1.4</td>
-<td style="text-align: center;">Lv.4-5</td>
-<td>黑曜工坊地城 + Boss 戰</td>
-<td>地城 2 層（原 3 層），Boss 維克托 HP <strong>280</strong>（原 800）</td>
-<td>拉克絲（劇情 NPC，P2 加入）</td>
-</tr>
-</tbody>
-</table>
-<h4>Boss：鍛造大師維克托（單人版）</h4>
-<blockquote>
-<p>引用：原 Boss 數據見 <code>adventures_campaign_v0.2.md</code> 第一部 Boss 戰，原 HP 800。</p>
-</blockquote>
-<table>
-<thead>
-<tr>
-<th>屬性</th>
-<th style="text-align: center;">數值</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>HP</td>
-<td style="text-align: center;"><strong>280</strong>（原 800 × 0.35）</td>
-</tr>
-<tr>
-<td>AD</td>
-<td style="text-align: center;">60（不變——單人已夠痛）</td>
-</tr>
-<tr>
-<td>AR/MR</td>
-<td style="text-align: center;">60/40（不變）</td>
-</tr>
-</tbody>
-</table>
-<p><strong>2 階段機制</strong>（原 3 階段合併）：
-- <strong>P1（100%-40%HP）</strong>：交替使用禁魔炸彈 + 禁魔立場；召喚 <strong>1 個鍛造魔像</strong>（HP 200）
-- <strong>P2（40%-0%HP）</strong>：超載——每回合攻擊 2 次，自身每回合自傷 HP×5%</p>
-<h4>劇情夥伴：拉克絲</h4>
-<p>在 P2 階段加入戰鬥（引用：<code>arcane_dlc_player_v0.2.md</code> 中的完整數據；若未使用奧術 DLC，使用 <code>NPC_cards_all.xlsx</code> 法師型 Lv.3 模板）。</p>
-<hr />
-<h3>2.2 第二部：凜冬覺醒（Lv.6-10）</h3>
-<blockquote>
-<p>引用：原劇本見 <code>adventures_campaign_v0.2.md</code> 第二部。</p>
-</blockquote>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">章節</th>
-<th style="text-align: center;">原等級</th>
-<th>原遭遇</th>
-<th>單人遭遇</th>
-<th>夥伴建議</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;">2.1</td>
-<td style="text-align: center;">Lv.6</td>
-<td>冰原生存 + 巨獸遭遇</td>
-<td>單人 DC10 生存（原團隊 DC15），冰原巨獸 <strong>HP 450</strong>（原 1,200）</td>
-<td>無（生存考驗）</td>
-</tr>
-<tr>
-<td style="text-align: center;">2.2</td>
-<td style="text-align: center;">Lv.7</td>
-<td>三項試煉（狩獵/角力/追蹤）</td>
-<td>每項改為單人 DC 依序為 12/14/13（原團隊 DC 15/18/16）</td>
-<td>艾希（劇情 NPC，試煉期間提供線索）</td>
-</tr>
-<tr>
-<td style="text-align: center;">2.3</td>
-<td style="text-align: center;">Lv.8</td>
-<td>三族會盟（說服）</td>
-<td>DC 改為 13/16/18（原 18/22/22）；失敗可用武力證明代替</td>
-<td>布朗姆（劇情 NPC，全程陪同）</td>
-</tr>
-<tr>
-<td style="text-align: center;">2.4</td>
-<td style="text-align: center;">Lv.9-10</td>
-<td>嚎哭深淵 + Boss 戰</td>
-<td>地城 3 層（原 5 層），Boss 遠古冰裔 HP <strong>630</strong>（原 1,800）</td>
-<td>艾希（P2 加入）</td>
-</tr>
-</tbody>
-</table>
-<h4>Boss：遠古冰裔（單人版）</h4>
-<blockquote>
-<p>引用：原 HP 1,800（<code>adventures_campaign_v0.2.md</code> 第二部 Boss 戰）。</p>
-</blockquote>
-<table>
-<thead>
-<tr>
-<th>屬性</th>
-<th style="text-align: center;">數值</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>HP</td>
-<td style="text-align: center;"><strong>630</strong>（×0.35）</td>
-</tr>
-<tr>
-<td>AD</td>
-<td style="text-align: center;">85（不變）</td>
-</tr>
-<tr>
-<td>AR/MR</td>
-<td style="text-align: center;">120/90（不變）</td>
-</tr>
-</tbody>
-</table>
-<p><strong>2 階段機制</strong>：
-- <strong>P1（100%-40%）</strong>：冰霜吐息 + 召喚 <strong>1 個冰元素</strong>（原 2 個），交替使用凜冬風暴
-- <strong>P2（40%-0%）</strong>：深淵崩裂（地面裂隙減為 1 格，原 2 格）+ Boss 狂暴</p>
-<hr />
-<h3>2.3 第三部：飛昇試煉（Lv.11-16）</h3>
-<blockquote>
-<p>引用：原劇本見 <code>adventures_campaign_v0.2.md</code> 第三部。</p>
-</blockquote>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">章節</th>
-<th style="text-align: center;">原等級</th>
-<th>原遭遇</th>
-<th>單人遭遇</th>
-<th>夥伴建議</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;">3.1</td>
-<td style="text-align: center;">Lv.11</td>
-<td>沙漠穿越 + 沙蟲</td>
-<td>沙蟲 <strong>HP 500</strong>（原 1,500），DC12 生存導航（原 DC18）</td>
-<td>納瑟斯（劇情 NPC，提供沙漠知識）</td>
-</tr>
-<tr>
-<td style="text-align: center;">3.2</td>
-<td style="text-align: center;">Lv.12-13</td>
-<td>帝王陵墓</td>
-<td>陵墓 4 層（原 6 層），陷阱 DC −5</td>
-<td>納瑟斯（全程陪同）</td>
-</tr>
-<tr>
-<td style="text-align: center;">3.3</td>
-<td style="text-align: center;">Lv.14</td>
-<td>三方對峙</td>
-<td>社交 DC 14/17（原 20/22）；可選擇武力路線</td>
-<td>納瑟斯</td>
-</tr>
-<tr>
-<td style="text-align: center;">3.4</td>
-<td style="text-align: center;">Lv.15-16</td>
-<td>飛昇之戰 + Boss</td>
-<td>Boss 禁忌飛昇者 HP <strong>1,120</strong>（原 3,200）</td>
-<td>可選雷尼克頓救贖（P3 加入）</td>
-</tr>
-</tbody>
-</table>
-<h4>Boss：禁忌飛昇者（單人版）</h4>
-<blockquote>
-<p>引用：原 HP 3,200（<code>adventures_campaign_v0.2.md</code> 第三部 Boss 戰）。</p>
-</blockquote>
-<table>
-<thead>
-<tr>
-<th>屬性</th>
-<th style="text-align: center;">數值</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>HP</td>
-<td style="text-align: center;"><strong>1,120</strong>（×0.35）</td>
-</tr>
-<tr>
-<td>AD</td>
-<td style="text-align: center;">120（不變）</td>
-</tr>
-<tr>
-<td>AR/MR</td>
-<td style="text-align: center;">140/140（不變）</td>
-</tr>
-</tbody>
-</table>
-<p><strong>2 階段機制</strong>：
-- <strong>P1（100%-40%）</strong>：太陽射線 + 召喚 <strong>2 個沙兵</strong>（原 3 個），40% 時觸發飛昇形態
-- <strong>P2（40%-0%）</strong>：吸取全場 HP 回復自身 + 背部弱點露出</p>
-<h4>救贖路線（可選）</h4>
-<p>如果第三章 3.3 中玩家拯救了雷尼克頓，他在 P2 加入戰鬥並打破 Boss 的飛昇光環（引用：<code>adventures_campaign_v0.2.md</code> 第三部「可選救贖路線」）。</p>
-<hr />
-<h3>2.4 終章：亡者歸來（Lv.17-20）</h3>
-<blockquote>
-<p>引用：原劇本見 <code>adventures_campaign_v0.2.md</code> 終章。</p>
-</blockquote>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">章節</th>
-<th style="text-align: center;">原等級</th>
-<th>原遭遇</th>
-<th>單人遭遇</th>
-<th>夥伴建議</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;">4.1</td>
-<td style="text-align: center;">Lv.17</td>
-<td>迷霧之海</td>
-<td>亡靈船遭遇 <strong>3 隻亡靈</strong>（原 8 隻）</td>
-<td>無（孤獨航行）</td>
-</tr>
-<tr>
-<td style="text-align: center;">4.2</td>
-<td style="text-align: center;">Lv.18</td>
-<td>萬靈之夜談判</td>
-<td>DC 14/16/18 交涉（原團隊 DC）+ 武力展示可 -5 DC</td>
-<td>克黎思妲（劇情 NPC）</td>
-</tr>
-<tr>
-<td style="text-align: center;">4.3</td>
-<td style="text-align: center;">Lv.19-20</td>
-<td>虛空裂隙 + 終極 Boss</td>
-<td>Boss 馬爾札哈 HP <strong>2,800</strong>（原 8,000）</td>
-<td>亡靈聯軍（瑟雷西/克黎思妲/赫克林輪流入場）</td>
-</tr>
-</tbody>
-</table>
-<h4>Boss：馬爾札哈（單人版）</h4>
-<blockquote>
-<p>引用：原 HP 8,000（<code>adventures_campaign_v0.2.md</code> 終章 Boss 戰）。</p>
-</blockquote>
-<table>
-<thead>
-<tr>
-<th>屬性</th>
-<th style="text-align: center;">數值</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>HP</td>
-<td style="text-align: center;"><strong>2,800</strong>（×0.35）</td>
-</tr>
-<tr>
-<td>AD/AP</td>
-<td style="text-align: center;">150/180（不變）</td>
-</tr>
-<tr>
-<td>AR/MR</td>
-<td style="text-align: center;">160/160（不變）</td>
-</tr>
-</tbody>
-</table>
-<p><strong>3 階段機制</strong>（終章 Boss 保留 3 階段）：</p>
+<main class="container"><p class="nav"><a href="r30.html">← 回規則頁</a> ｜ <a href="../index.html">⟵ 回到總頁</a></p><h1>劇本二：《血錢幫的邀請》</h1>
+<p><strong>適用等級：</strong> 序列 8→7 | <strong>時長：</strong> 3-4 次遊戲
+<strong>推薦夥伴：</strong> 已擁有 1-2 名夥伴（延續前劇本或新招募）</p>
+<h2>背景</h2>
+<p>玩家在上一個劇本（或支線）中的行動引起了血錢幫的注意。玩家收到了一封沒有署名的信——裡面只有一個地址和時間：沉煙區「縫合線」酒館，週五晚上九點。</p>
+<p>到了之後發現這是一場「面試」——血錢幫正在招募非凡者處理一個「內部問題」：他們的區域頭目——「裂縫」查理——已經失控了。他不僅在使用能力時失控，而是「日常狀態」下也在慢慢轉變成一種非人形態。血錢幫想在他完全變成怪物之前「處理」他——但不想讓值夜者知道。</p>
+<h2>第一幕：調查</h2>
+<p><strong>線索點 1 — 縫合線酒館</strong></p>
+<p>玩家見到了血錢幫的二號人物——一個叫「寡婦」瑪格麗特的女性非凡者（獵人途徑序列 7）。</p>
+<p>她提供的訊息：
+- 查理在三個月前開始變得「不對勁」——先是脾氣暴躁，然後身體出現變化（皮膚變硬、眼睛開始能在黑暗中發光）
+- 查理是最初跟隨血錢幫創始人的老成員——囚犯途徑序列 7（狼人）
+- 她懷疑查理不是自然失控——「有人在餵他東西」。但不知道是誰</p>
+<p>她提出報酬：£50 + 一件 3 級封印物。</p>
+<p><strong>線索點 2 — 查理的據點（沉煙區廢棄屠宰場）</strong></p>
+<p>無法直接進入（查理和他的人守著）。需要觀察/潛行。</p>
+<p>觀察檢定：
+- 成功：發現每三天會有一個送貨人推著一輛手推車進入屠宰場。車上蓋著布——但布的形狀不是食物
+- 大成功：認出送貨人是齒輪區差分機中心的維修工人</p>
+<p><strong>線索點 3 — 齒輪區差分機中心</strong></p>
+<p>調查差分機人員：
+- 學識檢定：差分機中心最近有一名夜班維修工「愛德溫·斯通」經常無故加夜班。他的輪班記錄顯示他每次加班的夜晚——正是送貨人出現的夜晚前兩天
+- 社交檢定：愛德溫的同事說他最近「變得有錢了」——開始穿新衣服，但精神狀態很差。「他說他在做『兼職』——幫一個實驗室運送『廢料』」</p>
+<p><strong>線索點 4 — 愛德溫的住處（鐵橋區）</strong></p>
+<p>潛入/說服進入後發現：
+- 愛德溫的牀下有一盒空的玻璃瓶——標籤上寫著「聖瑪利亞瘋人院·醫療廢棄物」
+- 瓶中殘留物有非常淡的非凡特性——神祕學檢定可識別為「被剝離的非凡者殘留特性」</p>
+<p>線索串聯：
+- 聖瑪利亞瘋人院有人在進行非凡特性剝離實驗（見團隊支線七《聖瑪利亞瘋人院》）
+- 被剝離的特性需要「處理」——有人把它們賣給了血錢幫內部的人
+- 查理不是被「餵」失控——是有人刻意用剝離的特性加速他的獸化</p>
+<h2>第二幕：衝突</h2>
+<p><strong>場景 1 — 廢棄屠宰場（潛入為主）</strong></p>
+<p>環境：三層廢棄屠宰場。查理的部下（3 個凡人幫派成員，CR 1/2 各）巡邏。</p>
+<p>潛行/戰鬥可選。找到查理時——他已經不是人了。他的狼人形態失控了——比普通狼人更大、更扭曲。</p>
+<p><strong>查理（失控狼人形態）</strong> | 囚犯途徑 序列 7（失控邊緣） | CR：3
+- 屬性：靈性 30 / 心智 15 / 體魄 55 / 身手 45 / 風度 5
+- HP：125 / 失控值：85 / 閾值：40（已遠超）
+- 攻擊：撕裂爪擊（+18/3d6+11 流血）、瘋狂撕咬（+15/2d8+11）
+- 能力：獸化狂暴（被動/每回合 +2 失控值）、氣味追蹤（被動）、失控暴走（50% 概率無差別攻擊，每回合擲 1d100 ≤ 50）
+- 弱點：銀製傷害 ×2；強光下攻擊 −15
+- 戰術：無差別攻擊最近目標。不分敵我。不會撤退。</p>
+<p><strong>場景 2 — 幕後黑手現身</strong></p>
+<p>擊敗查理後，搜查屠宰場發現：
+- 一箱玻璃瓶——來自聖瑪利亞瘋人院
+- 一張紙條：「親愛的查理，這些『禮物』喜歡嗎？——你的老朋友 M」
+- M 就是「寡婦」瑪格麗特——血錢幫的二號人物</p>
+<p><strong>場景 3 — 面對瑪格麗特</strong></p>
+<p>回到縫合線酒館。瑪格麗特在等你的匯報。她不知道你已經發現真相。</p>
 <ul>
-<li><strong>P1（100%-60%）</strong>：虛空召喚 <strong>1 個虛空靈體</strong>（原 3 個）+ 虛空之握</li>
-<li><strong>P2（60%-25%）</strong>：虛空裂隙全場真傷 + <strong>1 個虛空獸</strong>（原多個）</li>
-<li><strong>P3（25%-0%）</strong>：引導 4 回合終極裂隙（原 3 回合，多 1 回合作為補償）</li>
+<li>社交路徑：直接質問——她承認。她的理由：「查理知道太多幫派祕密。與其殺他，不如讓他『自然淘汰』。沒人會懷疑。」</li>
+<li>戰鬥路徑：她的部下（3 個凡人 + 瑪格麗特本人 CR=3）圍攻玩家</li>
+<li>妥協路徑：她給你一個選擇——「拿走錢，忘記瓶子的事。或者我告訴值夜者你昨晚『擅闖私人領地』。」</li>
 </ul>
-<p><strong>結局</strong>（保持三結局不變，引用 <code>adventures_campaign_v0.2.md</code> 終章「多結局」表）：
-- 完美勝利、慘勝、虛空降臨 → 觸發條件不變</p>
-<hr />
-<h2>三、支線劇本單人改編</h2>
-<h3>3.1 海妖之怒（Lv.3-6）</h3>
-<blockquote>
-<p>引用：原劇本見 <code>adventures_campaign_v0.2.md</code> S1。</p>
-</blockquote>
+<p><strong>瑪格麗特「寡婦」</strong> | 獵人途徑 序列 7 | CR：3（單人版）
+- 屬性：靈性 40 / 心智 50 / 體魄 35 / 身手 50 / 風度 45
+- HP：85 / 靈性池：125
+- 攻擊：軍用左輪（+20/2d6/20m）、獵刀（+18/1d8+10）
+- 能力：火焰投擲（1AP/5 靈性/3d6 火傷）、挑撥離間（讓夥伴與玩家互相懷疑——心智對抗）</p>
+<h2>第三幕：抉擇</h2>
 <table>
 <thead>
 <tr>
-<th style="text-align: center;">章節</th>
-<th>原遭遇</th>
-<th>單人遭遇</th>
+<th>選擇</th>
+<th>結果</th>
+<th>獎勵</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: center;">獵殺準備</td>
-<td>船艦改裝團隊 DC</td>
-<td>單人 DC12 學識（原團隊 DC15），500 金僱傭船員代替</td>
+<td><strong>向值夜者舉報</strong></td>
+<td>瑪格麗特被捕。血錢幫內亂——但玩家獲得值夜者高度信任</td>
+<td>值夜者聲望 +20 / 自由進出值夜者總部 / 扮演進度 80</td>
 </tr>
 <tr>
-<td style="text-align: center;">外海追獵</td>
-<td>艦隊戰</td>
-<td>改為單人快艇追逐 + <strong>2 波小海妖</strong>（原 4 波）</td>
+<td><strong>接受瑪格麗特的條件</strong></td>
+<td>拿錢走人。瑪格麗特欠你一個「人情」——但她不會忘記你知道她的祕密</td>
+<td>£50 + 3 級封印物 / 血錢幫聲望 +10 / 扮演進度 60</td>
 </tr>
 <tr>
-<td style="text-align: center;">Boss</td>
-<td>深淵海妖 HP 1,200</td>
-<td>海妖 HP <strong>420</strong>（×0.35），保留 3 階段（水面/淺海/深淵）</td>
+<td><strong>殺死瑪格麗特</strong></td>
+<td>戰鬥勝利後血錢幫羣龍無首。沉煙區幫派秩序崩潰——接下來數次遊戲出現隨機街頭衝突事件</td>
+<td>瑪格麗特的戰利品 / 扮演進度 70 / 血錢幫聲望 −30</td>
 </tr>
 </tbody>
 </table>
-<h3>3.2 佐安深淵（Lv.8-12）</h3>
-<blockquote>
-<p>引用：原劇本見 <code>adventures_campaign_v0.2.md</code> S2。</p>
-</blockquote>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">章節</th>
-<th>原遭遇</th>
-<th>單人遭遇</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;">毒霧之源</td>
-<td>DC18 調查</td>
-<td>DC13 調查</td>
-</tr>
-<tr>
-<td style="text-align: center;">光榮進化</td>
-<td>實驗室地城 + 變異體群</td>
-<td><strong>3 個變異體</strong>（原 8 個），地城 2 層（原 3 層）</td>
-</tr>
-<tr>
-<td style="text-align: center;">Boss</td>
-<td>維克特 Lv.12</td>
-<td>維克特 HP <strong>450</strong>（原 Lv.12 數據），道德抉擇保留</td>
-</tr>
-</tbody>
-</table>
-<h3>3.3 艾歐尼亞之魂（Lv.5-8）</h3>
-<blockquote>
-<p>引用：原劇本見 <code>adventures_campaign_v0.2.md</code> S3。</p>
-</blockquote>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">章節</th>
-<th>原遭遇</th>
-<th>單人遭遇</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;">靈樹之淚</td>
-<td>團隊探索</td>
-<td>單人 DC12 感知（原 DC15）</td>
-</tr>
-<tr>
-<td style="text-align: center;">影流 vs 均衡</td>
-<td>陣營抉擇</td>
-<td>劫/慎各提供 1 名 NPC 陪同（選擇後該 NPC 成為夥伴）</td>
-</tr>
-<tr>
-<td style="text-align: center;">Boss</td>
-<td>怨靈之主 Lv.8</td>
-<td>HP <strong>350</strong>（×0.35），保留雙結局</td>
-</tr>
-</tbody>
-</table>
-<h3>3.4 競技場之王（Lv.10-15）</h3>
-<blockquote>
-<p>引用：原劇本見 <code>adventures_campaign_v0.2.md</code> S4。</p>
-</blockquote>
-<p>競技場改為 <strong>1v1 錦標賽</strong>（原 2v2/3v3）：</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">回合</th>
-<th>原對手</th>
-<th>單人對手</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;">預選賽</td>
-<td>士兵 ×4</td>
-<td>士兵 <strong>×1</strong></td>
-</tr>
-<tr>
-<td style="text-align: center;">八強</td>
-<td>刺客雙人組</td>
-<td>刺客 <strong>×1</strong></td>
-</tr>
-<tr>
-<td style="text-align: center;">四強</td>
-<td>馴獸師 + 2 熊</td>
-<td>馴獸師 <strong>+ 1 熊</strong></td>
-</tr>
-<tr>
-<td style="text-align: center;">決賽</td>
-<td>前任冠軍 + 搭檔</td>
-<td>冠軍 <strong>×1</strong>（HP ×0.35）</td>
-</tr>
-<tr>
-<td style="text-align: center;">冠軍挑戰</td>
-<td>德萊厄斯</td>
-<td>德萊厄斯（不縮放——這是榮譽之戰）</td>
-</tr>
-</tbody>
-</table>
-<hr />
-<h2>四、奧術 DLC 劇本單人改編</h2>
-<blockquote>
-<p>引用：奧術 DLC 劇本見 <code>arcane_dlc_gm_v0.2.md</code> 第五章。</p>
-</blockquote>
-<h3>4.1 雙城之影（Lv.1-6）</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">章節</th>
-<th>原遭遇</th>
-<th>單人遭遇</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;">A1</td>
-<td>街頭幫派試探</td>
-<td><strong>2 名幫派成員</strong>（原 5 名）</td>
-</tr>
-<tr>
-<td style="text-align: center;">A2</td>
-<td>實驗室潛入</td>
-<td>單人 DC12 潛行（原團隊 DC15）</td>
-</tr>
-<tr>
-<td style="text-align: center;">A3</td>
-<td>與塞薇卡對峙</td>
-<td>可選擇 DC14 交涉避免戰鬥（原 DC18）</td>
-</tr>
-<tr>
-<td style="text-align: center;">A4</td>
-<td>辛吉德實驗室</td>
-<td>辛吉德弱化至 Lv.7（HP <strong>350</strong>, AP 45）</td>
-</tr>
-<tr>
-<td style="text-align: center;">A5</td>
-<td>議會抉擇</td>
-<td>DC14（原 DC18）；引用：<code>arcane_dlc_player_v0.2.md</code> 議會政治規則</td>
-</tr>
-</tbody>
-</table>
-<h3>4.2 姊妹（Lv.7-12）</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">章節</th>
-<th>原遭遇</th>
-<th>單人遭遇</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;">B1</td>
-<td>貧民窟搜索</td>
-<td>維提供線索（劇情 NPC）</td>
-</tr>
-<tr>
-<td style="text-align: center;">B2</td>
-<td>靜水監獄</td>
-<td>監獄暴動簡化——維協助戰鬥</td>
-</tr>
-<tr>
-<td style="text-align: center;">B3</td>
-<td>焰火樹保衛戰</td>
-<td>艾克（劇情 NPC）協助，塞薇卡部隊減至 <strong>3 人</strong></td>
-</tr>
-<tr>
-<td style="text-align: center;">B4</td>
-<td>Boss 吉茵珂絲</td>
-<td>HP <strong>300</strong>（×0.35），保留情感抉擇</td>
-</tr>
-</tbody>
-</table>
-<h3>4.3 光榮進化（Lv.13-18）</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: center;">章節</th>
-<th>原遭遇</th>
-<th>單人遭遇</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;">C1</td>
-<td>維克特避難所</td>
-<td>對話為主，DC14 學識（原 DC18）</td>
-</tr>
-<tr>
-<td style="text-align: center;">C2</td>
-<td>機械墓地</td>
-<td><strong>3 個機械兵</strong>（原 10+）</td>
-</tr>
-<tr>
-<td style="text-align: center;">C3</td>
-<td>完全體辛吉德</td>
-<td>HP <strong>630</strong>（×0.35），生化巨獸 HP <strong>280</strong></td>
-</tr>
-<tr>
-<td style="text-align: center;">C4</td>
-<td>光榮維克特</td>
-<td>HP <strong>875</strong>（×0.35），保留 3 結局</td>
-</tr>
-</tbody>
-</table>
-<hr />
-<h2>五、夥伴劇情整合表</h2>
-<p>以下為單人模式中各章節推薦的劇情夥伴及其出處：</p>
-<table>
-<thead>
-<tr>
-<th>章節</th>
-<th>夥伴</th>
-<th>數據來源</th>
-<th>加入時機</th>
-<th>離開時機</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>暗影擴散 1.3</td>
-<td>蓋倫</td>
-<td><code>NPC_cards_all.xlsx</code> 戰士型</td>
-<td>前哨戰 P2</td>
-<td>章節結束</td>
-</tr>
-<tr>
-<td>暗影擴散 1.4</td>
-<td>拉克絲</td>
-<td><code>arcane_dlc_player_v0.2.md</code> 或法師模板</td>
-<td>Boss P2</td>
-<td>戰役第一部結束</td>
-</tr>
-<tr>
-<td>凜冬覺醒 2.2</td>
-<td>艾希</td>
-<td>戰士型模板 Lv.7</td>
-<td>試煉期間</td>
-<td>章節結束</td>
-</tr>
-<tr>
-<td>凜冬覺醒 2.3+</td>
-<td>布朗姆</td>
-<td>輔助型模板 Lv.8</td>
-<td>三族會盟</td>
-<td>深淵入口</td>
-</tr>
-<tr>
-<td>飛昇試煉 3.1+</td>
-<td>納瑟斯</td>
-<td>戰士型模板 Lv.11</td>
-<td>沙漠相遇</td>
-<td>章節結束</td>
-</tr>
-<tr>
-<td>飛昇試煉 3.4</td>
-<td>雷尼克頓</td>
-<td><code>NPC_cards_all.xlsx</code> Boss 數據弱化</td>
-<td>救贖路線</td>
-<td>Boss 戰後</td>
-</tr>
-<tr>
-<td>亡者歸來 4.2+</td>
-<td>克黎思妲</td>
-<td>射手型模板 Lv.18</td>
-<td>萬靈之夜</td>
-<td>終章結束</td>
-</tr>
-<tr>
-<td>雙城之影 A2</td>
-<td>杰西</td>
-<td><code>arcane_dlc_player_v0.2.md</code></td>
-<td>實驗室相遇</td>
-<td>章節結束</td>
-</tr>
-<tr>
-<td>姊妹 B2+</td>
-<td>維</td>
-<td><code>arcane_dlc_player_v0.2.md</code></td>
-<td>監獄相遇</td>
-<td>全劇本結束</td>
-</tr>
-</tbody>
-</table>
-<blockquote>
-<p>引用：所有劇情夥伴的完整數據見 <code>NPC_cards_all.xlsx</code> 對應分頁，或奧術 DLC 玩家手冊 <code>arcane_dlc_player_v0.2.md</code>。</p>
-</blockquote>
-<hr />
-<h2>六、快速參考卡（GM 用）</h2>
-<pre><code>[單人模式啟動]
-□ 玩家 2 標準動作/回合
-□ 夥伴選擇（模板+被動）
-□ 敵方數量 = 原值 × 0.4
-□ Boss HP = 原值 × 0.35, 階段 3→2
-□ 休息恢復 HP×25%
-□ 團隊 DC → 個人 DC−5
-□ 獎勵（EXP/金幣）保持原值
-</code></pre>
-<hr />
-<blockquote>
-<p><strong>搭配文件</strong>：主規則書 <code>LOL_TRPG_Rulebook_v0.2.md</code>、單人規則補充 <code>solo_rules_v0.2.md</code>、戰役劇本集 <code>adventures_campaign_v0.2.md</code>、NPC 卡 <code>NPC_cards_all.xlsx</code></p>
-</blockquote><p><a href="../assets/r30/scenarios/s10_%E5%96%AE%E4%BA%BA%E5%8A%87%E6%9C%AC%E8%A3%9C%E5%85%85.yaml" download>下載 YAML</a></p></main>
+<h2>晉昇</h2>
+<p>劇情結束時扮演進度應達 60-90。序列 7 晉昇需要：扮演進度 100% + 魔藥材料 + 心智檢定。</p>
+<hr /><p><a href="../assets/r30/scenarios/s10_%E8%A1%80%E9%8C%A2%E5%B9%AB%E7%9A%84%E9%82%80%E8%AB%8B.yaml" download>下載 YAML</a></p></main>
 <footer class="foot">本站收錄各類 TRPG 規則，點開可看介紹、劇本、角色卡與地圖，並可下載 PDF / Excel / 整套 zip。</footer>
 <script>try{var l=localStorage.getItem('siteLang');if(l){document.querySelectorAll('.lang').forEach(function(a){if(a.getAttribute('data-lang')===l)a.classList.add('cur')});}}catch(e){}</script></body></html>
